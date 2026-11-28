@@ -1,0 +1,908 @@
+{
+  "slug": "2026-11-28-tercera-federacion-grupo-18",
+  "fecha": "2026-11-28",
+  "etiqueta": "Tercera Federación · Grupo 18",
+  "competicion": "Tercera Federación",
+  "grupo": "espana",
+  "prioridad": 2,
+  "titular": "El Manchego golea al Tarancón con cuatro goles y sigue líder; el Villarrubia sube al tercer puesto",
+  "entradilla": "El Manchego sigue líder tras golear 4-0 al Tarancón, con dos goles en el 90. El Villarrubia gana 3-0 en La Solana y sube al tercer puesto.",
+  "cuerpo_markdown": "El Manchego sigue líder de la Tercera Federación del Grupo 18 tras golear 4-0 al Tarancón. Dos de sus goles llegaron en el tiempo de descuento. El Villarrubia, con un 3-0 en La Solana, sube al tercer puesto, y el Quintanar del Rey gana 3-1 al Villacañas y sube a la 15.ª posición.\n\n## Manchego 4-0 Tarancón\n\nEl Manchego ya es líder con 33 puntos y se mantiene en la primera posición tras su quinta victoria seguida. Marcaron M. Valverde (20), A. Picazo (85 y 90) y C. Fermina (90). El Tarancón cae al noveno puesto con 18 puntos y arrastra una diferencia de goles de -1.\n\n## La Solana 0-3 Villarrubia\n\nEl Villarrubia gana 3-0 y sube dos puestos, del quinto al tercero, con 22 puntos. Marcaron Manex (53), J. Acevedo (61) y un gol del Villarrubia en el 90. La Solana pierde y baja un puesto hasta el 16.º, en zona de descenso, con 12 puntos.\n\n## Villacañas 1-3 Quintanar del Rey\n\nEl Quintanar del Rey remonta la pérdida de posición y sube del 16.º al 15.º puesto con 13 puntos. Marcaron J. Valdeolivas Garcia (2), D. Garcia (15) y un gol del Quintanar en el 90. M. Eboko (20) anotó para el Villacañas, que baja dos puestos hasta el quinto con 21 puntos.\n\n## Toledo 2-2 Torrijos\n\nEl Toledo se mantiene segundo con 25 puntos tras empatar 2-2. M. Bolivar marcó en el 45 y el 72. El Torrijos empató por dos veces, con M. Bersieres (17) y D. Collado Diaz (75). Ambos equipos mantienen su puesto, el Toledo en la segunda posición y el Torrijos en la duodécima.\n\n## CD Villa 1-0 San Clemente\n\nEl CD Villa gana 1-0 con un gol en el 90 y sube tres puestos, del séptimo al cuarto, con 22 puntos. El San Clemente pierde y baja un puesto hasta el séptimo, con 19 puntos.\n\n## Huracán Balazote 1-1 Socuéllamos\n\nEl Socuéllamos empata en el Huracán con gol de P. Checa en el 37 y sube un puesto, hasta el décimo, con 17 puntos. J. Perona marcó para el Huracán Balazote en el 67. El Huracán sigue en el decimoséptimo puesto, en zona de descenso, con 11 puntos.\n\n## Así queda la clasificación\n\nEl Manchego encabeza la tabla con 33 puntos. Toledo (25), Villarrubia (22), CD Villa (22) y Villacañas (21) completan la zona de play-off. Villarrobledo, sexto con 19 puntos, queda a dos puntos de esa zona. En la parte baja, La Solana (12 puntos) y Huracán Balazote (11) están en descenso, y el Guadalajara B, con 3 puntos, ocupa la última posición.",
+  "texto_instagram": "⚽ El Manchego golea 4-0 al Tarancón y sigue líder. El Villarrubia gana 3-0 en La Solana y sube al tercer puesto. 🔝\n\nManchego 4-0 Tarancón: M. Valverde (20'), A. Picazo (85' y 90'), C. Fermina (90')\nLa Solana 0-3 Villarrubia: Manex (53'), J. Acevedo (61'), gol del Villarrubia (90')\nVillacañas 1-3 Quintanar del Rey: J. Valdeolivas Garcia (2'), D. Garcia (15'), M. Eboko (20') para el Villacañas, gol del Quintanar (90')\nToledo 2-2 Torrijos: M. Bersieres (17') y D. Collado Diaz (75') para el Torrijos, M. Bolivar (45' y 72') para el Toledo\nCD Villa 1-0 San Clemente: gol del CD Villa (90')\nHuracán Balazote 1-1 Socuéllamos: P. Checa (37') para el Socuéllamos, J. Perona (67') para el Huracán Balazote ⚽",
+  "hashtags": [
+    "#TerceraFederación",
+    "#Manchego",
+    "#Villarrubia",
+    "#Toledo",
+    "#CDVilla",
+    "#TerceraRFEF"
+  ],
+  "imagenes": [
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-18-1.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-18-2.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-18-3.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-18-clasificacion.jpg"
+  ],
+  "partidos": [
+    {
+      "id": 1618018,
+      "fecha": "2026-11-28T16:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 18 - 13",
+      "liga_id": 456,
+      "id_local": 17619,
+      "id_visitante": 28123,
+      "local": "San Clemente",
+      "visitante": "CD Villa",
+      "escudo_local": "https://media.api-sports.io/football/teams/17619.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/28123.png",
+      "goles_local": 0,
+      "goles_visitante": 1,
+      "goleadores": [
+        {
+          "min": 90,
+          "equipo": "CD Villa",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1618016,
+      "fecha": "2026-11-28T16:30:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 18 - 13",
+      "liga_id": 456,
+      "id_local": 9903,
+      "id_visitante": 9417,
+      "local": "La Solana",
+      "visitante": "Villarrubia",
+      "escudo_local": "https://media.api-sports.io/football/teams/9903.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9417.png",
+      "goles_local": 0,
+      "goles_visitante": 3,
+      "goleadores": [
+        {
+          "min": 53,
+          "equipo": "Villarrubia",
+          "jugador": "Manex",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 61,
+          "equipo": "Villarrubia",
+          "jugador": "J. Acevedo",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 90,
+          "equipo": "Villarrubia",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1618019,
+      "fecha": "2026-11-28T16:30:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 18 - 13",
+      "liga_id": 456,
+      "id_local": 9908,
+      "id_visitante": 9909,
+      "local": "Toledo",
+      "visitante": "Torrijos",
+      "escudo_local": "https://media.api-sports.io/football/teams/9908.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9909.png",
+      "goles_local": 2,
+      "goles_visitante": 2,
+      "goleadores": [
+        {
+          "min": 17,
+          "equipo": "Torrijos",
+          "jugador": "M. Bersieres",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 45,
+          "equipo": "Toledo",
+          "jugador": "M. Bolivar",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 72,
+          "equipo": "Toledo",
+          "jugador": "M. Bolivar",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 75,
+          "equipo": "Torrijos",
+          "jugador": "D. Collado Diaz",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1618020,
+      "fecha": "2026-11-28T16:30:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 18 - 13",
+      "liga_id": 456,
+      "id_local": 9910,
+      "id_visitante": 9906,
+      "local": "Villacañas",
+      "visitante": "Quintanar del Rey",
+      "escudo_local": "https://media.api-sports.io/football/teams/9910.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9906.png",
+      "goles_local": 1,
+      "goles_visitante": 3,
+      "goleadores": [
+        {
+          "min": 2,
+          "equipo": "Quintanar del Rey",
+          "jugador": "J. Valdeolivas Garcia",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 15,
+          "equipo": "Quintanar del Rey",
+          "jugador": "D. Garcia",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 20,
+          "equipo": "Villacañas",
+          "jugador": "M. Eboko",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 90,
+          "equipo": "Quintanar del Rey",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1618014,
+      "fecha": "2026-11-28T17:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 18 - 13",
+      "liga_id": 456,
+      "id_local": 9905,
+      "id_visitante": 9907,
+      "local": "Manchego",
+      "visitante": "Tarancón",
+      "escudo_local": "https://media.api-sports.io/football/teams/9905.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9907.png",
+      "goles_local": 4,
+      "goles_visitante": 0,
+      "goleadores": [
+        {
+          "min": 20,
+          "equipo": "Manchego",
+          "jugador": "M. Valverde",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 85,
+          "equipo": "Manchego",
+          "jugador": "A. Picazo",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 90,
+          "equipo": "Manchego",
+          "jugador": "A. Picazo",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 90,
+          "equipo": "Manchego",
+          "jugador": "C. Fermina",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1618015,
+      "fecha": "2026-11-28T17:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 18 - 13",
+      "liga_id": 456,
+      "id_local": 15330,
+      "id_visitante": 9414,
+      "local": "Huracán Balazote",
+      "visitante": "Socuéllamos",
+      "escudo_local": "https://media.api-sports.io/football/teams/15330.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9414.png",
+      "goles_local": 1,
+      "goles_visitante": 1,
+      "goleadores": [
+        {
+          "min": 37,
+          "equipo": "Socuéllamos",
+          "jugador": "P. Checa",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 67,
+          "equipo": "Huracán Balazote",
+          "jugador": "J. Perona",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    }
+  ],
+  "clasificacion": [
+    {
+      "pos": 1,
+      "equipo": "Manchego",
+      "pts": 33,
+      "pj": 13,
+      "dg": 17,
+      "pg": 11,
+      "pe": 0,
+      "pp": 2,
+      "gf": 26,
+      "gc": 9,
+      "forma": "WWWWW",
+      "zona": "ascenso",
+      "escudo": "https://media.api-sports.io/football/teams/9905.png",
+      "equipo_id": 9905,
+      "casa": {
+        "pj": 7,
+        "pg": 7,
+        "pe": 0,
+        "pp": 0,
+        "gf": 17,
+        "gc": 4
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 0,
+        "pp": 2,
+        "gf": 9,
+        "gc": 5
+      }
+    },
+    {
+      "pos": 2,
+      "equipo": "Toledo",
+      "pts": 25,
+      "pj": 13,
+      "dg": 12,
+      "pg": 7,
+      "pe": 4,
+      "pp": 2,
+      "gf": 25,
+      "gc": 13,
+      "forma": "DDDWW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9908.png",
+      "equipo_id": 9908,
+      "casa": {
+        "pj": 7,
+        "pg": 4,
+        "pe": 3,
+        "pp": 0,
+        "gf": 15,
+        "gc": 5
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 10,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 3,
+      "equipo": "Villarrubia",
+      "pts": 22,
+      "pj": 13,
+      "dg": 7,
+      "pg": 6,
+      "pe": 4,
+      "pp": 3,
+      "gf": 21,
+      "gc": 14,
+      "forma": "WWWWW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9417.png",
+      "equipo_id": 9417,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 10,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 2,
+        "pp": 2,
+        "gf": 11,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 4,
+      "equipo": "CD Villa",
+      "pts": 22,
+      "pj": 13,
+      "dg": 2,
+      "pg": 7,
+      "pe": 1,
+      "pp": 5,
+      "gf": 18,
+      "gc": 16,
+      "forma": "WDLWL",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/28123.png",
+      "equipo_id": 28123,
+      "casa": {
+        "pj": 6,
+        "pg": 5,
+        "pe": 1,
+        "pp": 0,
+        "gf": 12,
+        "gc": 3
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 0,
+        "pp": 5,
+        "gf": 6,
+        "gc": 13
+      }
+    },
+    {
+      "pos": 5,
+      "equipo": "Villacañas",
+      "pts": 21,
+      "pj": 13,
+      "dg": 7,
+      "pg": 6,
+      "pe": 3,
+      "pp": 4,
+      "gf": 21,
+      "gc": 14,
+      "forma": "LLWDW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9910.png",
+      "equipo_id": 9910,
+      "casa": {
+        "pj": 7,
+        "pg": 4,
+        "pe": 1,
+        "pp": 2,
+        "gf": 14,
+        "gc": 9
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 7,
+        "gc": 5
+      }
+    },
+    {
+      "pos": 6,
+      "equipo": "Villarrobledo",
+      "pts": 19,
+      "pj": 12,
+      "dg": 6,
+      "pg": 4,
+      "pe": 7,
+      "pp": 1,
+      "gf": 13,
+      "gc": 7,
+      "forma": "DDLDW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9602.png",
+      "equipo_id": 9602,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 3,
+        "pp": 1,
+        "gf": 5,
+        "gc": 4
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 4,
+        "pp": 0,
+        "gf": 8,
+        "gc": 3
+      }
+    },
+    {
+      "pos": 7,
+      "equipo": "San Clemente",
+      "pts": 19,
+      "pj": 13,
+      "dg": 1,
+      "pg": 5,
+      "pe": 4,
+      "pp": 4,
+      "gf": 21,
+      "gc": 20,
+      "forma": "LDWWL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/17619.png",
+      "equipo_id": 17619,
+      "casa": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 1,
+        "pp": 3,
+        "gf": 11,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 3,
+        "pp": 1,
+        "gf": 10,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 8,
+      "equipo": "Illescas",
+      "pts": 18,
+      "pj": 12,
+      "dg": 0,
+      "pg": 5,
+      "pe": 3,
+      "pp": 4,
+      "gf": 14,
+      "gc": 14,
+      "forma": "DLWLL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9901.png",
+      "equipo_id": 9901,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 4,
+        "gc": 1
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 10,
+        "gc": 13
+      }
+    },
+    {
+      "pos": 9,
+      "equipo": "Tarancón",
+      "pts": 18,
+      "pj": 13,
+      "dg": -1,
+      "pg": 5,
+      "pe": 3,
+      "pp": 5,
+      "gf": 17,
+      "gc": 18,
+      "forma": "LWLLD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9907.png",
+      "equipo_id": 9907,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 5,
+        "gc": 5
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 2,
+        "pp": 3,
+        "gf": 12,
+        "gc": 13
+      }
+    },
+    {
+      "pos": 10,
+      "equipo": "Socuéllamos",
+      "pts": 17,
+      "pj": 13,
+      "dg": 0,
+      "pg": 4,
+      "pe": 5,
+      "pp": 4,
+      "gf": 10,
+      "gc": 10,
+      "forma": "DWWWL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9414.png",
+      "equipo_id": 9414,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 3,
+        "pp": 0,
+        "gf": 8,
+        "gc": 4
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 2,
+        "pp": 4,
+        "gf": 2,
+        "gc": 6
+      }
+    },
+    {
+      "pos": 11,
+      "equipo": "Almansa",
+      "pts": 16,
+      "pj": 12,
+      "dg": 3,
+      "pg": 4,
+      "pe": 4,
+      "pp": 4,
+      "gf": 15,
+      "gc": 12,
+      "forma": "DWLDL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9896.png",
+      "equipo_id": 9896,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 2,
+        "pp": 0,
+        "gf": 12,
+        "gc": 4
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 2,
+        "pp": 4,
+        "gf": 3,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 12,
+      "equipo": "Torrijos",
+      "pts": 16,
+      "pj": 13,
+      "dg": -2,
+      "pg": 4,
+      "pe": 4,
+      "pp": 5,
+      "gf": 14,
+      "gc": 16,
+      "forma": "DDLLL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9909.png",
+      "equipo_id": 9909,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 9,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 3,
+        "pp": 3,
+        "gf": 5,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 13,
+      "equipo": "Noblejas",
+      "pts": 15,
+      "pj": 12,
+      "dg": -4,
+      "pg": 4,
+      "pe": 3,
+      "pp": 5,
+      "gf": 18,
+      "gc": 22,
+      "forma": "LDLDW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/24653.png",
+      "equipo_id": 24653,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 13,
+        "gc": 9
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 5,
+        "gc": 13
+      }
+    },
+    {
+      "pos": 14,
+      "equipo": "Marchamalo",
+      "pts": 13,
+      "pj": 12,
+      "dg": -4,
+      "pg": 3,
+      "pe": 4,
+      "pp": 5,
+      "gf": 18,
+      "gc": 22,
+      "forma": "DLLDL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/15332.png",
+      "equipo_id": 15332,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 3,
+        "pp": 1,
+        "gf": 11,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 7,
+        "gc": 12
+      }
+    },
+    {
+      "pos": 15,
+      "equipo": "Quintanar del Rey",
+      "pts": 13,
+      "pj": 13,
+      "dg": -5,
+      "pg": 3,
+      "pe": 4,
+      "pp": 6,
+      "gf": 18,
+      "gc": 23,
+      "forma": "WWDLD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9906.png",
+      "equipo_id": 9906,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 7,
+        "gc": 12
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 3,
+        "pp": 2,
+        "gf": 11,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 16,
+      "equipo": "La Solana",
+      "pts": 12,
+      "pj": 13,
+      "dg": -7,
+      "pg": 4,
+      "pe": 0,
+      "pp": 9,
+      "gf": 9,
+      "gc": 16,
+      "forma": "LLLWW",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/9903.png",
+      "equipo_id": 9903,
+      "casa": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 0,
+        "pp": 4,
+        "gf": 7,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 0,
+        "pp": 5,
+        "gf": 2,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 17,
+      "equipo": "Huracán Balazote",
+      "pts": 11,
+      "pj": 13,
+      "dg": -12,
+      "pg": 3,
+      "pe": 2,
+      "pp": 8,
+      "gf": 13,
+      "gc": 25,
+      "forma": "DLWLW",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/15330.png",
+      "equipo_id": 15330,
+      "casa": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 2,
+        "pp": 3,
+        "gf": 9,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 0,
+        "pp": 5,
+        "gf": 4,
+        "gc": 15
+      }
+    },
+    {
+      "pos": 18,
+      "equipo": "Guadalajara B",
+      "pts": 3,
+      "pj": 12,
+      "dg": -20,
+      "pg": 0,
+      "pe": 3,
+      "pp": 9,
+      "gf": 9,
+      "gc": 29,
+      "forma": "LLDLL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/26555.png",
+      "equipo_id": 26555,
+      "casa": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 1,
+        "pp": 5,
+        "gf": 5,
+        "gc": 16
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 2,
+        "pp": 4,
+        "gf": 4,
+        "gc": 13
+      }
+    }
+  ],
+  "movimientos": {
+    "Manchego": {
+      "antes": 1,
+      "ahora": 1,
+      "cambio": "se mantiene"
+    },
+    "Toledo": {
+      "antes": 2,
+      "ahora": 2,
+      "cambio": "se mantiene"
+    },
+    "Villarrubia": {
+      "antes": 5,
+      "ahora": 3,
+      "cambio": "sube 2 puestos"
+    },
+    "CD Villa": {
+      "antes": 7,
+      "ahora": 4,
+      "cambio": "sube 3 puestos"
+    },
+    "Villacañas": {
+      "antes": 3,
+      "ahora": 5,
+      "cambio": "baja 2 puestos"
+    },
+    "San Clemente": {
+      "antes": 6,
+      "ahora": 7,
+      "cambio": "baja 1 puesto"
+    },
+    "Tarancón": {
+      "antes": 8,
+      "ahora": 9,
+      "cambio": "baja 1 puesto"
+    },
+    "Socuéllamos": {
+      "antes": 11,
+      "ahora": 10,
+      "cambio": "sube 1 puesto"
+    },
+    "Torrijos": {
+      "antes": 12,
+      "ahora": 12,
+      "cambio": "se mantiene"
+    },
+    "Quintanar del Rey": {
+      "antes": 16,
+      "ahora": 15,
+      "cambio": "sube 1 puesto"
+    },
+    "La Solana": {
+      "antes": 15,
+      "ahora": 16,
+      "cambio": "baja 1 puesto"
+    },
+    "Huracán Balazote": {
+      "antes": 17,
+      "ahora": 17,
+      "cambio": "se mantiene"
+    }
+  }
+}

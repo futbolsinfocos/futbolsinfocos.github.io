@@ -1,0 +1,838 @@
+{
+  "slug": "2026-11-28-tercera-federacion-grupo-4",
+  "fecha": "2026-11-28",
+  "etiqueta": "Tercera Federación · Grupo 4",
+  "competicion": "Tercera Federación",
+  "grupo": "espana",
+  "prioridad": 2,
+  "titular": "El Aurrerá Vitoria gana al Derio y se coloca líder del Grupo 4 de Tercera Federación",
+  "entradilla": "El Aurrerá Vitoria ganó 3-1 al Derio y pasa a liderar el Grupo 4 de Tercera Federación tras la jornada 13. El Leioa perdió 2-3 ante el Santurtzi y baja a la tercera posición.",
+  "cuerpo_markdown": "El Aurrerá Vitoria ganó 3-1 al Derio y se coloca primero del Grupo 4 de Tercera Federación con 26 puntos, por delante del Real Sociedad C (24). En la jornada 13, el Leioa cayó 2-3 ante el Santurtzi, que sube hasta la 14.ª posición, y el Beasain ganó 3-0 al Sodupe para subir al cuarto puesto.\n\n## Aurrerá Vitoria 3-1 Derio\n\nEl Aurrerá marcó en los minutos 11, 66 y 75. El Derio marcó en el 55. Con este resultado, el Aurrerá sube dos puestos, de la 3.ª a la 1.ª posición, con 26 puntos. El Derio baja un puesto, de la 6.ª a la 7.ª, con 21 puntos.\n\n## Leioa 2-3 Santurtzi\n\nEl Santurtzi se adelantó en el 21 con gol de A. Echaniz y marcó de nuevo en el 41 y en el 53, ambos de J. Valle Garcia. El Leioa acortó en el 58 con gol de A. Blanco y en el 72 con gol de E. Lizaso, pero no logró el empate. El Leioa baja un puesto, de la 2.ª a la 3.ª posición, con 23 puntos. El Santurtzi sube un puesto, de la 15.ª a la 14.ª, con 15 puntos.\n\n## Beasain 3-0 Sodupe\n\nEl Beasain ganó 3-0 al Sodupe y sube tres puestos, de la 7.ª a la 4.ª posición, con 23 puntos. El Sodupe baja a la 13.ª posición, con 17 puntos.\n\n## Touring 1-1 R. Union B\n\nEl R. Union B se adelantó en el 47 y el Touring empató en el 90. Ambos equipos suben un puesto. El Touring pasa de la 10.ª a la 9.ª posición, con 19 puntos, y el R. Union B de la 13.ª a la 12.ª, con 17 puntos.\n\n## Erandio 0-0 Aretxabaleta\n\nEmpate sin goles. El Erandio se mantiene en la 17.ª posición, en zona de descenso, con 7 puntos. El Aretxabaleta se mantiene en la 8.ª posición, con 21 puntos.\n\n## Así queda la clasificación\n\nEl Aurrerá Vitoria encabeza la tabla con 26 puntos. La zona de play-off la forman el Real Sociedad C (24), el Leioa (23), el Beasain (23) y el Deportivo Alavés C (21). En la parte baja, el Pasaia KE (10 puntos) ocupa la 16.ª posición, el Erandio (7) la 17.ª y el Amurrio Club (1) la 18.ª, todos en zona de descenso.",
+  "texto_instagram": "⚽ El Aurrerá Vitoria ganó 3-1 al Derio y es líder del Grupo 4 de Tercera Federación. El Leioa cayó 2-3 ante el Santurtzi y baja a la 3.ª posición. 🏆\n\nAurrerá Vitoria 3-1 Derio: Aurrerá (11, 66, 75), Derio (55).\nLeioa 2-3 Santurtzi: Santurtzi (21, 41, 53), Leioa (58, 72).\nBeasain 3-0 Sodupe.\nTouring 1-1 R. Union B: R. Union B (47), Touring (90).\nErandio 0-0 Aretxabaleta. 🔴",
+  "hashtags": [
+    "#TerceraFederación",
+    "#Grupo4",
+    "#AurreráVitoria",
+    "#Derio",
+    "#Leioa",
+    "#Santurtzi",
+    "#Beasain",
+    "#Sodupe",
+    "#Touring",
+    "#RUnionB",
+    "#Erandio",
+    "#Aretxabaleta"
+  ],
+  "imagenes": [
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-4-1.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-4-2.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-4-3.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-4-clasificacion.jpg"
+  ],
+  "partidos": [
+    {
+      "id": 1613731,
+      "fecha": "2026-11-28T16:30:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 4 - 13",
+      "liga_id": 442,
+      "id_local": 20259,
+      "id_visitante": 22135,
+      "local": "Aurrerá Vitoria",
+      "visitante": "Derio",
+      "escudo_local": "https://media.api-sports.io/football/teams/20259.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/22135.png",
+      "goles_local": 3,
+      "goles_visitante": 1,
+      "goleadores": [
+        {
+          "min": 11,
+          "equipo": "Aurrerá Vitoria",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 55,
+          "equipo": "Derio",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 66,
+          "equipo": "Aurrerá Vitoria",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 75,
+          "equipo": "Aurrerá Vitoria",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1613737,
+      "fecha": "2026-11-28T16:30:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 4 - 13",
+      "liga_id": 442,
+      "id_local": 20261,
+      "id_visitante": 28100,
+      "local": "Touring",
+      "visitante": "R. Union B",
+      "escudo_local": "https://media.api-sports.io/football/teams/20261.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/28100.png",
+      "goles_local": 1,
+      "goles_visitante": 1,
+      "goleadores": [
+        {
+          "min": 47,
+          "equipo": "R. Union B",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 90,
+          "equipo": "Touring",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1613733,
+      "fecha": "2026-11-28T17:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 4 - 13",
+      "liga_id": 442,
+      "id_local": 28099,
+      "id_visitante": 24571,
+      "local": "Erandio",
+      "visitante": "Aretxabaleta",
+      "escudo_local": "https://media.api-sports.io/football/teams/28099.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/24571.png",
+      "goles_local": 0,
+      "goles_visitante": 0,
+      "goleadores": [],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1613734,
+      "fecha": "2026-11-28T17:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 4 - 13",
+      "liga_id": 442,
+      "id_local": 9397,
+      "id_visitante": 9664,
+      "local": "Leioa",
+      "visitante": "Santurtzi",
+      "escudo_local": "https://media.api-sports.io/football/teams/9397.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9664.png",
+      "goles_local": 2,
+      "goles_visitante": 3,
+      "goleadores": [
+        {
+          "min": 21,
+          "equipo": "Santurtzi",
+          "jugador": "A. Echaniz",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 41,
+          "equipo": "Santurtzi",
+          "jugador": "J. Valle Garcia",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 53,
+          "equipo": "Santurtzi",
+          "jugador": "J. Valle Garcia",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 58,
+          "equipo": "Leioa",
+          "jugador": "A. Blanco",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 72,
+          "equipo": "Leioa",
+          "jugador": "E. Lizaso",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1613736,
+      "fecha": "2026-11-28T17:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 4 - 13",
+      "liga_id": 442,
+      "id_local": 9666,
+      "id_visitante": 9657,
+      "local": "Sodupe",
+      "visitante": "Beasain",
+      "escudo_local": "https://media.api-sports.io/football/teams/9666.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9657.png",
+      "goles_local": 0,
+      "goles_visitante": 3,
+      "goleadores": [],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    }
+  ],
+  "clasificacion": [
+    {
+      "pos": 1,
+      "equipo": "Aurrerá Vitoria",
+      "pts": 26,
+      "pj": 13,
+      "dg": 3,
+      "pg": 8,
+      "pe": 2,
+      "pp": 3,
+      "gf": 21,
+      "gc": 18,
+      "forma": "WDLWW",
+      "zona": "ascenso",
+      "escudo": "https://media.api-sports.io/football/teams/20259.png",
+      "equipo_id": 20259,
+      "casa": {
+        "pj": 7,
+        "pg": 5,
+        "pe": 1,
+        "pp": 1,
+        "gf": 12,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 9,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 2,
+      "equipo": "Real Sociedad C",
+      "pts": 24,
+      "pj": 12,
+      "dg": 13,
+      "pg": 7,
+      "pe": 3,
+      "pp": 2,
+      "gf": 27,
+      "gc": 14,
+      "forma": "WWWWD",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9662.png",
+      "equipo_id": 9662,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 2,
+        "pp": 0,
+        "gf": 16,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 11,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 3,
+      "equipo": "Leioa",
+      "pts": 23,
+      "pj": 13,
+      "dg": 13,
+      "pg": 6,
+      "pe": 5,
+      "pp": 2,
+      "gf": 32,
+      "gc": 19,
+      "forma": "LDLWW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9397.png",
+      "equipo_id": 9397,
+      "casa": {
+        "pj": 7,
+        "pg": 4,
+        "pe": 1,
+        "pp": 2,
+        "gf": 17,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 4,
+        "pp": 0,
+        "gf": 15,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 4,
+      "equipo": "Beasain",
+      "pts": 23,
+      "pj": 13,
+      "dg": 13,
+      "pg": 7,
+      "pe": 2,
+      "pp": 4,
+      "gf": 28,
+      "gc": 15,
+      "forma": "WWWWL",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9657.png",
+      "equipo_id": 9657,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 1,
+        "pp": 1,
+        "gf": 18,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 1,
+        "pp": 3,
+        "gf": 10,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 5,
+      "equipo": "Deportivo Alavés C",
+      "pts": 21,
+      "pj": 12,
+      "dg": 12,
+      "pg": 6,
+      "pe": 3,
+      "pp": 3,
+      "gf": 28,
+      "gc": 16,
+      "forma": "LWWWD",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/22134.png",
+      "equipo_id": 22134,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 1,
+        "pp": 1,
+        "gf": 19,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 9,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 6,
+      "equipo": "Durango",
+      "pts": 21,
+      "pj": 12,
+      "dg": 7,
+      "pg": 5,
+      "pe": 6,
+      "pp": 1,
+      "gf": 19,
+      "gc": 12,
+      "forma": "DWWDW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/5260.png",
+      "equipo_id": 5260,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 4,
+        "pp": 0,
+        "gf": 9,
+        "gc": 5
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 10,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 7,
+      "equipo": "Derio",
+      "pts": 21,
+      "pj": 13,
+      "dg": 1,
+      "pg": 6,
+      "pe": 3,
+      "pp": 4,
+      "gf": 17,
+      "gc": 16,
+      "forma": "LWLLW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/22135.png",
+      "equipo_id": 22135,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 1,
+        "pp": 1,
+        "gf": 9,
+        "gc": 4
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 2,
+        "pp": 3,
+        "gf": 8,
+        "gc": 12
+      }
+    },
+    {
+      "pos": 8,
+      "equipo": "Aretxabaleta",
+      "pts": 21,
+      "pj": 13,
+      "dg": -1,
+      "pg": 6,
+      "pe": 3,
+      "pp": 4,
+      "gf": 16,
+      "gc": 17,
+      "forma": "DWLLW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/24571.png",
+      "equipo_id": 24571,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 7,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 4,
+        "pe": 2,
+        "pp": 1,
+        "gf": 9,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 9,
+      "equipo": "Touring",
+      "pts": 19,
+      "pj": 13,
+      "dg": 0,
+      "pg": 5,
+      "pe": 4,
+      "pp": 4,
+      "gf": 16,
+      "gc": 16,
+      "forma": "DLWLD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/20261.png",
+      "equipo_id": 20261,
+      "casa": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 3,
+        "pp": 1,
+        "gf": 10,
+        "gc": 5
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 6,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 10,
+      "equipo": "San Ignacio",
+      "pts": 18,
+      "pj": 12,
+      "dg": 6,
+      "pg": 5,
+      "pe": 3,
+      "pp": 4,
+      "gf": 19,
+      "gc": 13,
+      "forma": "DWLLW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9663.png",
+      "equipo_id": 9663,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 10,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 9,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 11,
+      "equipo": "Eibar C",
+      "pts": 17,
+      "pj": 12,
+      "dg": 0,
+      "pg": 5,
+      "pe": 2,
+      "pp": 5,
+      "gf": 19,
+      "gc": 19,
+      "forma": "LWLWW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/25023.png",
+      "equipo_id": 25023,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 1,
+        "pp": 1,
+        "gf": 13,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 6,
+        "gc": 12
+      }
+    },
+    {
+      "pos": 12,
+      "equipo": "R. Union B",
+      "pts": 17,
+      "pj": 13,
+      "dg": -4,
+      "pg": 4,
+      "pe": 5,
+      "pp": 4,
+      "gf": 19,
+      "gc": 23,
+      "forma": "DWWWD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/28100.png",
+      "equipo_id": 28100,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 2,
+        "pp": 3,
+        "gf": 6,
+        "gc": 12
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 3,
+        "pp": 1,
+        "gf": 13,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 13,
+      "equipo": "Sodupe",
+      "pts": 17,
+      "pj": 13,
+      "dg": -11,
+      "pg": 5,
+      "pe": 2,
+      "pp": 6,
+      "gf": 9,
+      "gc": 20,
+      "forma": "LLWWL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9666.png",
+      "equipo_id": 9666,
+      "casa": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 1,
+        "pp": 3,
+        "gf": 4,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 5,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 14,
+      "equipo": "Santurtzi",
+      "pts": 15,
+      "pj": 13,
+      "dg": -5,
+      "pg": 5,
+      "pe": 0,
+      "pp": 8,
+      "gf": 12,
+      "gc": 17,
+      "forma": "WWLLL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9664.png",
+      "equipo_id": 9664,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 0,
+        "pp": 2,
+        "gf": 7,
+        "gc": 5
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 0,
+        "pp": 6,
+        "gf": 5,
+        "gc": 12
+      }
+    },
+    {
+      "pos": 15,
+      "equipo": "Lagun Onak",
+      "pts": 14,
+      "pj": 12,
+      "dg": 0,
+      "pg": 4,
+      "pe": 2,
+      "pp": 6,
+      "gf": 17,
+      "gc": 17,
+      "forma": "WLWDL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9660.png",
+      "equipo_id": 9660,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 12,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 5,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 16,
+      "equipo": "Pasaia KE",
+      "pts": 10,
+      "pj": 12,
+      "dg": -12,
+      "pg": 3,
+      "pe": 1,
+      "pp": 8,
+      "gf": 17,
+      "gc": 29,
+      "forma": "LLLLL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/9661.png",
+      "equipo_id": 9661,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 0,
+        "pp": 4,
+        "gf": 10,
+        "gc": 15
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 7,
+        "gc": 14
+      }
+    },
+    {
+      "pos": 17,
+      "equipo": "Erandio",
+      "pts": 7,
+      "pj": 13,
+      "dg": -11,
+      "pg": 2,
+      "pe": 1,
+      "pp": 10,
+      "gf": 10,
+      "gc": 21,
+      "forma": "DLLLL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/28099.png",
+      "equipo_id": 28099,
+      "casa": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 1,
+        "pp": 5,
+        "gf": 4,
+        "gc": 9
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 0,
+        "pp": 5,
+        "gf": 6,
+        "gc": 12
+      }
+    },
+    {
+      "pos": 18,
+      "equipo": "Amurrio Club",
+      "pts": 1,
+      "pj": 12,
+      "dg": -24,
+      "pg": 0,
+      "pe": 1,
+      "pp": 11,
+      "gf": 3,
+      "gc": 27,
+      "forma": "LLLLL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/17315.png",
+      "equipo_id": 17315,
+      "casa": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 1,
+        "pp": 5,
+        "gf": 2,
+        "gc": 12
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 0,
+        "pp": 6,
+        "gf": 1,
+        "gc": 15
+      }
+    }
+  ],
+  "movimientos": {
+    "Aurrerá Vitoria": {
+      "antes": 3,
+      "ahora": 1,
+      "cambio": "sube 2 puestos"
+    },
+    "Leioa": {
+      "antes": 2,
+      "ahora": 3,
+      "cambio": "baja 1 puesto"
+    },
+    "Beasain": {
+      "antes": 7,
+      "ahora": 4,
+      "cambio": "sube 3 puestos"
+    },
+    "Derio": {
+      "antes": 6,
+      "ahora": 7,
+      "cambio": "baja 1 puesto"
+    },
+    "Aretxabaleta": {
+      "antes": 8,
+      "ahora": 8,
+      "cambio": "se mantiene"
+    },
+    "Touring": {
+      "antes": 10,
+      "ahora": 9,
+      "cambio": "sube 1 puesto"
+    },
+    "R. Union B": {
+      "antes": 13,
+      "ahora": 12,
+      "cambio": "sube 1 puesto"
+    },
+    "Sodupe": {
+      "antes": 12,
+      "ahora": 13,
+      "cambio": "baja 1 puesto"
+    },
+    "Santurtzi": {
+      "antes": 15,
+      "ahora": 14,
+      "cambio": "sube 1 puesto"
+    },
+    "Erandio": {
+      "antes": 17,
+      "ahora": 17,
+      "cambio": "se mantiene"
+    }
+  }
+}

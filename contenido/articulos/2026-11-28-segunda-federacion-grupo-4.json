@@ -1,0 +1,734 @@
+{
+  "slug": "2026-11-28-segunda-federacion-grupo-4",
+  "fecha": "2026-11-28",
+  "etiqueta": "Segunda Federación · Grupo 4",
+  "competicion": "Segunda Federación",
+  "grupo": "espana",
+  "prioridad": 1,
+  "titular": "El Badajoz sufre ante el Mijas pero escala cinco puestos hasta la segunda plaza",
+  "entradilla": "El Badajoz ganó 3-2 al Mijas Las Lagunas y subió del séptimo al segundo puesto, a cuatro puntos del líder Recreativo Huelva. El Sanluqueño venció 2-1 al Antoniano y sale de la decimosexta plaza.",
+  "cuerpo_markdown": "La jornada 13 del Grupo 4 de Segunda Federación dejó un salto en la parte alta: el **Badajoz** venció 3-2 al Mijas Las Lagunas y pasó del séptimo al segundo puesto, con 23 puntos, cuatro menos que el líder Recreativo Huelva. Lo hizo tras ponerse 3-0 y sufrir hasta el final, con el segundo gol visitante en el minuto 90. En la zona baja, el **Sanluqueño** ganó 2-1 al Antoniano y sube un puesto, hasta el decimoquinto.\n\n## Badajoz 3-2 Mijas Las Lagunas\n\nEl Badajoz resolvió en un cuarto de hora de la segunda parte. I. Guarrotxena abrió el marcador en el 51 y N. Sanchez amplió en el 54. J. Bermudez firmó el 3-0 de penalti en el 68. El Mijas Las Lagunas reaccionó tarde: C. Williams recortó en el 77 y A. Peral puso el 3-2 en el 90.\n\nLa victoria impulsa al Badajoz cinco puestos, del séptimo al segundo, con 23 puntos en 13 partidos. Es su quinta victoria en siete encuentros como local. El Mijas Las Lagunas se mantiene décimo con 15 puntos.\n\n## Sanluqueño 2-1 Antoniano\n\nEl Sanluqueño encarriló el partido en el Estadio El Palmar en la primera media hora. Isma marcó en el minuto 10 y A. Benito hizo el 2-0 en el 23. J. Ruiz acortó distancias para el Antoniano en el 83, sin tiempo para más. El Sanluqueño sube un puesto, al decimoquinto, con 13 puntos. El Antoniano sigue decimoséptimo con 9 puntos y ocho derrotas en 13 jornadas.\n\n## Así queda la clasificación\n\nEl Recreativo Huelva lidera con 27 puntos y un partido menos que el Badajoz, segundo con 23. Detrás, empatados a 21, aparecen Xerez, que encadena cinco victorias, Estepona y Don Benito. Ciudad de Lucena y Linares Deportivo suman 20 y el Real Betis B, 19, con un partido menos. En la parte baja, el Tamaraceite es colista con 6 puntos y cinco derrotas seguidas; el Antoniano, penúltimo, tiene 9, y Las Palmas B, 11.",
+  "texto_instagram": "⚽ El Badajoz se pone segundo tras ganar 3-2 al Mijas Las Lagunas y sube cinco puestos de golpe. El Sanluqueño respira con su victoria ante el Antoniano 📈\n\nBadajoz 3-2 Mijas Las Lagunas: Guarrotxena (51'), N. Sanchez (54'), J. Bermudez (68', p.) / C. Williams (77'), A. Peral (90')\nSanluqueño 2-1 Antoniano: Isma (10'), A. Benito (23') / J. Ruiz (83') 🔵",
+  "hashtags": [
+    "#SegundaFederación",
+    "#Grupo4",
+    "#Badajoz",
+    "#MijasLasLagunas",
+    "#Sanluqueño",
+    "#Antoniano",
+    "#FútbolAndaluz"
+  ],
+  "imagenes": [
+    "img/2026-11-28/2026-11-28-segunda-federacion-grupo-4-1.jpg",
+    "img/2026-11-28/2026-11-28-segunda-federacion-grupo-4-2.jpg",
+    "img/2026-11-28/2026-11-28-segunda-federacion-grupo-4-clasificacion.jpg"
+  ],
+  "partidos": [
+    {
+      "id": 1573058,
+      "fecha": "2026-11-28T19:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 4 - 13",
+      "liga_id": 878,
+      "id_local": 9382,
+      "id_visitante": 22569,
+      "local": "Badajoz",
+      "visitante": "Mijas Las Lagunas",
+      "escudo_local": "https://media.api-sports.io/football/teams/9382.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/22569.png",
+      "goles_local": 3,
+      "goles_visitante": 2,
+      "goleadores": [
+        {
+          "min": 51,
+          "equipo": "Badajoz",
+          "jugador": "I. Guarrotxena",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 54,
+          "equipo": "Badajoz",
+          "jugador": "N. Sanchez",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 68,
+          "equipo": "Badajoz",
+          "jugador": "J. Bermudez",
+          "tipo": "Penalty"
+        },
+        {
+          "min": 77,
+          "equipo": "Mijas Las Lagunas",
+          "jugador": "C. Williams",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 90,
+          "equipo": "Mijas Las Lagunas",
+          "jugador": "A. Peral",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1573061,
+      "fecha": "2026-11-28T19:00:00+01:00",
+      "estadio": "Estadio El Palmar",
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 4 - 13",
+      "liga_id": 878,
+      "id_local": 9601,
+      "id_visitante": 7522,
+      "local": "Sanluqueño",
+      "visitante": "Antoniano",
+      "escudo_local": "https://media.api-sports.io/football/teams/9601.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/7522.png",
+      "goles_local": 2,
+      "goles_visitante": 1,
+      "goleadores": [
+        {
+          "min": 10,
+          "equipo": "Sanluqueño",
+          "jugador": "Isma",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 23,
+          "equipo": "Sanluqueño",
+          "jugador": "A. Benito",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 83,
+          "equipo": "Antoniano",
+          "jugador": "J. Ruiz",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    }
+  ],
+  "clasificacion": [
+    {
+      "pos": 1,
+      "equipo": "Recreativo Huelva",
+      "pts": 27,
+      "pj": 12,
+      "dg": 21,
+      "pg": 8,
+      "pe": 3,
+      "pp": 1,
+      "gf": 30,
+      "gc": 9,
+      "forma": "WWDWW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9410.png",
+      "equipo_id": 9410,
+      "casa": {
+        "pj": 6,
+        "pg": 5,
+        "pe": 1,
+        "pp": 0,
+        "gf": 20,
+        "gc": 2
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 10,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 2,
+      "equipo": "Badajoz",
+      "pts": 23,
+      "pj": 13,
+      "dg": -2,
+      "pg": 6,
+      "pe": 5,
+      "pp": 2,
+      "gf": 15,
+      "gc": 17,
+      "forma": "WLWDD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9382.png",
+      "equipo_id": 9382,
+      "casa": {
+        "pj": 7,
+        "pg": 5,
+        "pe": 1,
+        "pp": 1,
+        "gf": 10,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 4,
+        "pp": 1,
+        "gf": 5,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 3,
+      "equipo": "Xerez",
+      "pts": 21,
+      "pj": 12,
+      "dg": 9,
+      "pg": 6,
+      "pe": 3,
+      "pp": 3,
+      "gf": 16,
+      "gc": 7,
+      "forma": "WWWWW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9770.png",
+      "equipo_id": 9770,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 6,
+        "gc": 4
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 10,
+        "gc": 3
+      }
+    },
+    {
+      "pos": 4,
+      "equipo": "Estepona",
+      "pts": 21,
+      "pj": 12,
+      "dg": 8,
+      "pg": 6,
+      "pe": 3,
+      "pp": 3,
+      "gf": 26,
+      "gc": 18,
+      "forma": "WWWLD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/15358.png",
+      "equipo_id": 15358,
+      "casa": {
+        "pj": 7,
+        "pg": 4,
+        "pe": 2,
+        "pp": 1,
+        "gf": 18,
+        "gc": 9
+      },
+      "fuera": {
+        "pj": 5,
+        "pg": 2,
+        "pe": 1,
+        "pp": 2,
+        "gf": 8,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 5,
+      "equipo": "Don Benito",
+      "pts": 21,
+      "pj": 12,
+      "dg": 4,
+      "pg": 6,
+      "pe": 3,
+      "pp": 3,
+      "gf": 19,
+      "gc": 15,
+      "forma": "DLWWD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/5259.png",
+      "equipo_id": 5259,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 2,
+        "pp": 0,
+        "gf": 12,
+        "gc": 5
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 7,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 6,
+      "equipo": "Ciudad de Lucena",
+      "pts": 20,
+      "pj": 12,
+      "dg": 6,
+      "pg": 5,
+      "pe": 5,
+      "pp": 2,
+      "gf": 21,
+      "gc": 15,
+      "forma": "DLDWD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9756.png",
+      "equipo_id": 9756,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 10,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 3,
+        "pp": 1,
+        "gf": 11,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 7,
+      "equipo": "Linares Deportivo",
+      "pts": 20,
+      "pj": 12,
+      "dg": 4,
+      "pg": 5,
+      "pe": 5,
+      "pp": 2,
+      "gf": 18,
+      "gc": 14,
+      "forma": "WWDDD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9398.png",
+      "equipo_id": 9398,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 3,
+        "pp": 1,
+        "gf": 9,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 9,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 8,
+      "equipo": "Real Betis B",
+      "pts": 19,
+      "pj": 11,
+      "dg": 6,
+      "pg": 5,
+      "pe": 4,
+      "pp": 2,
+      "gf": 14,
+      "gc": 8,
+      "forma": "DWLDL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9765.png",
+      "equipo_id": 9765,
+      "casa": {
+        "pj": 4,
+        "pg": 1,
+        "pe": 2,
+        "pp": 1,
+        "gf": 5,
+        "gc": 3
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 4,
+        "pe": 2,
+        "pp": 1,
+        "gf": 9,
+        "gc": 5
+      }
+    },
+    {
+      "pos": 9,
+      "equipo": "Puente Genil",
+      "pts": 15,
+      "pj": 12,
+      "dg": 2,
+      "pg": 4,
+      "pe": 3,
+      "pp": 5,
+      "gf": 15,
+      "gc": 13,
+      "forma": "LWLDD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9764.png",
+      "equipo_id": 9764,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 7,
+        "gc": 2
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 8,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 10,
+      "equipo": "Mijas Las Lagunas",
+      "pts": 15,
+      "pj": 13,
+      "dg": -1,
+      "pg": 3,
+      "pe": 6,
+      "pp": 4,
+      "gf": 23,
+      "gc": 24,
+      "forma": "LLLDD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/22569.png",
+      "equipo_id": 22569,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 14,
+        "gc": 12
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 4,
+        "pp": 2,
+        "gf": 9,
+        "gc": 12
+      }
+    },
+    {
+      "pos": 11,
+      "equipo": "Atlético Central",
+      "pts": 15,
+      "pj": 12,
+      "dg": -6,
+      "pg": 5,
+      "pe": 0,
+      "pp": 7,
+      "gf": 13,
+      "gc": 19,
+      "forma": "LLWWW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/24723.png",
+      "equipo_id": 24723,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 0,
+        "pp": 2,
+        "gf": 6,
+        "gc": 3
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 0,
+        "pp": 5,
+        "gf": 7,
+        "gc": 16
+      }
+    },
+    {
+      "pos": 12,
+      "equipo": "Marbella",
+      "pts": 14,
+      "pj": 12,
+      "dg": -2,
+      "pg": 3,
+      "pe": 5,
+      "pp": 4,
+      "gf": 9,
+      "gc": 11,
+      "forma": "DWWDL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/5267.png",
+      "equipo_id": 5267,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 3,
+        "pp": 1,
+        "gf": 8,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 2,
+        "pp": 3,
+        "gf": 1,
+        "gc": 5
+      }
+    },
+    {
+      "pos": 13,
+      "equipo": "Sevilla Atlético",
+      "pts": 14,
+      "pj": 12,
+      "dg": -3,
+      "pg": 3,
+      "pe": 5,
+      "pp": 4,
+      "gf": 19,
+      "gc": 22,
+      "forma": "LLDDW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/730.png",
+      "equipo_id": 730,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 3,
+        "pp": 1,
+        "gf": 11,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 2,
+        "pp": 3,
+        "gf": 8,
+        "gc": 15
+      }
+    },
+    {
+      "pos": 14,
+      "equipo": "Tenerife B",
+      "pts": 13,
+      "pj": 11,
+      "dg": -3,
+      "pg": 4,
+      "pe": 1,
+      "pp": 6,
+      "gf": 14,
+      "gc": 17,
+      "forma": "WLLLL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9802.png",
+      "equipo_id": 9802,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 0,
+        "pp": 3,
+        "gf": 9,
+        "gc": 9
+      },
+      "fuera": {
+        "pj": 5,
+        "pg": 1,
+        "pe": 1,
+        "pp": 3,
+        "gf": 5,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 15,
+      "equipo": "Sanluqueño",
+      "pts": 13,
+      "pj": 13,
+      "dg": -6,
+      "pg": 3,
+      "pe": 4,
+      "pp": 6,
+      "gf": 17,
+      "gc": 23,
+      "forma": "WLLLL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9601.png",
+      "equipo_id": 9601,
+      "casa": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 2,
+        "pp": 2,
+        "gf": 12,
+        "gc": 12
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 2,
+        "pp": 4,
+        "gf": 5,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 16,
+      "equipo": "Las Palmas B",
+      "pts": 11,
+      "pj": 12,
+      "dg": -9,
+      "pg": 3,
+      "pe": 2,
+      "pp": 7,
+      "gf": 12,
+      "gc": 21,
+      "forma": "WWLLL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9574.png",
+      "equipo_id": 9574,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 2,
+        "pp": 3,
+        "gf": 6,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 0,
+        "pp": 4,
+        "gf": 6,
+        "gc": 13
+      }
+    },
+    {
+      "pos": 17,
+      "equipo": "Antoniano",
+      "pts": 9,
+      "pj": 13,
+      "dg": -11,
+      "pg": 2,
+      "pe": 3,
+      "pp": 8,
+      "gf": 14,
+      "gc": 25,
+      "forma": "LWLLW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/7522.png",
+      "equipo_id": 7522,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 12,
+        "gc": 12
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 0,
+        "pe": 1,
+        "pp": 6,
+        "gf": 2,
+        "gc": 13
+      }
+    },
+    {
+      "pos": 18,
+      "equipo": "Tamaraceite",
+      "pts": 6,
+      "pj": 12,
+      "dg": -17,
+      "pg": 2,
+      "pe": 0,
+      "pp": 10,
+      "gf": 9,
+      "gc": 26,
+      "forma": "LLLLL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9415.png",
+      "equipo_id": 9415,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 0,
+        "pp": 4,
+        "gf": 6,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 0,
+        "pp": 6,
+        "gf": 3,
+        "gc": 16
+      }
+    }
+  ],
+  "movimientos": {
+    "Badajoz": {
+      "antes": 7,
+      "ahora": 2,
+      "cambio": "sube 5 puestos"
+    },
+    "Mijas Las Lagunas": {
+      "antes": 10,
+      "ahora": 10,
+      "cambio": "se mantiene"
+    },
+    "Sanluqueño": {
+      "antes": 16,
+      "ahora": 15,
+      "cambio": "sube 1 puesto"
+    },
+    "Antoniano": {
+      "antes": 17,
+      "ahora": 17,
+      "cambio": "se mantiene"
+    }
+  },
+  "cronica_estrella": {
+    "partido_id": 1573058,
+    "titular": "El Badajoz gana 3-2 al Mijas Las Lagunas y sube a la segunda plaza",
+    "entradilla": "Tres goles en 17 minutos de la segunda parte dieron el triunfo al Badajoz, que aguantó la reacción del Mijas Las Lagunas. El equipo extremeño pasa del séptimo al segundo puesto.",
+    "parrafos": [
+      "El Badajoz venció 3-2 al Mijas Las Lagunas en la jornada 13 de Segunda Federación y dio un salto de cinco puestos en la clasificación: del séptimo al segundo, con 23 puntos.",
+      "El marcador se movió tras el descanso. I. Guarrotxena adelantó al Badajoz en el minuto 51 y N. Sanchez hizo el 2-0 tres minutos después, en el 54. J. Bermudez transformó un penalti en el 68 para el 3-0.",
+      "El Mijas Las Lagunas apretó el final. C. Williams marcó en el 77 y A. Peral firmó el 3-2 en el minuto 90, demasiado tarde para evitar la derrota.",
+      "El Badajoz se coloca a cuatro puntos del líder, el Recreativo Huelva, que tiene 27 y un partido menos. En su campo suma cinco victorias en siete partidos. Por detrás le siguen Xerez, Estepona y Don Benito, los tres con 21 puntos.",
+      "El Mijas Las Lagunas se mantiene décimo con 15 puntos, a la par que Puente Genil y Atlético Central. Es el segundo equipo más goleador de esta jornada en la tabla de goles a favor, con 23, pero ha encajado 24."
+    ],
+    "el_dato": "El Badajoz marcó tres goles en 17 minutos, entre el 51 y el 68, y subió cinco puestos de golpe.",
+    "slug": "2026-11-28-badajoz-mijas-las-lagunas"
+  }
+}

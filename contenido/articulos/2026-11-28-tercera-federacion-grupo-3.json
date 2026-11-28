@@ -1,0 +1,823 @@
+{
+  "slug": "2026-11-28-tercera-federacion-grupo-3",
+  "fecha": "2026-11-28",
+  "etiqueta": "Tercera Federación · Grupo 3",
+  "competicion": "Tercera Federación",
+  "grupo": "espana",
+  "prioridad": 2,
+  "titular": "Tropezón golea 5-1 al Cayón y sigue líder; el Laredo sube al segundo puesto",
+  "entradilla": "El líder endosa cinco goles al Cayón y tres de ellos llegan antes del descanso. El Laredo gana 3-1 al Atlético Mineros y sube al segundo puesto.",
+  "cuerpo_markdown": "El Tropezón mantiene el liderato tras golear 5-1 al Cayón, con tres goles antes del descanso. El Laredo sube al segundo puesto con su triunfo 3-1 en el campo del Atlético Mineros, y el Naval Reinosa escala tres puestos al ganar 1-0 al Barquereño, que sigue en descenso.\n\n## Tropezón 5-1 Cayón\n\nJ. Fernandez abrió el marcador en el 17 y P. Gallego marcó en el 24 y en el 35. A. Pacheco anotó en el 52 y C. Canales en el 82. D. Ortiz marcó para el Cayón en el 77. El Tropezón se queda con 32 puntos en la primera posición y con 19 de diferencia de goles. El Cayón sigue quinto con 24 puntos, en zona de playoff.\n\n## Atlético Mineros 1-3 Laredo\n\nJ. Sanmillan marcó en el 48, A. Carral en el 57 y M. Abad en el 70 para el Laredo. E. Esteban acortó de penalti en el 88 para el Atlético Mineros. El Laredo sube dos puestos, del cuarto al segundo, con 28 puntos y en zona de playoff. El Atlético Mineros se mantiene octavo con 17 puntos.\n\n## Atlético Albericia 3-0 Guarnizo\n\nL. Setien marcó en el 31, V. Bilous en el 60 y A. Menendez en el 70. El Atlético Albericia sube un puesto, hasta el décimo, con 14 puntos. El Guarnizo baja un puesto, hasta el 13.º, con 11 puntos.\n\n## Naval Reinosa 1-0 Barquereño\n\nHugo marcó para el Naval Reinosa en el 67. El Naval Reinosa sube tres puestos, del 15.º al 12.º, con 13 puntos. El Barquereño se mantiene en el 18.º puesto con 8 puntos, en zona de descenso.\n\n## Así queda la clasificación\n\nEl Tropezón lidera con 32 puntos, por delante del Laredo (28) y el Revilla (27). El Vimenor (26) y el Cayón (24) completan la zona de playoff, y el Sámano, sexto con 22, queda a dos puntos del Cayón. En la parte baja, el Castro (16.º, 9 puntos) y el Solares (17.º, 9 puntos) están en zona de descenso, igual que el Barquereño, último con 8 puntos.",
+  "texto_instagram": "Jornada 13 de Tercera Federación, Grupo 3: el Tropezón sigue líder tras golear 5-1 al Cayón y el Laredo sube al segundo puesto tras ganar en el Atlético Mineros. ⚽🏆\n\nTropezón 5-1 Cayón: J. Fernandez 17', P. Gallego 24' y 35', A. Pacheco 52', C. Canales 82'; D. Ortiz 77' para el Cayón.\nAtlético Mineros 1-3 Laredo: J. Sanmillan 48', A. Carral 57', M. Abad 70'; E. Esteban de penalti 88' para el Atlético Mineros.\nAtlético Albericia 3-0 Guarnizo: L. Setien 31', V. Bilous 60', A. Menendez 70'.\nNaval Reinosa 1-0 Barquereño: Hugo 67'.",
+  "hashtags": [
+    "#TerceraFederación",
+    "#Tropezón",
+    "#Laredo",
+    "#AtléticoMineros",
+    "#AtléticoAlbericia",
+    "#NavalReinosa",
+    "#Cayón",
+    "#Guarnizo",
+    "#Barquereño"
+  ],
+  "imagenes": [
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-3-1.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-3-2.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-3-3.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-3-clasificacion.jpg"
+  ],
+  "partidos": [
+    {
+      "id": 1613427,
+      "fecha": "2026-11-28T16:30:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 3 - 13",
+      "liga_id": 441,
+      "id_local": 28098,
+      "id_visitante": 8152,
+      "local": "Naval Reinosa",
+      "visitante": "Barquereño",
+      "escudo_local": "https://media.api-sports.io/football/teams/28098.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/8152.png",
+      "goles_local": 1,
+      "goles_visitante": 0,
+      "goleadores": [
+        {
+          "min": 67,
+          "equipo": "Naval Reinosa",
+          "jugador": "Hugo",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1613424,
+      "fecha": "2026-11-28T17:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 3 - 13",
+      "liga_id": 441,
+      "id_local": 22132,
+      "id_visitante": 9394,
+      "local": "Atlético Mineros",
+      "visitante": "Laredo",
+      "escudo_local": "https://media.api-sports.io/football/teams/22132.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9394.png",
+      "goles_local": 1,
+      "goles_visitante": 3,
+      "goleadores": [
+        {
+          "min": 48,
+          "equipo": "Laredo",
+          "jugador": "J. Sanmillan",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 57,
+          "equipo": "Laredo",
+          "jugador": "A. Carral",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 70,
+          "equipo": "Laredo",
+          "jugador": "M. Abad",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 88,
+          "equipo": "Atlético Mineros",
+          "jugador": "E. Esteban",
+          "tipo": "Penalty"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1613423,
+      "fecha": "2026-11-28T17:30:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 3 - 13",
+      "liga_id": 441,
+      "id_local": 9637,
+      "id_visitante": 9642,
+      "local": "Atlético Albericia",
+      "visitante": "Guarnizo",
+      "escudo_local": "https://media.api-sports.io/football/teams/9637.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9642.png",
+      "goles_local": 3,
+      "goles_visitante": 0,
+      "goleadores": [
+        {
+          "min": 31,
+          "equipo": "Atlético Albericia",
+          "jugador": "L. Setien",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 60,
+          "equipo": "Atlético Albericia",
+          "jugador": "V. Bilous",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 70,
+          "equipo": "Atlético Albericia",
+          "jugador": "A. Menendez",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1613431,
+      "fecha": "2026-11-28T18:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 3 - 13",
+      "liga_id": 441,
+      "id_local": 9651,
+      "id_visitante": 15339,
+      "local": "Tropezón",
+      "visitante": "Cayón",
+      "escudo_local": "https://media.api-sports.io/football/teams/9651.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/15339.png",
+      "goles_local": 5,
+      "goles_visitante": 1,
+      "goleadores": [
+        {
+          "min": 17,
+          "equipo": "Tropezón",
+          "jugador": "J. Fernandez",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 24,
+          "equipo": "Tropezón",
+          "jugador": "P. Gallego",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 35,
+          "equipo": "Tropezón",
+          "jugador": "P. Gallego",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 52,
+          "equipo": "Tropezón",
+          "jugador": "A. Pacheco",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 77,
+          "equipo": "Cayón",
+          "jugador": "D. Ortiz",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 82,
+          "equipo": "Tropezón",
+          "jugador": "C. Canales",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    }
+  ],
+  "clasificacion": [
+    {
+      "pos": 1,
+      "equipo": "Tropezón",
+      "pts": 32,
+      "pj": 13,
+      "dg": 19,
+      "pg": 10,
+      "pe": 2,
+      "pp": 1,
+      "gf": 28,
+      "gc": 9,
+      "forma": "WWLWW",
+      "zona": "ascenso",
+      "escudo": "https://media.api-sports.io/football/teams/9651.png",
+      "equipo_id": 9651,
+      "casa": {
+        "pj": 7,
+        "pg": 5,
+        "pe": 1,
+        "pp": 1,
+        "gf": 16,
+        "gc": 4
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 5,
+        "pe": 1,
+        "pp": 0,
+        "gf": 12,
+        "gc": 5
+      }
+    },
+    {
+      "pos": 2,
+      "equipo": "Laredo",
+      "pts": 28,
+      "pj": 13,
+      "dg": 16,
+      "pg": 9,
+      "pe": 1,
+      "pp": 3,
+      "gf": 27,
+      "gc": 11,
+      "forma": "WWWDL",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9394.png",
+      "equipo_id": 9394,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 0,
+        "pp": 2,
+        "gf": 12,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 5,
+        "pe": 1,
+        "pp": 1,
+        "gf": 15,
+        "gc": 4
+      }
+    },
+    {
+      "pos": 3,
+      "equipo": "Revilla",
+      "pts": 27,
+      "pj": 13,
+      "dg": 13,
+      "pg": 8,
+      "pe": 3,
+      "pp": 2,
+      "gf": 28,
+      "gc": 15,
+      "forma": "LWWWD",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/15337.png",
+      "equipo_id": 15337,
+      "casa": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 3,
+        "pp": 1,
+        "gf": 15,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 5,
+        "pe": 0,
+        "pp": 1,
+        "gf": 13,
+        "gc": 5
+      }
+    },
+    {
+      "pos": 4,
+      "equipo": "Vimenor",
+      "pts": 26,
+      "pj": 12,
+      "dg": 14,
+      "pg": 8,
+      "pe": 2,
+      "pp": 2,
+      "gf": 21,
+      "gc": 7,
+      "forma": "WWWDW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9652.png",
+      "equipo_id": 9652,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 1,
+        "pp": 1,
+        "gf": 11,
+        "gc": 3
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 1,
+        "pp": 1,
+        "gf": 10,
+        "gc": 4
+      }
+    },
+    {
+      "pos": 5,
+      "equipo": "Cayón",
+      "pts": 24,
+      "pj": 13,
+      "dg": 4,
+      "pg": 7,
+      "pe": 3,
+      "pp": 3,
+      "gf": 16,
+      "gc": 12,
+      "forma": "LDLWW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/15339.png",
+      "equipo_id": 15339,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 3,
+        "pp": 1,
+        "gf": 5,
+        "gc": 4
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 5,
+        "pe": 0,
+        "pp": 2,
+        "gf": 11,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 6,
+      "equipo": "Sámano",
+      "pts": 22,
+      "pj": 12,
+      "dg": 14,
+      "pg": 6,
+      "pe": 4,
+      "pp": 2,
+      "gf": 25,
+      "gc": 11,
+      "forma": "LWWWD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9648.png",
+      "equipo_id": 9648,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 13,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 12,
+        "gc": 5
+      }
+    },
+    {
+      "pos": 7,
+      "equipo": "Bezana",
+      "pts": 21,
+      "pj": 12,
+      "dg": 6,
+      "pg": 6,
+      "pe": 3,
+      "pp": 3,
+      "gf": 21,
+      "gc": 15,
+      "forma": "LLDWD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9639.png",
+      "equipo_id": 9639,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 0,
+        "pp": 2,
+        "gf": 11,
+        "gc": 9
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 3,
+        "pp": 1,
+        "gf": 10,
+        "gc": 6
+      }
+    },
+    {
+      "pos": 8,
+      "equipo": "Atlético Mineros",
+      "pts": 17,
+      "pj": 13,
+      "dg": -7,
+      "pg": 5,
+      "pe": 2,
+      "pp": 6,
+      "gf": 19,
+      "gc": 26,
+      "forma": "LDWWL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/22132.png",
+      "equipo_id": 22132,
+      "casa": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 0,
+        "pp": 4,
+        "gf": 10,
+        "gc": 15
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 9,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 9,
+      "equipo": "Torina",
+      "pts": 16,
+      "pj": 12,
+      "dg": 4,
+      "pg": 3,
+      "pe": 7,
+      "pp": 2,
+      "gf": 13,
+      "gc": 9,
+      "forma": "LLDWD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9650.png",
+      "equipo_id": 9650,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 4,
+        "pp": 1,
+        "gf": 8,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 3,
+        "pp": 1,
+        "gf": 5,
+        "gc": 2
+      }
+    },
+    {
+      "pos": 10,
+      "equipo": "Atlético Albericia",
+      "pts": 14,
+      "pj": 13,
+      "dg": -1,
+      "pg": 3,
+      "pe": 5,
+      "pp": 5,
+      "gf": 18,
+      "gc": 19,
+      "forma": "WLWDD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9637.png",
+      "equipo_id": 9637,
+      "casa": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 2,
+        "pp": 2,
+        "gf": 14,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 3,
+        "pp": 3,
+        "gf": 4,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 11,
+      "equipo": "Velarde",
+      "pts": 13,
+      "pj": 13,
+      "dg": -9,
+      "pg": 3,
+      "pe": 4,
+      "pp": 6,
+      "gf": 11,
+      "gc": 20,
+      "forma": "WWDDL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/20451.png",
+      "equipo_id": 20451,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 3,
+        "pp": 2,
+        "gf": 3,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 1,
+        "pp": 4,
+        "gf": 8,
+        "gc": 14
+      }
+    },
+    {
+      "pos": 12,
+      "equipo": "Naval Reinosa",
+      "pts": 13,
+      "pj": 13,
+      "dg": -11,
+      "pg": 3,
+      "pe": 4,
+      "pp": 6,
+      "gf": 15,
+      "gc": 26,
+      "forma": "WDWDL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/28098.png",
+      "equipo_id": 28098,
+      "casa": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 3,
+        "pp": 2,
+        "gf": 8,
+        "gc": 13
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 7,
+        "gc": 13
+      }
+    },
+    {
+      "pos": 13,
+      "equipo": "Guarnizo",
+      "pts": 11,
+      "pj": 13,
+      "dg": -10,
+      "pg": 3,
+      "pe": 2,
+      "pp": 8,
+      "gf": 13,
+      "gc": 23,
+      "forma": "LLWLL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9642.png",
+      "equipo_id": 9642,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 5,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 1,
+        "pp": 5,
+        "gf": 8,
+        "gc": 16
+      }
+    },
+    {
+      "pos": 14,
+      "equipo": "Selaya",
+      "pts": 11,
+      "pj": 12,
+      "dg": -10,
+      "pg": 3,
+      "pe": 2,
+      "pp": 7,
+      "gf": 9,
+      "gc": 19,
+      "forma": "WDLLL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9645.png",
+      "equipo_id": 9645,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 6,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 0,
+        "pp": 5,
+        "gf": 3,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 15,
+      "equipo": "Escobedo",
+      "pts": 10,
+      "pj": 12,
+      "dg": -8,
+      "pg": 2,
+      "pe": 4,
+      "pp": 6,
+      "gf": 11,
+      "gc": 19,
+      "forma": "WLLDD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9386.png",
+      "equipo_id": 9386,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 6,
+        "gc": 11
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 3,
+        "pp": 2,
+        "gf": 5,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 16,
+      "equipo": "Castro",
+      "pts": 9,
+      "pj": 12,
+      "dg": -8,
+      "pg": 2,
+      "pe": 3,
+      "pp": 7,
+      "gf": 13,
+      "gc": 21,
+      "forma": "DLLLL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/15336.png",
+      "equipo_id": 15336,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 0,
+        "pp": 4,
+        "gf": 6,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 3,
+        "pp": 3,
+        "gf": 7,
+        "gc": 13
+      }
+    },
+    {
+      "pos": 17,
+      "equipo": "Solares",
+      "pts": 9,
+      "pj": 12,
+      "dg": -9,
+      "pg": 2,
+      "pe": 3,
+      "pp": 7,
+      "gf": 8,
+      "gc": 17,
+      "forma": "LLLWL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/9647.png",
+      "equipo_id": 9647,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 2,
+        "pp": 3,
+        "gf": 4,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 4,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 18,
+      "equipo": "Barquereño",
+      "pts": 8,
+      "pj": 13,
+      "dg": -17,
+      "pg": 2,
+      "pe": 2,
+      "pp": 9,
+      "gf": 9,
+      "gc": 26,
+      "forma": "LLLLW",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/8152.png",
+      "equipo_id": 8152,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 0,
+        "pp": 5,
+        "gf": 4,
+        "gc": 12
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 2,
+        "pp": 4,
+        "gf": 5,
+        "gc": 14
+      }
+    }
+  ],
+  "movimientos": {
+    "Tropezón": {
+      "antes": 1,
+      "ahora": 1,
+      "cambio": "se mantiene"
+    },
+    "Laredo": {
+      "antes": 4,
+      "ahora": 2,
+      "cambio": "sube 2 puestos"
+    },
+    "Cayón": {
+      "antes": 5,
+      "ahora": 5,
+      "cambio": "se mantiene"
+    },
+    "Atlético Mineros": {
+      "antes": 8,
+      "ahora": 8,
+      "cambio": "se mantiene"
+    },
+    "Atlético Albericia": {
+      "antes": 11,
+      "ahora": 10,
+      "cambio": "sube 1 puesto"
+    },
+    "Naval Reinosa": {
+      "antes": 15,
+      "ahora": 12,
+      "cambio": "sube 3 puestos"
+    },
+    "Guarnizo": {
+      "antes": 12,
+      "ahora": 13,
+      "cambio": "baja 1 puesto"
+    },
+    "Barquereño": {
+      "antes": 18,
+      "ahora": 18,
+      "cambio": "se mantiene"
+    }
+  }
+}

@@ -4,21 +4,27 @@
   "goleadores": [],
   "tarjetas": [
     {
-      "equipo": "Unionistas de Salamanca",
-      "escudo": "https://media.api-sports.io/football/teams/5281.png",
-      "amarillas": 42,
-      "rojas": 5
+      "equipo": "CD Coria",
+      "escudo": "https://media.api-sports.io/football/teams/9827.png",
+      "amarillas": 45,
+      "rojas": 4
     },
     {
       "equipo": "Ponferradina",
       "escudo": "https://media.api-sports.io/football/teams/4907.png",
-      "amarillas": 45,
+      "amarillas": 48,
       "rojas": 3
     },
     {
       "equipo": "UD Logroñés",
       "escudo": "https://media.api-sports.io/football/teams/5280.png",
-      "amarillas": 37,
+      "amarillas": 42,
+      "rojas": 5
+    },
+    {
+      "equipo": "Unionistas de Salamanca",
+      "escudo": "https://media.api-sports.io/football/teams/5281.png",
+      "amarillas": 42,
       "rojas": 5
     },
     {
@@ -40,16 +46,16 @@
       "rojas": 2
     },
     {
+      "equipo": "Barakaldo",
+      "escudo": "https://media.api-sports.io/football/teams/5251.png",
+      "amarillas": 39,
+      "rojas": 3
+    },
+    {
       "equipo": "Extremadura 1924",
       "escudo": "https://media.api-sports.io/football/teams/24612.png",
       "amarillas": 34,
       "rojas": 4
-    },
-    {
-      "equipo": "Barakaldo",
-      "escudo": "https://media.api-sports.io/football/teams/5251.png",
-      "amarillas": 36,
-      "rojas": 3
     },
     {
       "equipo": "Cacereño",
@@ -70,12 +76,6 @@
       "rojas": 4
     },
     {
-      "equipo": "CD Coria",
-      "escudo": "https://media.api-sports.io/football/teams/9827.png",
-      "amarillas": 41,
-      "rojas": 1
-    },
-    {
       "equipo": "Pontevedra",
       "escudo": "https://media.api-sports.io/football/teams/9407.png",
       "amarillas": 32,
@@ -88,15 +88,15 @@
       "rojas": 3
     },
     {
-      "equipo": "Zamora",
-      "escudo": "https://media.api-sports.io/football/teams/9418.png",
-      "amarillas": 33,
+      "equipo": "Arenas Getxo",
+      "escudo": "https://media.api-sports.io/football/teams/9578.png",
+      "amarillas": 35,
       "rojas": 2
     },
     {
-      "equipo": "Arenas Getxo",
-      "escudo": "https://media.api-sports.io/football/teams/9578.png",
-      "amarillas": 32,
+      "equipo": "Zamora",
+      "escudo": "https://media.api-sports.io/football/teams/9418.png",
+      "amarillas": 33,
       "rojas": 2
     },
     {
@@ -112,15 +112,15 @@
       "rojas": 2
     },
     {
+      "equipo": "Deportivo La Coruña B",
+      "escudo": "https://media.api-sports.io/football/teams/9610.png",
+      "amarillas": 32,
+      "rojas": 1
+    },
+    {
       "equipo": "Real Unión",
       "escudo": "https://media.api-sports.io/football/teams/9586.png",
       "amarillas": 31,
-      "rojas": 0
-    },
-    {
-      "equipo": "Deportivo La Coruña B",
-      "escudo": "https://media.api-sports.io/football/teams/9610.png",
-      "amarillas": 28,
       "rojas": 0
     }
   ],

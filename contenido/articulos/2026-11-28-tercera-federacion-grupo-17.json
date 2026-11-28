@@ -1,0 +1,644 @@
+{
+  "slug": "2026-11-28-tercera-federacion-grupo-17",
+  "fecha": "2026-11-28",
+  "etiqueta": "Tercera Federación · Grupo 17",
+  "competicion": "Tercera Federación",
+  "grupo": "espana",
+  "prioridad": 2,
+  "titular": "El Belchite 97 gana en El Alcoraz con un gol en el 8' y sigue en la cola",
+  "entradilla": "El Belchite 97 se impuso 0-1 al Huesca B con el gol del minuto 8. Ambos equipos mantienen su puesto en la tabla de la Tercera Federación.",
+  "cuerpo_markdown": "En la Jornada 13 del Grupo 17 de Tercera Federación, el único partido de la jornada dejó una victoria visitante por 0-1. El Belchite 97 marcó en el minuto 8 y no volvió a ver puerta en el marcador.\n\n## Huesca B 0-1 Belchite 97\n\nEl Huesca B cayó en casa por 0-1 ante el Belchite 97. El gol visitante llegó en el minuto 8. El resultado no altera las posiciones: el Huesca B sigue séptimo con 18 puntos y el Belchite 97 continúa decimoctavo, con 8 puntos y la zona de descenso.\n\n## Así queda la clasificación\n\nEl Real Zaragoza B encabeza la tabla con 25 puntos, por delante del Cuarte (22) y el Ejea (22). La zona de play-off la ocupan del segundo al quinto puesto, con el Brea en quinta posición y 19 puntos, a un punto del Caspe, que es sexto con 18. En la parte baja, el Robres ocupa el puesto 16 con 11 puntos, el CDJ Tamarite es 17.º con 9 y el Belchite 97 cierra con 8, a tres puntos del Robres.",
+  "texto_instagram": "⚽ Jornada 13 en Tercera Federación, Grupo 17. El Belchite 97 gana 0-1 en El Alcoraz y el único partido de la jornada deja al Huesca B séptimo y al Belchite 18.º.\n\nHuesca B 0-1 Belchite 97\n⚽ Belchite 97: gol en el 8' (sin nombre registrado en el acta)\n\n📊 Clasificación: Real Zaragoza B líder con 25 puntos. Descenso: Robres 11, CDJ Tamarite 9, Belchite 97 8.",
+  "hashtags": [
+    "#TerceraFederación",
+    "#Grupo17",
+    "#HuescaB",
+    "#Belchite97",
+    "#FútbolAragonés"
+  ],
+  "imagenes": [
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-17-1.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-17-2.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-17-clasificacion.jpg"
+  ],
+  "partidos": [
+    {
+      "id": 1617713,
+      "fecha": "2026-11-28T16:00:00+01:00",
+      "estadio": "Estadio El Alcoraz",
+      "ciudad": "Huesca",
+      "arbitro": null,
+      "jornada": "Group 17 - 13",
+      "liga_id": 455,
+      "id_local": 15327,
+      "id_visitante": 9880,
+      "local": "Huesca B",
+      "visitante": "Belchite 97",
+      "escudo_local": "https://media.api-sports.io/football/teams/15327.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9880.png",
+      "goles_local": 0,
+      "goles_visitante": 1,
+      "goleadores": [
+        {
+          "min": 8,
+          "equipo": "Belchite 97",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    }
+  ],
+  "clasificacion": [
+    {
+      "pos": 1,
+      "equipo": "Real Zaragoza B",
+      "pts": 25,
+      "pj": 12,
+      "dg": 14,
+      "pg": 7,
+      "pe": 4,
+      "pp": 1,
+      "gf": 23,
+      "gc": 9,
+      "forma": "DDWDW",
+      "zona": "ascenso",
+      "escudo": "https://media.api-sports.io/football/teams/9887.png",
+      "equipo_id": 9887,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 2,
+        "pp": 0,
+        "gf": 16,
+        "gc": 3
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 7,
+        "gc": 6
+      }
+    },
+    {
+      "pos": 2,
+      "equipo": "Cuarte",
+      "pts": 22,
+      "pj": 12,
+      "dg": 10,
+      "pg": 6,
+      "pe": 4,
+      "pp": 2,
+      "gf": 22,
+      "gc": 12,
+      "forma": "WDWDW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9886.png",
+      "equipo_id": 9886,
+      "casa": {
+        "pj": 5,
+        "pg": 4,
+        "pe": 1,
+        "pp": 0,
+        "gf": 12,
+        "gc": 4
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 3,
+        "pp": 2,
+        "gf": 10,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 3,
+      "equipo": "Ejea",
+      "pts": 22,
+      "pj": 12,
+      "dg": 6,
+      "pg": 6,
+      "pe": 4,
+      "pp": 2,
+      "gf": 21,
+      "gc": 15,
+      "forma": "DDWDD",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9589.png",
+      "equipo_id": 9589,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 2,
+        "pp": 0,
+        "gf": 12,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 9,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 4,
+      "equipo": "La Almunia",
+      "pts": 22,
+      "pj": 12,
+      "dg": 6,
+      "pg": 7,
+      "pe": 1,
+      "pp": 4,
+      "gf": 20,
+      "gc": 14,
+      "forma": "WWLWW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/20287.png",
+      "equipo_id": 20287,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 1,
+        "pp": 1,
+        "gf": 11,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 0,
+        "pp": 3,
+        "gf": 9,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 5,
+      "equipo": "Brea",
+      "pts": 19,
+      "pj": 12,
+      "dg": 5,
+      "pg": 5,
+      "pe": 4,
+      "pp": 3,
+      "gf": 14,
+      "gc": 9,
+      "forma": "DLLWD",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9883.png",
+      "equipo_id": 9883,
+      "casa": {
+        "pj": 7,
+        "pg": 4,
+        "pe": 2,
+        "pp": 1,
+        "gf": 9,
+        "gc": 2
+      },
+      "fuera": {
+        "pj": 5,
+        "pg": 1,
+        "pe": 2,
+        "pp": 2,
+        "gf": 5,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 6,
+      "equipo": "Caspe",
+      "pts": 18,
+      "pj": 12,
+      "dg": 5,
+      "pg": 4,
+      "pe": 6,
+      "pp": 2,
+      "gf": 20,
+      "gc": 15,
+      "forma": "LWDDD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/17615.png",
+      "equipo_id": 17615,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 2,
+        "pp": 0,
+        "gf": 13,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 4,
+        "pp": 2,
+        "gf": 7,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 7,
+      "equipo": "Huesca B",
+      "pts": 18,
+      "pj": 13,
+      "dg": 4,
+      "pg": 4,
+      "pe": 6,
+      "pp": 3,
+      "gf": 13,
+      "gc": 9,
+      "forma": "LDWLW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/15327.png",
+      "equipo_id": 15327,
+      "casa": {
+        "pj": 7,
+        "pg": 4,
+        "pe": 2,
+        "pp": 1,
+        "gf": 8,
+        "gc": 1
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 4,
+        "pp": 2,
+        "gf": 5,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 8,
+      "equipo": "Atlético Monzón",
+      "pts": 17,
+      "pj": 12,
+      "dg": -3,
+      "pg": 4,
+      "pe": 5,
+      "pp": 3,
+      "gf": 18,
+      "gc": 21,
+      "forma": "DDWDD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9878.png",
+      "equipo_id": 9878,
+      "casa": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 3,
+        "pp": 1,
+        "gf": 14,
+        "gc": 12
+      },
+      "fuera": {
+        "pj": 5,
+        "pg": 1,
+        "pe": 2,
+        "pp": 2,
+        "gf": 4,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 9,
+      "equipo": "Almudévar",
+      "pts": 16,
+      "pj": 12,
+      "dg": 1,
+      "pg": 4,
+      "pe": 4,
+      "pp": 4,
+      "gf": 13,
+      "gc": 12,
+      "forma": "DWDWL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9877.png",
+      "equipo_id": 9877,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 1,
+        "pp": 1,
+        "gf": 9,
+        "gc": 1
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 3,
+        "pp": 3,
+        "gf": 4,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 10,
+      "equipo": "Fraga",
+      "pts": 15,
+      "pj": 12,
+      "dg": -1,
+      "pg": 4,
+      "pe": 3,
+      "pp": 5,
+      "gf": 11,
+      "gc": 12,
+      "forma": "LWLLL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/8158.png",
+      "equipo_id": 8158,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 8,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 2,
+        "pp": 3,
+        "gf": 3,
+        "gc": 6
+      }
+    },
+    {
+      "pos": 11,
+      "equipo": "Andorra CF",
+      "pts": 15,
+      "pj": 12,
+      "dg": -5,
+      "pg": 4,
+      "pe": 3,
+      "pp": 5,
+      "gf": 14,
+      "gc": 19,
+      "forma": "WLWLD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/17498.png",
+      "equipo_id": 17498,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 0,
+        "pp": 2,
+        "gf": 11,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 3,
+        "pp": 3,
+        "gf": 3,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 12,
+      "equipo": "Épila",
+      "pts": 14,
+      "pj": 12,
+      "dg": 0,
+      "pg": 3,
+      "pe": 5,
+      "pp": 4,
+      "gf": 14,
+      "gc": 14,
+      "forma": "DDLLD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/15329.png",
+      "equipo_id": 15329,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 3,
+        "pp": 2,
+        "gf": 8,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 6,
+        "gc": 6
+      }
+    },
+    {
+      "pos": 13,
+      "equipo": "Binéfar",
+      "pts": 14,
+      "pj": 12,
+      "dg": -1,
+      "pg": 3,
+      "pe": 5,
+      "pp": 4,
+      "gf": 18,
+      "gc": 19,
+      "forma": "LDDDD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9881.png",
+      "equipo_id": 9881,
+      "casa": {
+        "pj": 5,
+        "pg": 0,
+        "pe": 4,
+        "pp": 1,
+        "gf": 5,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 1,
+        "pp": 3,
+        "gf": 13,
+        "gc": 13
+      }
+    },
+    {
+      "pos": 14,
+      "equipo": "Illueca",
+      "pts": 14,
+      "pj": 12,
+      "dg": -3,
+      "pg": 4,
+      "pe": 2,
+      "pp": 6,
+      "gf": 14,
+      "gc": 17,
+      "forma": "WLDLW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9391.png",
+      "equipo_id": 9391,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 7,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 0,
+        "pp": 4,
+        "gf": 7,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 15,
+      "equipo": "CD Sietamo",
+      "pts": 13,
+      "pj": 12,
+      "dg": -3,
+      "pg": 3,
+      "pe": 4,
+      "pp": 5,
+      "gf": 17,
+      "gc": 20,
+      "forma": "LLWWD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/28122.png",
+      "equipo_id": 28122,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 11,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 2,
+        "pp": 3,
+        "gf": 6,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 16,
+      "equipo": "Robres",
+      "pts": 11,
+      "pj": 12,
+      "dg": -7,
+      "pg": 2,
+      "pe": 5,
+      "pp": 5,
+      "gf": 17,
+      "gc": 24,
+      "forma": "WWDDD",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/9888.png",
+      "equipo_id": 9888,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 3,
+        "pp": 2,
+        "gf": 9,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 2,
+        "pp": 3,
+        "gf": 8,
+        "gc": 14
+      }
+    },
+    {
+      "pos": 17,
+      "equipo": "CDJ Tamarite",
+      "pts": 9,
+      "pj": 12,
+      "dg": -13,
+      "pg": 3,
+      "pe": 0,
+      "pp": 9,
+      "gf": 15,
+      "gc": 28,
+      "forma": "LLLLL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/9884.png",
+      "equipo_id": 9884,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 0,
+        "pp": 4,
+        "gf": 8,
+        "gc": 12
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 0,
+        "pp": 5,
+        "gf": 7,
+        "gc": 16
+      }
+    },
+    {
+      "pos": 18,
+      "equipo": "Belchite 97",
+      "pts": 8,
+      "pj": 13,
+      "dg": -15,
+      "pg": 1,
+      "pe": 5,
+      "pp": 7,
+      "gf": 9,
+      "gc": 24,
+      "forma": "WDLDD",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/9880.png",
+      "equipo_id": 9880,
+      "casa": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 4,
+        "pp": 2,
+        "gf": 3,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 1,
+        "pp": 5,
+        "gf": 6,
+        "gc": 16
+      }
+    }
+  ],
+  "movimientos": {
+    "Huesca B": {
+      "antes": 7,
+      "ahora": 7,
+      "cambio": "se mantiene"
+    },
+    "Belchite 97": {
+      "antes": 18,
+      "ahora": 18,
+      "cambio": "se mantiene"
+    }
+  }
+}

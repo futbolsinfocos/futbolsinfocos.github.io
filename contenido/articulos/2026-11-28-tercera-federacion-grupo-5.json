@@ -1,0 +1,807 @@
+{
+  "slug": "2026-11-28-tercera-federacion-grupo-5",
+  "fecha": "2026-11-28",
+  "etiqueta": "Tercera Federación · Grupo 5",
+  "competicion": "Tercera Federación",
+  "grupo": "espana",
+  "prioridad": 2,
+  "titular": "El Vilassar Mar gana en Lleida y sube cuatro puestos; el Montcada y el Badalona empatan a cuatro",
+  "entradilla": "El Vilassar Mar se impone 0-2 al Atlètic Lleida con dos goles en la segunda parte. En San Juan Atlètico de Montcada y Badalona se firmó un 4-4 con ocho goles.",
+  "cuerpo_markdown": "El Vilassar Mar sube cuatro puestos tras ganar 0-2 al Atlètic Lleida, y el San Juan Atletico de Montcada y el Badalona firmaron un 4-4 con ocho goles en la Jornada 13 del Grupo 5 de Tercera Federación.\n\n## San Juan Atletico de Montcada 4-4 Badalona\n\nEl partido más goleador de la jornada se abrió con el gol de R. Simon para el Badalona en el 10, y D. Lopez igualó para el San Juan Atletico de Montcada en el 15. Un gol en propia puerta de Badalona en el 27 dio ventaja al San Juan, y J. Pinol marcó de penalti para el Badalona en el 32. O. Munoz empató en el 42 y A. Alcover, de penalti en el 45 y de nuevo en el 50, dio la ventaja al San Juan Atletico de Montcada. P. Gimeno Lara fijó el 4-4 en el 84 para el Badalona. Ambos equipos siguen en su posición: el San Juan Atletico de Montcada es 11.º con 17 puntos y el Badalona sube al 7.º con 18 puntos.\n\n## Atlètic Lleida 0-2 Vilassar Mar\n\nEl Vilassar Mar se impuso con dos goles de su equipo, en el 45 y en el 90. El Vilassar Mar sube cuatro puestos, del 16 al 12, con 16 puntos. El Atlètic Lleida baja un puesto, del 4 al 5, con 19 puntos.\n\n## Vilanova 0-0 San Cristóbal\n\nEl Vilanova marcó en el 90 en el registro de goleadores, pero el marcador final refleja un 0-0. Revisar el dato antes de publicar. El Vilanova se mantiene segundo con 21 puntos y el San Cristóbal se mantiene 18.º con 12 puntos.\n\n## Cornellà 0-0 Montañesa\n\nUna expulsión de un jugador del Cornellà en el 44 marcó el encuentro sin goles. El Cornellà se mantiene 13.º con 15 puntos y la Montañesa se mantiene primera con 22 puntos.\n\n## Así queda la clasificación\n\nLa Montañesa encabeza la tabla con 22 puntos y se mantiene en la zona de ascenso, seguida por el Vilanova con 21 en la zona de playoff. El Grama, el Pobla Mafumet y el Atlètic Lleida ocupan las plazas de playoff en los puestos 3, 4 y 5 con 19 puntos. En la parte baja, el Mollerussa (16.º, 14 puntos), el L'Escala (17.º, 12 puntos) y el San Cristóbal (18.º, 12 puntos) están en zona de descenso.",
+  "texto_instagram": "⚽ Jornada 13 en Tercera Federación Grupo 5: el Vilassar Mar sube cuatro puestos tras ganar en Lleida, y Montcada y Badalona firman un 4-4 con ocho goles. 🔥\n\nAtlètic Lleida 0-2 Vilassar Mar (45', 90' Vilassar Mar)\nSan Juan Atletico de Montcada 4-4 Badalona (10' R. Simon, 15' D. Lopez, 27' pp Badalona, 32' J. Pinol p, 42' O. Munoz, 45' A. Alcover p, 50' A. Alcover, 84' P. Gimeno Lara)\nVilanova 0-0 San Cristóbal\nCornellà 0-0 Montañesa (expulsión de Cornellà al 44')",
+  "hashtags": [
+    "#TerceraFederación",
+    "#Grupo5",
+    "#TerceraRFEF",
+    "#Jornada13",
+    "#VilassarMar",
+    "#Badalona"
+  ],
+  "imagenes": [
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-5-1.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-5-2.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-5-3.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-5-clasificacion.jpg"
+  ],
+  "partidos": [
+    {
+      "id": 1614035,
+      "fecha": "2026-11-28T17:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 5 - 13",
+      "liga_id": 443,
+      "id_local": 24574,
+      "id_visitante": 9683,
+      "local": "Atlètic Lleida",
+      "visitante": "Vilassar Mar",
+      "escudo_local": "https://media.api-sports.io/football/teams/24574.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9683.png",
+      "goles_local": 0,
+      "goles_visitante": 2,
+      "goleadores": [
+        {
+          "min": 45,
+          "equipo": "Vilassar Mar",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 90,
+          "equipo": "Vilassar Mar",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1614037,
+      "fecha": "2026-11-28T17:45:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 5 - 13",
+      "liga_id": 443,
+      "id_local": 26542,
+      "id_visitante": 9678,
+      "local": "Vilanova",
+      "visitante": "San Cristóbal",
+      "escudo_local": "https://media.api-sports.io/football/teams/26542.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9678.png",
+      "goles_local": 0,
+      "goles_visitante": 0,
+      "goleadores": [
+        {
+          "min": 90,
+          "equipo": "Vilanova",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1614038,
+      "fecha": "2026-11-28T18:15:00+01:00",
+      "estadio": "Nou Municipal de Cornella",
+      "ciudad": "Cornella de Llobregat",
+      "arbitro": null,
+      "jornada": "Group 5 - 13",
+      "liga_id": 443,
+      "id_local": 5258,
+      "id_visitante": 15345,
+      "local": "Cornellà",
+      "visitante": "Montañesa",
+      "escudo_local": "https://media.api-sports.io/football/teams/5258.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/15345.png",
+      "goles_local": 0,
+      "goles_visitante": 0,
+      "goleadores": [],
+      "rojas": [
+        {
+          "min": 44,
+          "equipo": "Cornellà",
+          "jugador": null
+        }
+      ],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1614043,
+      "fecha": "2026-11-28T18:45:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 5 - 13",
+      "liga_id": 443,
+      "id_local": 28102,
+      "id_visitante": 5250,
+      "local": "San Juan Atletico de Montcada",
+      "visitante": "Badalona",
+      "escudo_local": "https://media.api-sports.io/football/teams/28102.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/5250.png",
+      "goles_local": 4,
+      "goles_visitante": 4,
+      "goleadores": [
+        {
+          "min": 10,
+          "equipo": "Badalona",
+          "jugador": "R. Simon",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 15,
+          "equipo": "San Juan Atletico de Montcada",
+          "jugador": "D. Lopez",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 27,
+          "equipo": "Badalona",
+          "jugador": null,
+          "tipo": "Own Goal"
+        },
+        {
+          "min": 32,
+          "equipo": "Badalona",
+          "jugador": "J. Pinol",
+          "tipo": "Penalty"
+        },
+        {
+          "min": 42,
+          "equipo": "San Juan Atletico de Montcada",
+          "jugador": "O. Munoz",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 45,
+          "equipo": "San Juan Atletico de Montcada",
+          "jugador": "A. Alcover",
+          "tipo": "Penalty"
+        },
+        {
+          "min": 50,
+          "equipo": "San Juan Atletico de Montcada",
+          "jugador": "A. Alcover",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 84,
+          "equipo": "Badalona",
+          "jugador": "P. Gimeno Lara",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    }
+  ],
+  "clasificacion": [
+    {
+      "pos": 1,
+      "equipo": "Montañesa",
+      "pts": 22,
+      "pj": 13,
+      "dg": 8,
+      "pg": 6,
+      "pe": 4,
+      "pp": 3,
+      "gf": 16,
+      "gc": 8,
+      "forma": "DDWDW",
+      "zona": "ascenso",
+      "escudo": "https://media.api-sports.io/football/teams/15345.png",
+      "equipo_id": 15345,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 3,
+        "pp": 0,
+        "gf": 9,
+        "gc": 3
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 1,
+        "pp": 3,
+        "gf": 7,
+        "gc": 5
+      }
+    },
+    {
+      "pos": 2,
+      "equipo": "Vilanova",
+      "pts": 21,
+      "pj": 13,
+      "dg": 1,
+      "pg": 5,
+      "pe": 6,
+      "pp": 2,
+      "gf": 14,
+      "gc": 13,
+      "forma": "DDLWW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/26542.png",
+      "equipo_id": 26542,
+      "casa": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 4,
+        "pp": 1,
+        "gf": 7,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 7,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 3,
+      "equipo": "Grama",
+      "pts": 19,
+      "pj": 12,
+      "dg": 10,
+      "pg": 5,
+      "pe": 4,
+      "pp": 3,
+      "gf": 16,
+      "gc": 6,
+      "forma": "WWDDL",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/15344.png",
+      "equipo_id": 15344,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 5,
+        "gc": 3
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 11,
+        "gc": 3
+      }
+    },
+    {
+      "pos": 4,
+      "equipo": "Pobla Mafumet",
+      "pts": 19,
+      "pj": 12,
+      "dg": 3,
+      "pg": 6,
+      "pe": 1,
+      "pp": 5,
+      "gf": 18,
+      "gc": 15,
+      "forma": "WWLLW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9677.png",
+      "equipo_id": 9677,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 0,
+        "pp": 2,
+        "gf": 9,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 9,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 5,
+      "equipo": "Atlètic Lleida",
+      "pts": 19,
+      "pj": 13,
+      "dg": 2,
+      "pg": 5,
+      "pe": 4,
+      "pp": 4,
+      "gf": 18,
+      "gc": 16,
+      "forma": "LDWWL",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/24574.png",
+      "equipo_id": 24574,
+      "casa": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 3,
+        "pp": 2,
+        "gf": 11,
+        "gc": 9
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 7,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 6,
+      "equipo": "Cerdanyola del Vallès",
+      "pts": 19,
+      "pj": 12,
+      "dg": 1,
+      "pg": 5,
+      "pe": 4,
+      "pp": 3,
+      "gf": 14,
+      "gc": 13,
+      "forma": "LWWDW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9670.png",
+      "equipo_id": 9670,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 3,
+        "pp": 0,
+        "gf": 7,
+        "gc": 4
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 7,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 7,
+      "equipo": "Badalona",
+      "pts": 18,
+      "pj": 13,
+      "dg": 4,
+      "pg": 5,
+      "pe": 3,
+      "pp": 5,
+      "gf": 23,
+      "gc": 19,
+      "forma": "DLLWW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/5250.png",
+      "equipo_id": 5250,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 9,
+        "gc": 9
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 2,
+        "pp": 2,
+        "gf": 14,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 8,
+      "equipo": "L'Hospitalet",
+      "pts": 18,
+      "pj": 12,
+      "dg": 2,
+      "pg": 4,
+      "pe": 6,
+      "pp": 2,
+      "gf": 14,
+      "gc": 12,
+      "forma": "LWDLD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9392.png",
+      "equipo_id": 9392,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 1,
+        "pp": 1,
+        "gf": 9,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 5,
+        "pp": 1,
+        "gf": 5,
+        "gc": 6
+      }
+    },
+    {
+      "pos": 9,
+      "equipo": "Europa B",
+      "pts": 17,
+      "pj": 12,
+      "dg": 6,
+      "pg": 5,
+      "pe": 2,
+      "pp": 5,
+      "gf": 18,
+      "gc": 12,
+      "forma": "LLWWW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/24575.png",
+      "equipo_id": 24575,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 0,
+        "pp": 3,
+        "gf": 7,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 11,
+        "gc": 6
+      }
+    },
+    {
+      "pos": 10,
+      "equipo": "Tona",
+      "pts": 17,
+      "pj": 12,
+      "dg": -2,
+      "pg": 5,
+      "pe": 2,
+      "pp": 5,
+      "gf": 10,
+      "gc": 12,
+      "forma": "LWDWD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/20264.png",
+      "equipo_id": 20264,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 0,
+        "pp": 3,
+        "gf": 6,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 4,
+        "gc": 5
+      }
+    },
+    {
+      "pos": 11,
+      "equipo": "San Juan Atletico de Montcada",
+      "pts": 17,
+      "pj": 13,
+      "dg": -5,
+      "pg": 5,
+      "pe": 2,
+      "pp": 6,
+      "gf": 21,
+      "gc": 26,
+      "forma": "DWLWL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/28102.png",
+      "equipo_id": 28102,
+      "casa": {
+        "pj": 7,
+        "pg": 4,
+        "pe": 2,
+        "pp": 1,
+        "gf": 16,
+        "gc": 14
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 0,
+        "pp": 5,
+        "gf": 5,
+        "gc": 12
+      }
+    },
+    {
+      "pos": 12,
+      "equipo": "Vilassar Mar",
+      "pts": 16,
+      "pj": 13,
+      "dg": -4,
+      "pg": 4,
+      "pe": 4,
+      "pp": 5,
+      "gf": 16,
+      "gc": 20,
+      "forma": "WDLWD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9683.png",
+      "equipo_id": 9683,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 8,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 3,
+        "pp": 3,
+        "gf": 8,
+        "gc": 12
+      }
+    },
+    {
+      "pos": 13,
+      "equipo": "Cornellà",
+      "pts": 15,
+      "pj": 13,
+      "dg": 2,
+      "pg": 3,
+      "pe": 6,
+      "pp": 4,
+      "gf": 17,
+      "gc": 15,
+      "forma": "DLWLD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/5258.png",
+      "equipo_id": 5258,
+      "casa": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 4,
+        "pp": 1,
+        "gf": 9,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 2,
+        "pp": 3,
+        "gf": 8,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 14,
+      "equipo": "Martinenc",
+      "pts": 15,
+      "pj": 12,
+      "dg": -5,
+      "pg": 4,
+      "pe": 3,
+      "pp": 5,
+      "gf": 20,
+      "gc": 25,
+      "forma": "WLLLW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/28101.png",
+      "equipo_id": 28101,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 1,
+        "pp": 1,
+        "gf": 15,
+        "gc": 9
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 2,
+        "pp": 4,
+        "gf": 5,
+        "gc": 16
+      }
+    },
+    {
+      "pos": 15,
+      "equipo": "Peralada",
+      "pts": 14,
+      "pj": 12,
+      "dg": 0,
+      "pg": 3,
+      "pe": 5,
+      "pp": 4,
+      "gf": 13,
+      "gc": 13,
+      "forma": "LWLWL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9676.png",
+      "equipo_id": 9676,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 7,
+        "gc": 4
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 4,
+        "pp": 2,
+        "gf": 6,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 16,
+      "equipo": "Mollerussa",
+      "pts": 14,
+      "pj": 12,
+      "dg": -4,
+      "pg": 4,
+      "pe": 2,
+      "pp": 6,
+      "gf": 11,
+      "gc": 15,
+      "forma": "WLLWL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/18096.png",
+      "equipo_id": 18096,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 6,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 0,
+        "pp": 4,
+        "gf": 5,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 17,
+      "equipo": "L'Escala",
+      "pts": 12,
+      "pj": 12,
+      "dg": -4,
+      "pg": 3,
+      "pe": 3,
+      "pp": 6,
+      "gf": 13,
+      "gc": 17,
+      "forma": "WLLLD",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/17528.png",
+      "equipo_id": 17528,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 8,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 5,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 18,
+      "equipo": "San Cristóbal",
+      "pts": 12,
+      "pj": 13,
+      "dg": -15,
+      "pg": 3,
+      "pe": 3,
+      "pp": 7,
+      "gf": 11,
+      "gc": 26,
+      "forma": "DWLLL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/9678.png",
+      "equipo_id": 9678,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 7,
+        "gc": 11
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 1,
+        "pp": 5,
+        "gf": 4,
+        "gc": 15
+      }
+    }
+  ],
+  "movimientos": {
+    "Montañesa": {
+      "antes": 1,
+      "ahora": 1,
+      "cambio": "se mantiene"
+    },
+    "Vilanova": {
+      "antes": 2,
+      "ahora": 2,
+      "cambio": "se mantiene"
+    },
+    "Atlètic Lleida": {
+      "antes": 4,
+      "ahora": 5,
+      "cambio": "baja 1 puesto"
+    },
+    "Badalona": {
+      "antes": 9,
+      "ahora": 7,
+      "cambio": "sube 2 puestos"
+    },
+    "San Juan Atletico de Montcada": {
+      "antes": 11,
+      "ahora": 11,
+      "cambio": "se mantiene"
+    },
+    "Vilassar Mar": {
+      "antes": 16,
+      "ahora": 12,
+      "cambio": "sube 4 puestos"
+    },
+    "Cornellà": {
+      "antes": 13,
+      "ahora": 13,
+      "cambio": "se mantiene"
+    },
+    "San Cristóbal": {
+      "antes": 18,
+      "ahora": 18,
+      "cambio": "se mantiene"
+    }
+  }
+}

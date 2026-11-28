@@ -1,0 +1,788 @@
+{
+  "slug": "2026-11-28-tercera-federacion-grupo-9",
+  "fecha": "2026-11-28",
+  "etiqueta": "Tercera Federación · Grupo 9",
+  "competicion": "Tercera Federación",
+  "grupo": "espana",
+  "prioridad": 2,
+  "titular": "Motril golea 3-0 al Melilla, que sigue líder, y el Alhaurino gana al Atlético de Marbella",
+  "entradilla": "Motril y Málaga B ganan por goleada en la jornada 13 del Grupo 9. El Motril sube al segundo puesto y el Alhaurino sube dos puestos tras golear al Atlético de Marbella.",
+  "cuerpo_markdown": "La jornada 13 del Grupo 9 de Tercera Federación deja dos goleadas, la del Motril al Melilla (3-0) y la del Málaga B al Ciudad de Torredonjimeno (4-1), y un Alhaurino que sube dos puestos tras golear 0-3 al Atlético de Marbella.\n\n## Motril 3-0 Melilla\n\nEl Motril se impuso con tres goles de M. Lucero en el 29 y de M. Corral Tapia en el 34 y en el 58. El Melilla se quedó con diez desde el minuto 67, cuando A. Marcos vio la roja. El resultado sitúa al Motril segundo, tras subir dos puestos, con 26 puntos. El Melilla se mantiene primero con 27.\n\n## Málaga B 4-1 Ciudad de Torredonjimeno\n\nEl Málaga B marcó por medio de C. Sarria en el 8, G. Perea en el 45 y en el 79 y M. Rosa en el 88. Un penalti fallado por el Málaga B en el 35 no llegó a cambiar el marcador. Pekes marcó para el Ciudad de Torredonjimeno en el 88, y el mismo equipo vio una roja en el 90. El Málaga B se mantiene quinto con 25 puntos. El Ciudad de Torredonjimeno baja dos puestos y queda cuarto, con 26 puntos.\n\n## Atlético de Marbella 0-3 Alhaurino\n\nEl Alhaurino marcó tres goles, dos de ellos en la primera parte. S. T. Oliva marcó de penalti en el 32 y de nuevo en el 45, e Y. Ariza en el 34. El Alhaurino sube dos puestos y queda undécimo con 16 puntos. El Atlético de Marbella se mantiene decimosexto con 7 puntos, en zona de descenso.\n\n## Así queda la clasificación\n\nEl Melilla encabeza la tabla con 27 puntos, seguido del Motril con 26. Arenas Armilla y Ciudad de Torredonjimeno tienen también 26 puntos y ocupan la tercera y la cuarta plaza. La zona de play-off la completa el Málaga B, quinto con 25. En la parte baja, el Atlético de Marbella ocupa el puesto 16 con 7 puntos, a uno del Mancha Real, que es 15º con 8. Cantoria (5 puntos) y Malaga City (4) cierran la tabla en zona de descenso.",
+  "texto_instagram": "🏆 Jornada 13 del Grupo 9: el Motril golea 3-0 al Melilla y sube al segundo puesto, y el Melilla sigue líder ⚽\n\nMotril 3-0 Melilla\nM. Lucero (29'), M. Corral Tapia (34' y 58'). Roja para A. Marcos (Melilla, 67')\n\nMálaga B 4-1 Ciudad de Torredonjimeno\nC. Sarria (8'), G. Perea (45' y 79'), M. Rosa (88') / Pekes (88' para el Ciudad de Torredonjimeno)\n\nAtlético de Marbella 0-3 Alhaurino\nS. T. Oliva (32' de penalti y 45'), Y. Ariza (34')\n\n📊 Clasificación: el Melilla lidera con 27 puntos y el Atlético de Marbella ocupa el puesto 16 con 7 puntos, en zona de descenso ⚽",
+  "hashtags": [
+    "#TerceraFederacion",
+    "#Motril",
+    "#Melilla",
+    "#MalagaB",
+    "#Alhaurino",
+    "#AtleticoDeMarbella",
+    "#Grupo9"
+  ],
+  "imagenes": [
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-9-1.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-9-2.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-9-clasificacion.jpg"
+  ],
+  "partidos": [
+    {
+      "id": 1615266,
+      "fecha": "2026-11-28T18:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 9 - 13",
+      "liga_id": 447,
+      "id_local": 9751,
+      "id_visitante": 5268,
+      "local": "Motril",
+      "visitante": "Melilla",
+      "escudo_local": "https://media.api-sports.io/football/teams/9751.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/5268.png",
+      "goles_local": 3,
+      "goles_visitante": 0,
+      "goleadores": [
+        {
+          "min": 29,
+          "equipo": "Motril",
+          "jugador": "M. Lucero",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 34,
+          "equipo": "Motril",
+          "jugador": "M. Corral Tapia",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 58,
+          "equipo": "Motril",
+          "jugador": "M. Corral Tapia",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [
+        {
+          "min": 67,
+          "equipo": "Melilla",
+          "jugador": "A. Marcos"
+        }
+      ],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1615260,
+      "fecha": "2026-11-28T18:15:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 9 - 13",
+      "liga_id": 447,
+      "id_local": 28107,
+      "id_visitante": 15357,
+      "local": "Atletico de Marbella",
+      "visitante": "Alhaurino",
+      "escudo_local": "https://media.api-sports.io/football/teams/28107.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/15357.png",
+      "goles_local": 0,
+      "goles_visitante": 3,
+      "goleadores": [
+        {
+          "min": 32,
+          "equipo": "Alhaurino",
+          "jugador": "S. T. Oliva",
+          "tipo": "Penalty"
+        },
+        {
+          "min": 34,
+          "equipo": "Alhaurino",
+          "jugador": "Y. Ariza",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 45,
+          "equipo": "Alhaurino",
+          "jugador": "S. T. Oliva",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1615265,
+      "fecha": "2026-11-28T19:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 9 - 13",
+      "liga_id": 447,
+      "id_local": 9752,
+      "id_visitante": 9743,
+      "local": "Málaga B",
+      "visitante": "Ciudad de Torredonjimeno",
+      "escudo_local": "https://media.api-sports.io/football/teams/9752.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9743.png",
+      "goles_local": 4,
+      "goles_visitante": 1,
+      "goleadores": [
+        {
+          "min": 8,
+          "equipo": "Málaga B",
+          "jugador": "C. Sarria",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 45,
+          "equipo": "Málaga B",
+          "jugador": "G. Perea",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 79,
+          "equipo": "Málaga B",
+          "jugador": "G. Perea",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 88,
+          "equipo": "Ciudad de Torredonjimeno",
+          "jugador": "Pekes",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 88,
+          "equipo": "Málaga B",
+          "jugador": "M. Rosa",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [
+        {
+          "min": 90,
+          "equipo": "Ciudad de Torredonjimeno",
+          "jugador": null
+        }
+      ],
+      "penaltis_fallados": [
+        {
+          "min": 35,
+          "equipo": "Málaga B",
+          "jugador": null
+        }
+      ],
+      "estadisticas": null
+    }
+  ],
+  "clasificacion": [
+    {
+      "pos": 1,
+      "equipo": "Melilla",
+      "pts": 27,
+      "pj": 13,
+      "dg": 9,
+      "pg": 8,
+      "pe": 3,
+      "pp": 2,
+      "gf": 20,
+      "gc": 11,
+      "forma": "LDWDD",
+      "zona": "ascenso",
+      "escudo": "https://media.api-sports.io/football/teams/5268.png",
+      "equipo_id": 5268,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 2,
+        "pp": 0,
+        "gf": 10,
+        "gc": 1
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 4,
+        "pe": 1,
+        "pp": 2,
+        "gf": 10,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 2,
+      "equipo": "Motril",
+      "pts": 26,
+      "pj": 13,
+      "dg": 13,
+      "pg": 7,
+      "pe": 5,
+      "pp": 1,
+      "gf": 23,
+      "gc": 10,
+      "forma": "WWWDD",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9751.png",
+      "equipo_id": 9751,
+      "casa": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 3,
+        "pp": 1,
+        "gf": 14,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 2,
+        "pp": 0,
+        "gf": 9,
+        "gc": 4
+      }
+    },
+    {
+      "pos": 3,
+      "equipo": "Arenas Armilla",
+      "pts": 26,
+      "pj": 12,
+      "dg": 11,
+      "pg": 7,
+      "pe": 5,
+      "pp": 0,
+      "gf": 21,
+      "gc": 10,
+      "forma": "WDWDW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/20272.png",
+      "equipo_id": 20272,
+      "casa": {
+        "pj": 6,
+        "pg": 5,
+        "pe": 1,
+        "pp": 0,
+        "gf": 14,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 4,
+        "pp": 0,
+        "gf": 7,
+        "gc": 4
+      }
+    },
+    {
+      "pos": 4,
+      "equipo": "Ciudad de Torredonjimeno",
+      "pts": 26,
+      "pj": 13,
+      "dg": 8,
+      "pg": 8,
+      "pe": 2,
+      "pp": 3,
+      "gf": 25,
+      "gc": 17,
+      "forma": "LWWWW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9743.png",
+      "equipo_id": 9743,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 1,
+        "pp": 1,
+        "gf": 14,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 4,
+        "pe": 1,
+        "pp": 2,
+        "gf": 11,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 5,
+      "equipo": "Málaga B",
+      "pts": 25,
+      "pj": 13,
+      "dg": 14,
+      "pg": 7,
+      "pe": 4,
+      "pp": 2,
+      "gf": 27,
+      "gc": 13,
+      "forma": "WWDWD",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9752.png",
+      "equipo_id": 9752,
+      "casa": {
+        "pj": 7,
+        "pg": 4,
+        "pe": 3,
+        "pp": 0,
+        "gf": 17,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 10,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 6,
+      "equipo": "Almería B",
+      "pts": 19,
+      "pj": 12,
+      "dg": 5,
+      "pg": 5,
+      "pe": 4,
+      "pp": 3,
+      "gf": 14,
+      "gc": 9,
+      "forma": "LLDDD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9741.png",
+      "equipo_id": 9741,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 10,
+        "gc": 5
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 4,
+        "gc": 4
+      }
+    },
+    {
+      "pos": 7,
+      "equipo": "UD San Pedro",
+      "pts": 19,
+      "pj": 12,
+      "dg": 0,
+      "pg": 6,
+      "pe": 1,
+      "pp": 5,
+      "gf": 16,
+      "gc": 16,
+      "forma": "DWLWL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/17562.png",
+      "equipo_id": 17562,
+      "casa": {
+        "pj": 6,
+        "pg": 5,
+        "pe": 0,
+        "pp": 1,
+        "gf": 11,
+        "gc": 4
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 5,
+        "gc": 12
+      }
+    },
+    {
+      "pos": 8,
+      "equipo": "Marbelli",
+      "pts": 18,
+      "pj": 12,
+      "dg": 0,
+      "pg": 5,
+      "pe": 3,
+      "pp": 4,
+      "gf": 9,
+      "gc": 9,
+      "forma": "WLLDD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/24960.png",
+      "equipo_id": 24960,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 4,
+        "gc": 4
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 5,
+        "gc": 5
+      }
+    },
+    {
+      "pos": 9,
+      "equipo": "Churriana Vega",
+      "pts": 16,
+      "pj": 12,
+      "dg": 4,
+      "pg": 4,
+      "pe": 4,
+      "pp": 4,
+      "gf": 16,
+      "gc": 12,
+      "forma": "DLWDD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/26547.png",
+      "equipo_id": 26547,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 10,
+        "gc": 5
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 3,
+        "pp": 2,
+        "gf": 6,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 10,
+      "equipo": "Granada B",
+      "pts": 16,
+      "pj": 12,
+      "dg": 3,
+      "pg": 4,
+      "pe": 4,
+      "pp": 4,
+      "gf": 12,
+      "gc": 9,
+      "forma": "LWDDD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9599.png",
+      "equipo_id": 9599,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 1,
+        "pp": 1,
+        "gf": 10,
+        "gc": 3
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 3,
+        "pp": 3,
+        "gf": 2,
+        "gc": 6
+      }
+    },
+    {
+      "pos": 11,
+      "equipo": "Alhaurino",
+      "pts": 16,
+      "pj": 13,
+      "dg": 0,
+      "pg": 4,
+      "pe": 4,
+      "pp": 5,
+      "gf": 17,
+      "gc": 17,
+      "forma": "WDWLL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/15357.png",
+      "equipo_id": 15357,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 10,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 2,
+        "pp": 3,
+        "gf": 7,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 12,
+      "equipo": "Huétor Vega",
+      "pts": 16,
+      "pj": 12,
+      "dg": -1,
+      "pg": 4,
+      "pe": 4,
+      "pp": 4,
+      "gf": 17,
+      "gc": 18,
+      "forma": "WLWWD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9747.png",
+      "equipo_id": 9747,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 9,
+        "gc": 4
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 2,
+        "pp": 3,
+        "gf": 8,
+        "gc": 14
+      }
+    },
+    {
+      "pos": 13,
+      "equipo": "Torre del Mar",
+      "pts": 13,
+      "pj": 12,
+      "dg": -2,
+      "pg": 3,
+      "pe": 4,
+      "pp": 5,
+      "gf": 10,
+      "gc": 12,
+      "forma": "DLWDD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/17558.png",
+      "equipo_id": 17558,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 4,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 3,
+        "pp": 2,
+        "gf": 6,
+        "gc": 6
+      }
+    },
+    {
+      "pos": 14,
+      "equipo": "Atlético Porcuna",
+      "pts": 13,
+      "pj": 12,
+      "dg": -10,
+      "pg": 3,
+      "pe": 4,
+      "pp": 5,
+      "gf": 13,
+      "gc": 23,
+      "forma": "LLDDD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/7523.png",
+      "equipo_id": 7523,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 8,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 3,
+        "pp": 3,
+        "gf": 5,
+        "gc": 17
+      }
+    },
+    {
+      "pos": 15,
+      "equipo": "Mancha Real",
+      "pts": 8,
+      "pj": 12,
+      "dg": -10,
+      "pg": 1,
+      "pe": 5,
+      "pp": 6,
+      "gf": 8,
+      "gc": 18,
+      "forma": "LDDLD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9749.png",
+      "equipo_id": 9749,
+      "casa": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 4,
+        "pp": 2,
+        "gf": 6,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 2,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 16,
+      "equipo": "Atletico de Marbella",
+      "pts": 7,
+      "pj": 13,
+      "dg": -15,
+      "pg": 1,
+      "pe": 4,
+      "pp": 8,
+      "gf": 7,
+      "gc": 22,
+      "forma": "LLLLD",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/28107.png",
+      "equipo_id": 28107,
+      "casa": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 2,
+        "pp": 4,
+        "gf": 3,
+        "gc": 9
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 2,
+        "pp": 4,
+        "gf": 4,
+        "gc": 13
+      }
+    },
+    {
+      "pos": 17,
+      "equipo": "Cantoria",
+      "pts": 5,
+      "pj": 12,
+      "dg": -12,
+      "pg": 0,
+      "pe": 5,
+      "pp": 7,
+      "gf": 6,
+      "gc": 18,
+      "forma": "LDLDL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/28108.png",
+      "equipo_id": 28108,
+      "casa": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 5,
+        "pp": 1,
+        "gf": 4,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 0,
+        "pp": 6,
+        "gf": 2,
+        "gc": 12
+      }
+    },
+    {
+      "pos": 18,
+      "equipo": "Malaga City",
+      "pts": 4,
+      "pj": 12,
+      "dg": -17,
+      "pg": 1,
+      "pe": 1,
+      "pp": 10,
+      "gf": 8,
+      "gc": 25,
+      "forma": "DWLLL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/24962.png",
+      "equipo_id": 24962,
+      "casa": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 1,
+        "pp": 5,
+        "gf": 4,
+        "gc": 9
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 0,
+        "pp": 5,
+        "gf": 4,
+        "gc": 16
+      }
+    }
+  ],
+  "movimientos": {
+    "Melilla": {
+      "antes": 1,
+      "ahora": 1,
+      "cambio": "se mantiene"
+    },
+    "Motril": {
+      "antes": 4,
+      "ahora": 2,
+      "cambio": "sube 2 puestos"
+    },
+    "Ciudad de Torredonjimeno": {
+      "antes": 2,
+      "ahora": 4,
+      "cambio": "baja 2 puestos"
+    },
+    "Málaga B": {
+      "antes": 5,
+      "ahora": 5,
+      "cambio": "se mantiene"
+    },
+    "Alhaurino": {
+      "antes": 13,
+      "ahora": 11,
+      "cambio": "sube 2 puestos"
+    },
+    "Atletico de Marbella": {
+      "antes": 16,
+      "ahora": 16,
+      "cambio": "se mantiene"
+    }
+  }
+}

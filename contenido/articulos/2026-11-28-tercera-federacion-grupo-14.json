@@ -1,0 +1,845 @@
+{
+  "slug": "2026-11-28-tercera-federacion-grupo-14",
+  "fecha": "2026-11-28",
+  "etiqueta": "Tercera Federación · Grupo 14",
+  "competicion": "Tercera Federación",
+  "grupo": "espana",
+  "prioridad": 2,
+  "titular": "Jaraíz golea al Gévora y sube al sexto puesto; Azuaga sigue líder",
+  "entradilla": "El Jaraíz ganó 3-0 al Gévora con tres goles en la segunda mitad y escaló a la sexta plaza. El Azuaga, con 1-0 al Plasencia, mantiene el liderato.",
+  "cuerpo_markdown": "El Jaraíz goleó 3-0 al Gévora en la Jornada 13 de Tercera Federación, Grupo 14, y subió al sexto puesto. El Azuaga se mantiene líder tras ganar 1-0 al Plasencia. El Moralo se impuso 2-1 al Villafranca en una jornada con cuatro victorias locales y dos visitantes.\n\n## Jaraíz 3-0 Gévora\n\nEl Jaraíz goleó al Gévora por 3-0. Los goles llegaron en el 64, el 69 y el 82. El resultado sitúa al Jaraíz en el sexto puesto con 21 puntos, tras subir un puesto según la clasificación. El Gévora cae al puesto 13, con 15 puntos, después de bajar dos puestos.\n\n## Villafranca 1-2 Moralo\n\nEl Moralo ganó 2-1 al Villafranca. El Villafranca marcó en el 69 con K. C. Achodo, y el Moralo respondió con goles en el 71 y el 76. El Moralo se mantiene en el quinto puesto con 24 puntos. El Villafranca se mantiene en el octavo puesto con 17 puntos.\n\n## Atlético Pueblonuevo 3-2 Montijo\n\nEl Atlético Pueblonuevo ganó 3-2 al Montijo. El Atlético se mantiene en el puesto 17 con 8 puntos. El Montijo permanece en el puesto 16 con 9 puntos.\n\n## Cabeza Buey 1-0 Quintana\n\nEl Cabeza Buey ganó 1-0 al Quintana con gol de J. Gonzalez en el 46. El Cabeza Buey sube tres puestos hasta el décimo con 17 puntos. El Quintana baja un puesto hasta el undécimo con 15 puntos.\n\n## Azuaga 1-0 Plasencia\n\nEl Azuaga ganó 1-0 al Plasencia con gol de K. Sanchez en el 8. El Azuaga sube un puesto hasta el primero con 29 puntos. El Plasencia se mantiene en el puesto 15 con 12 puntos.\n\n## CD Zafra 0-0 Santa Amalia\n\nEl CD Zafra y el Santa Amalia empataron 0-0. El Zafra se mantiene en el noveno puesto con 17 puntos. El Santa Amalia se mantiene en el puesto 14 con 13 puntos.\n\n## Así queda la clasificación\n\nEl Azuaga lidera con 29 puntos, por delante del Castuera y el Llerenense, con 26 cada uno. El Villanovense ocupa la cuarta plaza con 24 puntos. En la parte baja, el Atlético Pueblonuevo es decimoséptimo con 8 puntos y el Guadiana, último, tiene 1 punto. La clasificación no indica zonas de playoff, ascenso ni descenso.",
+  "texto_instagram": "Jaraíz 3-0 Gévora: Goles de Jaraíz en el 64, 69 y 82, y sube al sexto puesto. Azuaga sigue líder tras ganar al Plasencia.\n\nJaraíz 3-0 Gévora ⚽ (64', 69', 82' Jaraíz)\nVillafranca 1-2 Moralo ⚽ (69' Villafranca; 71', 76' Moralo)\nAtlético Pueblonuevo 3-2 Montijo\nCabeza Buey 1-0 Quintana ⚽ (46' J. Gonzalez)\nAzuaga 1-0 Plasencia ⚽ (8' K. Sanchez)\nCD Zafra 0-0 Santa Amalia 🏟️",
+  "hashtags": [
+    "#TerceraFederacion",
+    "#Grupo14",
+    "#Jaraiz",
+    "#Azuaga",
+    "#Moralo"
+  ],
+  "imagenes": [
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-14-1.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-14-2.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-14-3.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-14-clasificacion.jpg"
+  ],
+  "partidos": [
+    {
+      "id": 1616793,
+      "fecha": "2026-11-28T16:15:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 14 - 13",
+      "liga_id": 452,
+      "id_local": 18094,
+      "id_visitante": 25032,
+      "local": "Jaraíz",
+      "visitante": "Gévora",
+      "escudo_local": "https://media.api-sports.io/football/teams/18094.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/25032.png",
+      "goles_local": 3,
+      "goles_visitante": 0,
+      "goleadores": [
+        {
+          "min": 64,
+          "equipo": "Jaraíz",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 69,
+          "equipo": "Jaraíz",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 82,
+          "equipo": "Jaraíz",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1616790,
+      "fecha": "2026-11-28T16:30:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 14 - 13",
+      "liga_id": 452,
+      "id_local": 26552,
+      "id_visitante": 28119,
+      "local": "Cabeza Buey",
+      "visitante": "Quintana",
+      "escudo_local": "https://media.api-sports.io/football/teams/26552.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/28119.png",
+      "goles_local": 1,
+      "goles_visitante": 0,
+      "goleadores": [
+        {
+          "min": 46,
+          "equipo": "Cabeza Buey",
+          "jugador": "J. Gonzalez",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1616789,
+      "fecha": "2026-11-28T17:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 14 - 13",
+      "liga_id": 452,
+      "id_local": 9826,
+      "id_visitante": 9838,
+      "local": "Azuaga",
+      "visitante": "Plasencia",
+      "escudo_local": "https://media.api-sports.io/football/teams/9826.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9838.png",
+      "goles_local": 1,
+      "goles_visitante": 0,
+      "goleadores": [
+        {
+          "min": 8,
+          "equipo": "Azuaga",
+          "jugador": "K. Sanchez",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1616791,
+      "fecha": "2026-11-28T17:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 14 - 13",
+      "liga_id": 452,
+      "id_local": 28118,
+      "id_visitante": 20448,
+      "local": "CD Zafra",
+      "visitante": "Santa Amalia",
+      "escudo_local": "https://media.api-sports.io/football/teams/28118.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/20448.png",
+      "goles_local": 0,
+      "goles_visitante": 0,
+      "goleadores": [],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1616796,
+      "fecha": "2026-11-28T17:30:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 14 - 13",
+      "liga_id": 452,
+      "id_local": 9479,
+      "id_visitante": 9836,
+      "local": "Villafranca",
+      "visitante": "Moralo",
+      "escudo_local": "https://media.api-sports.io/football/teams/9479.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9836.png",
+      "goles_local": 1,
+      "goles_visitante": 2,
+      "goleadores": [
+        {
+          "min": 69,
+          "equipo": "Villafranca",
+          "jugador": "K. C. Achodo",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 71,
+          "equipo": "Moralo",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 76,
+          "equipo": "Moralo",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1616795,
+      "fecha": "2026-11-28T18:30:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 14 - 13",
+      "liga_id": 452,
+      "id_local": 20279,
+      "id_visitante": 9835,
+      "local": "Atlético Pueblonuevo",
+      "visitante": "Montijo",
+      "escudo_local": "https://media.api-sports.io/football/teams/20279.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9835.png",
+      "goles_local": 3,
+      "goles_visitante": 2,
+      "goleadores": [],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    }
+  ],
+  "clasificacion": [
+    {
+      "pos": 1,
+      "equipo": "Azuaga",
+      "pts": 29,
+      "pj": 13,
+      "dg": 13,
+      "pg": 9,
+      "pe": 2,
+      "pp": 2,
+      "gf": 22,
+      "gc": 9,
+      "forma": "WLWDD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9826.png",
+      "equipo_id": 9826,
+      "casa": {
+        "pj": 7,
+        "pg": 6,
+        "pe": 1,
+        "pp": 0,
+        "gf": 13,
+        "gc": 2
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 9,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 2,
+      "equipo": "Castuera",
+      "pts": 26,
+      "pj": 12,
+      "dg": 14,
+      "pg": 8,
+      "pe": 2,
+      "pp": 2,
+      "gf": 20,
+      "gc": 6,
+      "forma": "WWWWD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/22149.png",
+      "equipo_id": 22149,
+      "casa": {
+        "pj": 6,
+        "pg": 5,
+        "pe": 1,
+        "pp": 0,
+        "gf": 14,
+        "gc": 0
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 6,
+        "gc": 6
+      }
+    },
+    {
+      "pos": 3,
+      "equipo": "Llerenense",
+      "pts": 26,
+      "pj": 12,
+      "dg": 10,
+      "pg": 7,
+      "pe": 5,
+      "pp": 0,
+      "gf": 15,
+      "gc": 5,
+      "forma": "WDDDD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9833.png",
+      "equipo_id": 9833,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 2,
+        "pp": 0,
+        "gf": 9,
+        "gc": 3
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 3,
+        "pp": 0,
+        "gf": 6,
+        "gc": 2
+      }
+    },
+    {
+      "pos": 4,
+      "equipo": "Villanovense",
+      "pts": 24,
+      "pj": 12,
+      "dg": 12,
+      "pg": 7,
+      "pe": 3,
+      "pp": 2,
+      "gf": 17,
+      "gc": 5,
+      "forma": "WWDDW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/5282.png",
+      "equipo_id": 5282,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 1,
+        "pp": 1,
+        "gf": 10,
+        "gc": 2
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 7,
+        "gc": 3
+      }
+    },
+    {
+      "pos": 5,
+      "equipo": "Moralo",
+      "pts": 24,
+      "pj": 13,
+      "dg": 3,
+      "pg": 7,
+      "pe": 3,
+      "pp": 3,
+      "gf": 18,
+      "gc": 15,
+      "forma": "WLLWL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9836.png",
+      "equipo_id": 9836,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 7,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 4,
+        "pe": 2,
+        "pp": 1,
+        "gf": 11,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 6,
+      "equipo": "Jaraíz",
+      "pts": 21,
+      "pj": 13,
+      "dg": 10,
+      "pg": 6,
+      "pe": 3,
+      "pp": 4,
+      "gf": 23,
+      "gc": 13,
+      "forma": "WWWWD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/18094.png",
+      "equipo_id": 18094,
+      "casa": {
+        "pj": 8,
+        "pg": 5,
+        "pe": 2,
+        "pp": 1,
+        "gf": 17,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 5,
+        "pg": 1,
+        "pe": 1,
+        "pp": 3,
+        "gf": 6,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 7,
+      "equipo": "Puebla Calzada",
+      "pts": 20,
+      "pj": 12,
+      "dg": 7,
+      "pg": 6,
+      "pe": 2,
+      "pp": 4,
+      "gf": 20,
+      "gc": 13,
+      "forma": "WLWWW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/24613.png",
+      "equipo_id": 24613,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 0,
+        "pp": 2,
+        "gf": 11,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 9,
+        "gc": 6
+      }
+    },
+    {
+      "pos": 8,
+      "equipo": "Villafranca",
+      "pts": 17,
+      "pj": 13,
+      "dg": 3,
+      "pg": 5,
+      "pe": 2,
+      "pp": 6,
+      "gf": 23,
+      "gc": 20,
+      "forma": "LWDWL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9479.png",
+      "equipo_id": 9479,
+      "casa": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 2,
+        "pp": 4,
+        "gf": 7,
+        "gc": 12
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 0,
+        "pp": 2,
+        "gf": 16,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 9,
+      "equipo": "CD Zafra",
+      "pts": 17,
+      "pj": 13,
+      "dg": 3,
+      "pg": 4,
+      "pe": 5,
+      "pp": 4,
+      "gf": 18,
+      "gc": 15,
+      "forma": "DWLDW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/28118.png",
+      "equipo_id": 28118,
+      "casa": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 4,
+        "pp": 1,
+        "gf": 10,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 8,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 10,
+      "equipo": "Cabeza Buey",
+      "pts": 17,
+      "pj": 13,
+      "dg": 1,
+      "pg": 4,
+      "pe": 5,
+      "pp": 4,
+      "gf": 16,
+      "gc": 15,
+      "forma": "WDLLW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/26552.png",
+      "equipo_id": 26552,
+      "casa": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 1,
+        "pp": 3,
+        "gf": 8,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 4,
+        "pp": 1,
+        "gf": 8,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 11,
+      "equipo": "Quintana",
+      "pts": 15,
+      "pj": 13,
+      "dg": 0,
+      "pg": 3,
+      "pe": 6,
+      "pp": 4,
+      "gf": 13,
+      "gc": 13,
+      "forma": "LDDDW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/28119.png",
+      "equipo_id": 28119,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 4,
+        "pp": 1,
+        "gf": 8,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 2,
+        "pp": 3,
+        "gf": 5,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 12,
+      "equipo": "Jerez",
+      "pts": 15,
+      "pj": 12,
+      "dg": -3,
+      "pg": 4,
+      "pe": 3,
+      "pp": 5,
+      "gf": 16,
+      "gc": 19,
+      "forma": "LWLDL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9832.png",
+      "equipo_id": 9832,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 3,
+        "pp": 1,
+        "gf": 7,
+        "gc": 5
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 0,
+        "pp": 4,
+        "gf": 9,
+        "gc": 14
+      }
+    },
+    {
+      "pos": 13,
+      "equipo": "Gévora",
+      "pts": 15,
+      "pj": 13,
+      "dg": -6,
+      "pg": 4,
+      "pe": 3,
+      "pp": 6,
+      "gf": 17,
+      "gc": 23,
+      "forma": "LLWDL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/25032.png",
+      "equipo_id": 25032,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 11,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 2,
+        "pp": 4,
+        "gf": 6,
+        "gc": 15
+      }
+    },
+    {
+      "pos": 14,
+      "equipo": "Santa Amalia",
+      "pts": 13,
+      "pj": 13,
+      "dg": -2,
+      "pg": 2,
+      "pe": 7,
+      "pp": 4,
+      "gf": 14,
+      "gc": 16,
+      "forma": "DLLWD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/20448.png",
+      "equipo_id": 20448,
+      "casa": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 3,
+        "pp": 2,
+        "gf": 14,
+        "gc": 12
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 4,
+        "pp": 2,
+        "gf": 0,
+        "gc": 4
+      }
+    },
+    {
+      "pos": 15,
+      "equipo": "Plasencia",
+      "pts": 12,
+      "pj": 13,
+      "dg": -7,
+      "pg": 2,
+      "pe": 6,
+      "pp": 5,
+      "gf": 11,
+      "gc": 18,
+      "forma": "LDWLD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9838.png",
+      "equipo_id": 9838,
+      "casa": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 4,
+        "pp": 2,
+        "gf": 4,
+        "gc": 9
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 2,
+        "pp": 3,
+        "gf": 7,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 16,
+      "equipo": "Montijo",
+      "pts": 9,
+      "pj": 13,
+      "dg": -10,
+      "pg": 2,
+      "pe": 3,
+      "pp": 8,
+      "gf": 12,
+      "gc": 22,
+      "forma": "LDLLL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9835.png",
+      "equipo_id": 9835,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 7,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 0,
+        "pe": 2,
+        "pp": 5,
+        "gf": 5,
+        "gc": 14
+      }
+    },
+    {
+      "pos": 17,
+      "equipo": "Atlético Pueblonuevo",
+      "pts": 8,
+      "pj": 13,
+      "dg": -18,
+      "pg": 1,
+      "pe": 5,
+      "pp": 7,
+      "gf": 15,
+      "gc": 33,
+      "forma": "WLDLD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/20279.png",
+      "equipo_id": 20279,
+      "casa": {
+        "pj": 5,
+        "pg": 1,
+        "pe": 1,
+        "pp": 3,
+        "gf": 6,
+        "gc": 11
+      },
+      "fuera": {
+        "pj": 8,
+        "pg": 0,
+        "pe": 4,
+        "pp": 4,
+        "gf": 9,
+        "gc": 22
+      }
+    },
+    {
+      "pos": 18,
+      "equipo": "Guadiana",
+      "pts": 1,
+      "pj": 12,
+      "dg": -30,
+      "pg": 0,
+      "pe": 1,
+      "pp": 11,
+      "gf": 4,
+      "gc": 34,
+      "forma": "LLLLL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/28117.png",
+      "equipo_id": 28117,
+      "casa": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 1,
+        "pp": 5,
+        "gf": 3,
+        "gc": 15
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 0,
+        "pp": 6,
+        "gf": 1,
+        "gc": 19
+      }
+    }
+  ],
+  "movimientos": {
+    "Azuaga": {
+      "antes": 2,
+      "ahora": 1,
+      "cambio": "sube 1 puesto"
+    },
+    "Moralo": {
+      "antes": 5,
+      "ahora": 5,
+      "cambio": "se mantiene"
+    },
+    "Jaraíz": {
+      "antes": 7,
+      "ahora": 6,
+      "cambio": "sube 1 puesto"
+    },
+    "Villafranca": {
+      "antes": 8,
+      "ahora": 8,
+      "cambio": "se mantiene"
+    },
+    "CD Zafra": {
+      "antes": 9,
+      "ahora": 9,
+      "cambio": "se mantiene"
+    },
+    "Cabeza Buey": {
+      "antes": 13,
+      "ahora": 10,
+      "cambio": "sube 3 puestos"
+    },
+    "Quintana": {
+      "antes": 10,
+      "ahora": 11,
+      "cambio": "baja 1 puesto"
+    },
+    "Gévora": {
+      "antes": 11,
+      "ahora": 13,
+      "cambio": "baja 2 puestos"
+    },
+    "Santa Amalia": {
+      "antes": 14,
+      "ahora": 14,
+      "cambio": "se mantiene"
+    },
+    "Plasencia": {
+      "antes": 15,
+      "ahora": 15,
+      "cambio": "se mantiene"
+    },
+    "Montijo": {
+      "antes": 16,
+      "ahora": 16,
+      "cambio": "se mantiene"
+    },
+    "Atlético Pueblonuevo": {
+      "antes": 17,
+      "ahora": 17,
+      "cambio": "se mantiene"
+    }
+  }
+}

@@ -1,0 +1,761 @@
+{
+  "slug": "2026-11-28-tercera-federacion-grupo-1",
+  "fecha": "2026-11-28",
+  "etiqueta": "Tercera Federación · Grupo 1",
+  "competicion": "Tercera Federación",
+  "grupo": "espana",
+  "prioridad": 2,
+  "titular": "El Boiro sigue líder tras ganar al Lalin y el Pontevedra B goleó al Celtiga",
+  "entradilla": "El Pontevedra B golea 3-0 al Celtiga, que se queda con diez tras la expulsión del 79, y sube a la segunda posición. El Boiro mantiene el liderato con 29 puntos.",
+  "cuerpo_markdown": "El Boiro sigue líder de la Tercera Federación Grupo 1 tras vencer 1-0 al Lalin. El Pontevedra B goleó 3-0 al Celtiga y sube al segundo puesto, mientras el Somozas ganó 4-3 al Alondras y escala hasta el octavo.\n\n## Pontevedra B 3-0 Celtiga\n\nEl Pontevedra B marcó tres goles: en el 40, en el 63 y en el 72. El Celtiga vio la roja al minuto 79 y terminó el partido con diez hombres. No hubo penaltis fallados.\n\nCon este resultado, el Pontevedra B sube dos puestos, del cuarto al segundo, con 22 puntos y en zona de play-off. El Celtiga baja cuatro puestos, del décimo al decimocuarto, con 15 puntos.\n\n## Somozas 4-3 Alondras\n\nEl Somozas ganó 4-3 y sube cinco puestos, del 13 al 8, con 17 puntos. El Alondras pierde y baja un puesto, del 15 al 16, con 13 puntos. Sigue en zona de descenso.\n\n## Boiro 1-0 Lalin\n\nEl Boiro gana 1-0 al Lalin y se mantiene en la primera posición con 29 puntos, siete más que el segundo. El Lalin se mantiene sexto con 19 puntos.\n\n## Silva 0-1 Celta de Vigo C\n\nEl Celta de Vigo C gana 1-0 al Silva y sube tres puestos, del 16 al 13, con 15 puntos. El Silva cae un puesto, del tercero al cuarto, con 21 puntos, y se mantiene en zona de play-off.\n\n## Así queda la clasificación\n\nEl Boiro encabeza la tabla con 29 puntos, seguido del Pontevedra B y el Barco con 22. La zona de play-off la forman del segundo al quinto puesto, con el Sarriana quinto y 19 puntos. Por debajo, el Lalin y el Atlético Arteixo ocupan los puestos sexto y séptimo, fuera de la zona. En la parte baja, el Arenteiro es decimoquinto con 14 puntos, el Alondras decimosexto con 13 y el Coruña cierra la tabla con 9, dos puntos por detrás del Viveiro.",
+  "texto_instagram": "⚽ El Boiro sigue líder tras ganar 1-0 al Lalin y el Pontevedra B goleó 3-0 al Celtiga, que se quedó con diez tras la roja del 79. 🔝\n\nPontevedra B 3-0 Celtiga: goles de Pontevedra B en el 40, 63 y 72. Roja al Celtiga en el 79.\nSomozas 4-3 Alondras.\nSilva 0-1 Celta de Vigo C.\nLalin 0-1 Boiro.\n\nClasificación: el Boiro lidera con 29 puntos. 📊",
+  "hashtags": [
+    "#TerceraFederación",
+    "#Grupo1",
+    "#PontevedraB",
+    "#Boiro",
+    "#Celtiga",
+    "#Somozas",
+    "#Alondras",
+    "#CeltaDeVigoC",
+    "#Silva",
+    "#Lalin"
+  ],
+  "imagenes": [
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-1-1.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-1-2.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-1-3.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-1-clasificacion.jpg"
+  ],
+  "partidos": [
+    {
+      "id": 1612811,
+      "fecha": "2026-11-28T16:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 1 - 13",
+      "liga_id": 439,
+      "id_local": 22129,
+      "id_visitante": 26533,
+      "local": "Pontevedra B",
+      "visitante": "Celtiga",
+      "escudo_local": "https://media.api-sports.io/football/teams/22129.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/26533.png",
+      "goles_local": 3,
+      "goles_visitante": 0,
+      "goleadores": [
+        {
+          "min": 40,
+          "equipo": "Pontevedra B",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 63,
+          "equipo": "Pontevedra B",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 72,
+          "equipo": "Pontevedra B",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [
+        {
+          "min": 79,
+          "equipo": "Celtiga",
+          "jugador": null
+        }
+      ],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1612819,
+      "fecha": "2026-11-28T17:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 1 - 13",
+      "liga_id": 439,
+      "id_local": 9616,
+      "id_visitante": 9603,
+      "local": "Somozas",
+      "visitante": "Alondras",
+      "escudo_local": "https://media.api-sports.io/football/teams/9616.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9603.png",
+      "goles_local": 4,
+      "goles_visitante": 3,
+      "goleadores": [],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1612818,
+      "fecha": "2026-11-28T18:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 1 - 13",
+      "liga_id": 439,
+      "id_local": 9615,
+      "id_visitante": 20255,
+      "local": "Silva",
+      "visitante": "Celta de Vigo C",
+      "escudo_local": "https://media.api-sports.io/football/teams/9615.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/20255.png",
+      "goles_local": 0,
+      "goles_visitante": 1,
+      "goleadores": [],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1612815,
+      "fecha": "2026-11-28T20:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 1 - 13",
+      "liga_id": 439,
+      "id_local": 28095,
+      "id_visitante": 22566,
+      "local": "Lalin",
+      "visitante": "Boiro",
+      "escudo_local": "https://media.api-sports.io/football/teams/28095.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/22566.png",
+      "goles_local": 0,
+      "goles_visitante": 1,
+      "goleadores": [],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    }
+  ],
+  "clasificacion": [
+    {
+      "pos": 1,
+      "equipo": "Boiro",
+      "pts": 29,
+      "pj": 13,
+      "dg": 14,
+      "pg": 9,
+      "pe": 2,
+      "pp": 2,
+      "gf": 25,
+      "gc": 11,
+      "forma": "WWLWD",
+      "zona": "ascenso",
+      "escudo": "https://media.api-sports.io/football/teams/22566.png",
+      "equipo_id": 22566,
+      "casa": {
+        "pj": 6,
+        "pg": 5,
+        "pe": 1,
+        "pp": 0,
+        "gf": 15,
+        "gc": 5
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 4,
+        "pe": 1,
+        "pp": 2,
+        "gf": 10,
+        "gc": 6
+      }
+    },
+    {
+      "pos": 2,
+      "equipo": "Pontevedra B",
+      "pts": 22,
+      "pj": 13,
+      "dg": 9,
+      "pg": 7,
+      "pe": 1,
+      "pp": 5,
+      "gf": 23,
+      "gc": 14,
+      "forma": "WWWLW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/22129.png",
+      "equipo_id": 22129,
+      "casa": {
+        "pj": 7,
+        "pg": 5,
+        "pe": 0,
+        "pp": 2,
+        "gf": 11,
+        "gc": 4
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 12,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 3,
+      "equipo": "Barco",
+      "pts": 22,
+      "pj": 12,
+      "dg": 8,
+      "pg": 6,
+      "pe": 4,
+      "pp": 2,
+      "gf": 19,
+      "gc": 11,
+      "forma": "WWDWL",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9608.png",
+      "equipo_id": 9608,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 1,
+        "pp": 1,
+        "gf": 11,
+        "gc": 5
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 3,
+        "pp": 1,
+        "gf": 8,
+        "gc": 6
+      }
+    },
+    {
+      "pos": 4,
+      "equipo": "Silva",
+      "pts": 21,
+      "pj": 13,
+      "dg": 1,
+      "pg": 6,
+      "pe": 3,
+      "pp": 4,
+      "gf": 17,
+      "gc": 16,
+      "forma": "LDWWW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9615.png",
+      "equipo_id": 9615,
+      "casa": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 2,
+        "pp": 2,
+        "gf": 7,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 10,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 5,
+      "equipo": "Sarriana",
+      "pts": 19,
+      "pj": 12,
+      "dg": 4,
+      "pg": 5,
+      "pe": 4,
+      "pp": 3,
+      "gf": 21,
+      "gc": 17,
+      "forma": "DLWDW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/22130.png",
+      "equipo_id": 22130,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 2,
+        "pp": 0,
+        "gf": 14,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 2,
+        "pp": 3,
+        "gf": 7,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 6,
+      "equipo": "Lalin",
+      "pts": 19,
+      "pj": 13,
+      "dg": -1,
+      "pg": 5,
+      "pe": 4,
+      "pp": 4,
+      "gf": 10,
+      "gc": 11,
+      "forma": "LDWLD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/28095.png",
+      "equipo_id": 28095,
+      "casa": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 2,
+        "pp": 2,
+        "gf": 5,
+        "gc": 5
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 5,
+        "gc": 6
+      }
+    },
+    {
+      "pos": 7,
+      "equipo": "Atlético Arteixo",
+      "pts": 17,
+      "pj": 12,
+      "dg": 1,
+      "pg": 4,
+      "pe": 5,
+      "pp": 3,
+      "gf": 18,
+      "gc": 17,
+      "forma": "DLWDW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/19650.png",
+      "equipo_id": 19650,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 3,
+        "pp": 1,
+        "gf": 10,
+        "gc": 9
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 8,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 8,
+      "equipo": "Somozas",
+      "pts": 17,
+      "pj": 13,
+      "dg": 1,
+      "pg": 4,
+      "pe": 5,
+      "pp": 4,
+      "gf": 18,
+      "gc": 17,
+      "forma": "WLWWD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9616.png",
+      "equipo_id": 9616,
+      "casa": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 3,
+        "pp": 1,
+        "gf": 12,
+        "gc": 9
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 2,
+        "pp": 3,
+        "gf": 6,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 9,
+      "equipo": "Antela",
+      "pts": 17,
+      "pj": 12,
+      "dg": 0,
+      "pg": 4,
+      "pe": 5,
+      "pp": 3,
+      "gf": 12,
+      "gc": 12,
+      "forma": "DWLLD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/28094.png",
+      "equipo_id": 28094,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 7,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 3,
+        "pp": 1,
+        "gf": 5,
+        "gc": 4
+      }
+    },
+    {
+      "pos": 10,
+      "equipo": "Villalbés",
+      "pts": 15,
+      "pj": 12,
+      "dg": -1,
+      "pg": 3,
+      "pe": 6,
+      "pp": 3,
+      "gf": 13,
+      "gc": 14,
+      "forma": "LDLWD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9618.png",
+      "equipo_id": 9618,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 2,
+        "pp": 3,
+        "gf": 7,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 4,
+        "pp": 0,
+        "gf": 6,
+        "gc": 4
+      }
+    },
+    {
+      "pos": 11,
+      "equipo": "Portonovo SD",
+      "pts": 15,
+      "pj": 12,
+      "dg": -2,
+      "pg": 4,
+      "pe": 3,
+      "pp": 5,
+      "gf": 17,
+      "gc": 19,
+      "forma": "LLWDL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/28096.png",
+      "equipo_id": 28096,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 9,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 8,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 12,
+      "equipo": "Estradense",
+      "pts": 15,
+      "pj": 12,
+      "dg": -3,
+      "pg": 4,
+      "pe": 3,
+      "pp": 5,
+      "gf": 18,
+      "gc": 21,
+      "forma": "LLDDW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9611.png",
+      "equipo_id": 9611,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 12,
+        "gc": 11
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 2,
+        "pp": 3,
+        "gf": 6,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 13,
+      "equipo": "Celta de Vigo C",
+      "pts": 15,
+      "pj": 13,
+      "dg": -3,
+      "pg": 4,
+      "pe": 3,
+      "pp": 6,
+      "gf": 15,
+      "gc": 18,
+      "forma": "WDWDL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/20255.png",
+      "equipo_id": 20255,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 7,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 2,
+        "pp": 3,
+        "gf": 8,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 14,
+      "equipo": "Celtiga",
+      "pts": 15,
+      "pj": 13,
+      "dg": -4,
+      "pg": 3,
+      "pe": 6,
+      "pp": 4,
+      "gf": 11,
+      "gc": 15,
+      "forma": "LDWDL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/26533.png",
+      "equipo_id": 26533,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 4,
+        "pp": 1,
+        "gf": 4,
+        "gc": 4
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 2,
+        "pp": 3,
+        "gf": 7,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 15,
+      "equipo": "Arenteiro",
+      "pts": 14,
+      "pj": 12,
+      "dg": -3,
+      "pg": 4,
+      "pe": 2,
+      "pp": 6,
+      "gf": 14,
+      "gc": 17,
+      "forma": "WDLWW",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/9604.png",
+      "equipo_id": 9604,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 6,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 8,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 16,
+      "equipo": "Alondras",
+      "pts": 13,
+      "pj": 13,
+      "dg": -3,
+      "pg": 3,
+      "pe": 4,
+      "pp": 6,
+      "gf": 17,
+      "gc": 20,
+      "forma": "LDLLD",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/9603.png",
+      "equipo_id": 9603,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 2,
+        "pp": 3,
+        "gf": 6,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 2,
+        "pp": 3,
+        "gf": 11,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 17,
+      "equipo": "Viveiro",
+      "pts": 11,
+      "pj": 12,
+      "dg": -6,
+      "pg": 3,
+      "pe": 2,
+      "pp": 7,
+      "gf": 9,
+      "gc": 15,
+      "forma": "WLWLL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/15307.png",
+      "equipo_id": 15307,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 4,
+        "gc": 4
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 0,
+        "pp": 5,
+        "gf": 5,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 18,
+      "equipo": "Coruña",
+      "pts": 9,
+      "pj": 12,
+      "dg": -12,
+      "pg": 3,
+      "pe": 0,
+      "pp": 9,
+      "gf": 15,
+      "gc": 27,
+      "forma": "LLLLL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/26534.png",
+      "equipo_id": 26534,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 0,
+        "pp": 5,
+        "gf": 9,
+        "gc": 15
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 0,
+        "pp": 4,
+        "gf": 6,
+        "gc": 12
+      }
+    }
+  ],
+  "movimientos": {
+    "Boiro": {
+      "antes": 1,
+      "ahora": 1,
+      "cambio": "se mantiene"
+    },
+    "Pontevedra B": {
+      "antes": 4,
+      "ahora": 2,
+      "cambio": "sube 2 puestos"
+    },
+    "Silva": {
+      "antes": 3,
+      "ahora": 4,
+      "cambio": "baja 1 puesto"
+    },
+    "Lalin": {
+      "antes": 6,
+      "ahora": 6,
+      "cambio": "se mantiene"
+    },
+    "Somozas": {
+      "antes": 13,
+      "ahora": 8,
+      "cambio": "sube 5 puestos"
+    },
+    "Celta de Vigo C": {
+      "antes": 16,
+      "ahora": 13,
+      "cambio": "sube 3 puestos"
+    },
+    "Celtiga": {
+      "antes": 10,
+      "ahora": 14,
+      "cambio": "baja 4 puestos"
+    },
+    "Alondras": {
+      "antes": 15,
+      "ahora": 16,
+      "cambio": "baja 1 puesto"
+    }
+  }
+}

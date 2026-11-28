@@ -1,0 +1,908 @@
+{
+  "slug": "2026-11-28-tercera-federacion-grupo-15",
+  "fecha": "2026-11-28",
+  "etiqueta": "Tercera Federación · Grupo 15",
+  "competicion": "Tercera Federación",
+  "grupo": "espana",
+  "prioridad": 2,
+  "titular": "San Juan golea al Avance Ezcabarte con un hombre menos y sube cinco puestos",
+  "entradilla": "El San Juan ganó 3-0 al Avance Ezcabarte y escaló hasta la quinta posición. Huarte goleó 0-4 a Cortes con un triplete de E. Ilundain.",
+  "cuerpo_markdown": "La jornada 13 del Grupo 15 de Tercera Federación deja un triunfo destacado del San Juan, que con 3-0 al Avance Ezcabarte sube cinco puestos hasta la quinta plaza, y una goleada del Huarte en Cortes (0-4). Izarra sigue líder con 32 puntos.\n\n## San Juan 3-0 Avance Ezcabarte\n\nEl San Juan se adelantó en el 19 con gol de A. Gomez y amplió la ventaja con un penalti de A. Iriguibel en el 76 y otro tanto de Iriguibel en el 79. El Avance Ezcabarte se quedó con diez desde el 53, por la expulsión de F. Javier del San Juan. El equipo local sube del puesto 10 al 5 con 19 puntos, en zona de playoff, mientras el Avance Ezcabarte baja del 6 al 8 con 17 puntos.\n\n## Cortes 0-4 Huarte\n\nE. Ilundain marcó los cuatro goles del Huarte, en los minutos 1, 3, 11 y 62. Es la goleada más abultada de la jornada, con tres goles o más de diferencia. Huarte sube del 17 al 15 con 12 puntos. Cortes baja del 14 al 16 con 12 puntos y queda en zona de descenso, con -15 de diferencia de goles.\n\n## Beti Kozkor 1-2 Gazte Berriak\n\nGazte Berriak marcó en el 22 y en el 67, y Beti Kozkor descontó en el 90. El resultado sitúa al Gazte Berriak en el tercer puesto con 22 puntos, tras subir del 4 al 3. Beti Kozkor baja del 8 al 9 con 17 puntos.\n\n## Pamplona 2-0 Cirbonero\n\nH. Urriza marcó en el 30 y M. Mahugo en el 84. Pamplona sube del 13 al 11 con 16 puntos. Cirbonero baja del 11 al 13 con 15 puntos.\n\n## Beti Onak 2-0 Cantolagua\n\nBeti Onak ganó 2-0 sin goles con minuto registrados en el acta. Sube del 16 al 14 con 14 puntos. Cantolagua baja del 15 al 17 con 12 puntos y sigue en descenso.\n\n## Bidezarra 0-1 Valle Egüés\n\nValle Egüés ganó 1-0 en casa de Bidezarra. Sube del 5 al 4 con 22 puntos, en zona de playoff. Bidezarra se mantiene en el 18 con 8 puntos, en descenso.\n\n## Txantrea 0-0 Aoiz\n\nEmpate sin goles entre Txantrea, que se mantiene en el 7 con 18 puntos, y Aoiz, que se mantiene en el 12 con 15 puntos.\n\n## Así queda la clasificación\n\nIzarra encabeza la tabla con 32 puntos, seguido de Mutilvera con 26 en zona de playoff. Gazte Berriak, Valle Egüés, San Juan (19) y Subiza completan la zona de playoff o ascenso con distancias de hasta siete puntos sobre el líder. En la parte baja, Cortes y Cantolagua tienen 12 puntos y Bidezarra 8, en zona de descenso. Cantolagua tiene el peor balance de goles, con -21.",
+  "texto_instagram": "⚽ San Juan golea 3-0 al Avance Ezcabarte con un hombre menos y sube al 5º puesto. Huarte, con cuatro de E. Ilundain, gana 4-0 en Cortes.\n\nBeti Kozkor 1-2 Gazte Berriak\n19' ... 22' Gazte Berriak, 67' Gazte Berriak, 90' Beti Kozkor\n\nPamplona 2-0 Cirbonero\n30' H. Urriza, 84' M. Mahugo\n\nCortes 0-4 Huarte\n1', 3', 11', 62' E. Ilundain\n\nSan Juan 3-0 Avance Ezcabarte\n19' A. Gomez, 76' A. Iriguibel (p), 79' A. Iriguibel\n\n📊 Tercera Federación · Grupo 15 · Jornada 13",
+  "hashtags": [
+    "#TerceraFederacion",
+    "#Grupo15",
+    "#SanJuan",
+    "#Huarte",
+    "#Izarra",
+    "#Jornada13"
+  ],
+  "imagenes": [
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-15-1.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-15-2.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-15-3.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-15-4.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-15-clasificacion.jpg"
+  ],
+  "partidos": [
+    {
+      "id": 1617099,
+      "fecha": "2026-11-28T15:30:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 15 - 13",
+      "liga_id": 453,
+      "id_local": 9849,
+      "id_visitante": 9851,
+      "local": "Cortes",
+      "visitante": "Huarte",
+      "escudo_local": "https://media.api-sports.io/football/teams/9849.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9851.png",
+      "goles_local": 0,
+      "goles_visitante": 4,
+      "goleadores": [
+        {
+          "min": 1,
+          "equipo": "Huarte",
+          "jugador": "E. Ilundain",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 3,
+          "equipo": "Huarte",
+          "jugador": "E. Ilundain",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 11,
+          "equipo": "Huarte",
+          "jugador": "E. Ilundain",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 62,
+          "equipo": "Huarte",
+          "jugador": "E. Ilundain",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1617100,
+      "fecha": "2026-11-28T15:30:00+01:00",
+      "estadio": "Campo de Futbol Beitikuntzea",
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 15 - 13",
+      "liga_id": 453,
+      "id_local": 9854,
+      "id_visitante": 9847,
+      "local": "Pamplona",
+      "visitante": "Cirbonero",
+      "escudo_local": "https://media.api-sports.io/football/teams/9854.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9847.png",
+      "goles_local": 2,
+      "goles_visitante": 0,
+      "goleadores": [
+        {
+          "min": 30,
+          "equipo": "Pamplona",
+          "jugador": "H. Urriza",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 84,
+          "equipo": "Pamplona",
+          "jugador": "M. Mahugo",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1617096,
+      "fecha": "2026-11-28T16:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 15 - 13",
+      "liga_id": 453,
+      "id_local": 9844,
+      "id_visitante": 28121,
+      "local": "Beti Kozkor",
+      "visitante": "Gazte Berriak",
+      "escudo_local": "https://media.api-sports.io/football/teams/9844.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/28121.png",
+      "goles_local": 1,
+      "goles_visitante": 2,
+      "goleadores": [
+        {
+          "min": 22,
+          "equipo": "Gazte Berriak",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 67,
+          "equipo": "Gazte Berriak",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 90,
+          "equipo": "Beti Kozkor",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1617101,
+      "fecha": "2026-11-28T16:15:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 15 - 13",
+      "liga_id": 453,
+      "id_local": 9857,
+      "id_visitante": 26553,
+      "local": "Txantrea",
+      "visitante": "Aoiz",
+      "escudo_local": "https://media.api-sports.io/football/teams/9857.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/26553.png",
+      "goles_local": 0,
+      "goles_visitante": 0,
+      "goleadores": [],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1617097,
+      "fecha": "2026-11-28T16:30:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 15 - 13",
+      "liga_id": 453,
+      "id_local": 9845,
+      "id_visitante": 15321,
+      "local": "Beti Onak",
+      "visitante": "Cantolagua",
+      "escudo_local": "https://media.api-sports.io/football/teams/9845.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/15321.png",
+      "goles_local": 2,
+      "goles_visitante": 0,
+      "goleadores": [],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1617098,
+      "fecha": "2026-11-28T16:30:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 15 - 13",
+      "liga_id": 453,
+      "id_local": 15320,
+      "id_visitante": 9858,
+      "local": "Bidezarra",
+      "visitante": "Valle Egüés",
+      "escudo_local": "https://media.api-sports.io/football/teams/15320.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9858.png",
+      "goles_local": 0,
+      "goles_visitante": 1,
+      "goleadores": [],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1617095,
+      "fecha": "2026-11-28T18:30:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 15 - 13",
+      "liga_id": 453,
+      "id_local": 9855,
+      "id_visitante": 17609,
+      "local": "San Juan",
+      "visitante": "Avance Ezcabarte",
+      "escudo_local": "https://media.api-sports.io/football/teams/9855.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/17609.png",
+      "goles_local": 3,
+      "goles_visitante": 0,
+      "goleadores": [
+        {
+          "min": 19,
+          "equipo": "San Juan",
+          "jugador": "A. Gomez",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 76,
+          "equipo": "San Juan",
+          "jugador": "A. Iriguibel",
+          "tipo": "Penalty"
+        },
+        {
+          "min": 79,
+          "equipo": "San Juan",
+          "jugador": "A. Iriguibel",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [
+        {
+          "min": 53,
+          "equipo": "San Juan",
+          "jugador": "F. Javier"
+        }
+      ],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    }
+  ],
+  "clasificacion": [
+    {
+      "pos": 1,
+      "equipo": "Izarra",
+      "pts": 32,
+      "pj": 12,
+      "dg": 28,
+      "pg": 10,
+      "pe": 2,
+      "pp": 0,
+      "gf": 36,
+      "gc": 8,
+      "forma": "WWDWW",
+      "zona": "ascenso",
+      "escudo": "https://media.api-sports.io/football/teams/9583.png",
+      "equipo_id": 9583,
+      "casa": {
+        "pj": 6,
+        "pg": 5,
+        "pe": 1,
+        "pp": 0,
+        "gf": 16,
+        "gc": 3
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 5,
+        "pe": 1,
+        "pp": 0,
+        "gf": 20,
+        "gc": 5
+      }
+    },
+    {
+      "pos": 2,
+      "equipo": "Mutilvera",
+      "pts": 26,
+      "pj": 12,
+      "dg": 16,
+      "pg": 7,
+      "pe": 5,
+      "pp": 0,
+      "gf": 22,
+      "gc": 6,
+      "forma": "WDDDW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/5270.png",
+      "equipo_id": 5270,
+      "casa": {
+        "pj": 6,
+        "pg": 5,
+        "pe": 1,
+        "pp": 0,
+        "gf": 12,
+        "gc": 2
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 4,
+        "pp": 0,
+        "gf": 10,
+        "gc": 4
+      }
+    },
+    {
+      "pos": 3,
+      "equipo": "Gazte Berriak",
+      "pts": 22,
+      "pj": 13,
+      "dg": 5,
+      "pg": 6,
+      "pe": 4,
+      "pp": 3,
+      "gf": 17,
+      "gc": 12,
+      "forma": "WWDDL",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/28121.png",
+      "equipo_id": 28121,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 2,
+        "pp": 0,
+        "gf": 7,
+        "gc": 2
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 2,
+        "pp": 3,
+        "gf": 10,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 4,
+      "equipo": "Valle Egüés",
+      "pts": 22,
+      "pj": 13,
+      "dg": 4,
+      "pg": 6,
+      "pe": 4,
+      "pp": 3,
+      "gf": 19,
+      "gc": 15,
+      "forma": "WWLWW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9858.png",
+      "equipo_id": 9858,
+      "casa": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 3,
+        "pp": 1,
+        "gf": 9,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 10,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 5,
+      "equipo": "San Juan",
+      "pts": 19,
+      "pj": 13,
+      "dg": 9,
+      "pg": 5,
+      "pe": 4,
+      "pp": 4,
+      "gf": 24,
+      "gc": 15,
+      "forma": "WLDDW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9855.png",
+      "equipo_id": 9855,
+      "casa": {
+        "pj": 7,
+        "pg": 5,
+        "pe": 1,
+        "pp": 1,
+        "gf": 21,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 3,
+        "pp": 3,
+        "gf": 3,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 6,
+      "equipo": "Subiza",
+      "pts": 19,
+      "pj": 12,
+      "dg": 4,
+      "pg": 6,
+      "pe": 1,
+      "pp": 5,
+      "gf": 21,
+      "gc": 17,
+      "forma": "LWWLW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9856.png",
+      "equipo_id": 9856,
+      "casa": {
+        "pj": 6,
+        "pg": 5,
+        "pe": 0,
+        "pp": 1,
+        "gf": 14,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 7,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 7,
+      "equipo": "Txantrea",
+      "pts": 18,
+      "pj": 13,
+      "dg": 1,
+      "pg": 4,
+      "pe": 6,
+      "pp": 3,
+      "gf": 15,
+      "gc": 14,
+      "forma": "DWDLW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9857.png",
+      "equipo_id": 9857,
+      "casa": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 5,
+        "pp": 0,
+        "gf": 11,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 4,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 8,
+      "equipo": "Avance Ezcabarte",
+      "pts": 17,
+      "pj": 13,
+      "dg": 1,
+      "pg": 5,
+      "pe": 2,
+      "pp": 6,
+      "gf": 16,
+      "gc": 15,
+      "forma": "LWLLW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/17609.png",
+      "equipo_id": 17609,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 1,
+        "pp": 1,
+        "gf": 13,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 1,
+        "pp": 5,
+        "gf": 3,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 9,
+      "equipo": "Beti Kozkor",
+      "pts": 17,
+      "pj": 13,
+      "dg": -6,
+      "pg": 5,
+      "pe": 2,
+      "pp": 6,
+      "gf": 14,
+      "gc": 20,
+      "forma": "LDLLL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9844.png",
+      "equipo_id": 9844,
+      "casa": {
+        "pj": 8,
+        "pg": 5,
+        "pe": 0,
+        "pp": 3,
+        "gf": 10,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 5,
+        "pg": 0,
+        "pe": 2,
+        "pp": 3,
+        "gf": 4,
+        "gc": 12
+      }
+    },
+    {
+      "pos": 10,
+      "equipo": "Doneztebe FT",
+      "pts": 16,
+      "pj": 12,
+      "dg": 7,
+      "pg": 4,
+      "pe": 4,
+      "pp": 4,
+      "gf": 21,
+      "gc": 14,
+      "forma": "LWDLW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/28120.png",
+      "equipo_id": 28120,
+      "casa": {
+        "pj": 5,
+        "pg": 2,
+        "pe": 2,
+        "pp": 1,
+        "gf": 11,
+        "gc": 5
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 2,
+        "pp": 3,
+        "gf": 10,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 11,
+      "equipo": "Pamplona",
+      "pts": 16,
+      "pj": 13,
+      "dg": -4,
+      "pg": 4,
+      "pe": 4,
+      "pp": 5,
+      "gf": 11,
+      "gc": 15,
+      "forma": "WWWLL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9854.png",
+      "equipo_id": 9854,
+      "casa": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 3,
+        "pp": 1,
+        "gf": 8,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 3,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 12,
+      "equipo": "Aoiz",
+      "pts": 15,
+      "pj": 13,
+      "dg": -1,
+      "pg": 3,
+      "pe": 6,
+      "pp": 4,
+      "gf": 14,
+      "gc": 15,
+      "forma": "DLLWD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/26553.png",
+      "equipo_id": 26553,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 10,
+        "gc": 9
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 4,
+        "pp": 2,
+        "gf": 4,
+        "gc": 6
+      }
+    },
+    {
+      "pos": 13,
+      "equipo": "Cirbonero",
+      "pts": 15,
+      "pj": 13,
+      "dg": -6,
+      "pg": 4,
+      "pe": 3,
+      "pp": 6,
+      "gf": 11,
+      "gc": 17,
+      "forma": "LLWDW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9847.png",
+      "equipo_id": 9847,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 9,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 2,
+        "pp": 4,
+        "gf": 2,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 14,
+      "equipo": "Beti Onak",
+      "pts": 14,
+      "pj": 13,
+      "dg": -5,
+      "pg": 3,
+      "pe": 5,
+      "pp": 5,
+      "gf": 15,
+      "gc": 20,
+      "forma": "WLLWL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9845.png",
+      "equipo_id": 9845,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 7,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 3,
+        "pp": 3,
+        "gf": 8,
+        "gc": 12
+      }
+    },
+    {
+      "pos": 15,
+      "equipo": "Huarte",
+      "pts": 12,
+      "pj": 13,
+      "dg": -6,
+      "pg": 2,
+      "pe": 6,
+      "pp": 5,
+      "gf": 14,
+      "gc": 20,
+      "forma": "WDLDL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9851.png",
+      "equipo_id": 9851,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 4,
+        "pp": 1,
+        "gf": 2,
+        "gc": 3
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 2,
+        "pp": 4,
+        "gf": 12,
+        "gc": 17
+      }
+    },
+    {
+      "pos": 16,
+      "equipo": "Cortes",
+      "pts": 12,
+      "pj": 13,
+      "dg": -15,
+      "pg": 3,
+      "pe": 3,
+      "pp": 7,
+      "gf": 8,
+      "gc": 23,
+      "forma": "LWWLD",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/9849.png",
+      "equipo_id": 9849,
+      "casa": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 2,
+        "pp": 3,
+        "gf": 5,
+        "gc": 11
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 3,
+        "gc": 12
+      }
+    },
+    {
+      "pos": 17,
+      "equipo": "Cantolagua",
+      "pts": 12,
+      "pj": 13,
+      "dg": -21,
+      "pg": 4,
+      "pe": 0,
+      "pp": 9,
+      "gf": 8,
+      "gc": 29,
+      "forma": "LLLWW",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/15321.png",
+      "equipo_id": 15321,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 0,
+        "pp": 3,
+        "gf": 6,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 0,
+        "pp": 6,
+        "gf": 2,
+        "gc": 21
+      }
+    },
+    {
+      "pos": 18,
+      "equipo": "Bidezarra",
+      "pts": 8,
+      "pj": 13,
+      "dg": -11,
+      "pg": 1,
+      "pe": 5,
+      "pp": 7,
+      "gf": 11,
+      "gc": 22,
+      "forma": "LLWDD",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/15320.png",
+      "equipo_id": 15320,
+      "casa": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 3,
+        "pp": 3,
+        "gf": 7,
+        "gc": 12
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 2,
+        "pp": 4,
+        "gf": 4,
+        "gc": 10
+      }
+    }
+  ],
+  "movimientos": {
+    "Gazte Berriak": {
+      "antes": 4,
+      "ahora": 3,
+      "cambio": "sube 1 puesto"
+    },
+    "Valle Egüés": {
+      "antes": 5,
+      "ahora": 4,
+      "cambio": "sube 1 puesto"
+    },
+    "San Juan": {
+      "antes": 10,
+      "ahora": 5,
+      "cambio": "sube 5 puestos"
+    },
+    "Txantrea": {
+      "antes": 7,
+      "ahora": 7,
+      "cambio": "se mantiene"
+    },
+    "Avance Ezcabarte": {
+      "antes": 6,
+      "ahora": 8,
+      "cambio": "baja 2 puestos"
+    },
+    "Beti Kozkor": {
+      "antes": 8,
+      "ahora": 9,
+      "cambio": "baja 1 puesto"
+    },
+    "Pamplona": {
+      "antes": 13,
+      "ahora": 11,
+      "cambio": "sube 2 puestos"
+    },
+    "Aoiz": {
+      "antes": 12,
+      "ahora": 12,
+      "cambio": "se mantiene"
+    },
+    "Cirbonero": {
+      "antes": 11,
+      "ahora": 13,
+      "cambio": "baja 2 puestos"
+    },
+    "Beti Onak": {
+      "antes": 16,
+      "ahora": 14,
+      "cambio": "sube 2 puestos"
+    },
+    "Huarte": {
+      "antes": 17,
+      "ahora": 15,
+      "cambio": "sube 2 puestos"
+    },
+    "Cortes": {
+      "antes": 14,
+      "ahora": 16,
+      "cambio": "baja 2 puestos"
+    },
+    "Cantolagua": {
+      "antes": 15,
+      "ahora": 17,
+      "cambio": "baja 2 puestos"
+    },
+    "Bidezarra": {
+      "antes": 18,
+      "ahora": 18,
+      "cambio": "se mantiene"
+    }
+  }
+}

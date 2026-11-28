@@ -1,0 +1,801 @@
+{
+  "slug": "2026-11-28-tercera-federacion-grupo-16",
+  "fecha": "2026-11-28",
+  "etiqueta": "Tercera Federación · Grupo 16",
+  "competicion": "Tercera Federación",
+  "grupo": "espana",
+  "prioridad": 2,
+  "titular": "Agoncillo gana a La Calzada con un gol en el 90 y Oyonesa sube al quinto puesto",
+  "entradilla": "Agoncillo se impuso 2-1 a La Calzada con un tanto en el descuento. Oyonesa ganó en Yagüe y sube al quinto puesto, en zona de playoff.",
+  "cuerpo_markdown": "Cuatro partidos en la jornada 13 del Grupo 16 de Tercera Federación. Oyonesa sube al quinto puesto tras ganar en Yagüe 0-2 y Agoncillo sube al sexto con su victoria en el descuento ante La Calzada. Haro Deportivo sigue líder con 31 puntos y cinco victorias seguidas.\n\n## Agoncillo 2-1 La Calzada\n\nAgoncillo ganó a La Calzada con un gol en el minuto 90. Marcó Agoncillo en el 21, empató La Calzada en el 71 y el tanto decisivo llegó en el descuento. Con la victoria, Agoncillo sube al sexto puesto con 23 puntos, a un punto de la zona de playoff. La Calzada mantiene la segunda plaza con 28 puntos.\n\n## Alfaro 3-1 San Marcial\n\nAlfaro goleó no, pero ganó 3-1 a San Marcial. Marcó Alfaro en el 30, empató San Marcial en el 45, y Alfaro anotó en el 61 y en el 90. Alfaro se mantiene cuarto con 26 puntos, en zona de playoff. San Marcial se mantiene décimo con 17 puntos.\n\n## Yagüe 0-2 Oyonesa\n\nOyonesa ganó en Yagüe con goles de R. Perez en el 26 y de Fernandez Mario de penalti en el 77. Oyonesa sube dos puestos hasta el quinto, con 24 puntos, en zona de playoff. Yagüe baja un puesto hasta el duodécimo, con 13 puntos.\n\n## Calasancio 1-0 Pradejón\n\nCalasancio ganó 1-0 a Pradejón con un gol en el minuto 45. Calasancio sube tres puestos hasta el undécimo, con 15 puntos. Pradejón baja un puesto hasta el decimotercero, con 13 puntos y cinco derrotas seguidas.\n\n## Así queda la clasificación\n\nHaro Deportivo lidera con 31 puntos y está en zona de ascenso. Detrás están La Calzada con 28, Calahorra con 27, Alfaro con 26 y Oyonesa con 24, todos en zona de playoff. Agoncillo se queda a un punto de esa zona con 23 puntos. En la parte baja, River Ebro ocupa el puesto 16 con 8 puntos, en zona de descenso, igual que Comillas (17, con 6 puntos) y Casalarreina (18, con 3 puntos).",
+  "texto_instagram": "⚽ Agoncillo gana 2-1 a La Calzada con gol en el 90 y Oyonesa sube al quinto puesto tras ganar en Yagüe. Haro Deportivo sigue líder con 31 puntos.\n\nAgoncillo 2-1 La Calzada: Agoncillo 21', La Calzada 71', Agoncillo 90'\nAlfaro 3-1 San Marcial: Alfaro 30', San Marcial 45', Alfaro 61', Alfaro 90'\nYagüe 0-2 Oyonesa: R. Perez 26', Fernandez Mario 77' (p)\nCalasancio 1-0 Pradejón: Calasancio 45'\n\n📊 Consulta la clasificación completa en el resumen de la jornada. 🏆",
+  "hashtags": [
+    "#TerceraFederación",
+    "#Grupo16",
+    "#Agoncillo",
+    "#LaCalzada",
+    "#Alfaro",
+    "#SanMarcial",
+    "#Oyonesa",
+    "#Yagüe",
+    "#Calasancio",
+    "#Pradejón",
+    "#Jornada13"
+  ],
+  "imagenes": [
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-16-1.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-16-2.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-16-3.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-16-clasificacion.jpg"
+  ],
+  "partidos": [
+    {
+      "id": 1617401,
+      "fecha": "2026-11-28T16:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 16 - 13",
+      "liga_id": 454,
+      "id_local": 15323,
+      "id_visitante": 9867,
+      "local": "Agoncillo",
+      "visitante": "La Calzada",
+      "escudo_local": "https://media.api-sports.io/football/teams/15323.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9867.png",
+      "goles_local": 2,
+      "goles_visitante": 1,
+      "goleadores": [
+        {
+          "min": 21,
+          "equipo": "Agoncillo",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 71,
+          "equipo": "La Calzada",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 90,
+          "equipo": "Agoncillo",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1617402,
+      "fecha": "2026-11-28T16:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 16 - 13",
+      "liga_id": 454,
+      "id_local": 9860,
+      "id_visitante": 26554,
+      "local": "Alfaro",
+      "visitante": "San Marcial",
+      "escudo_local": "https://media.api-sports.io/football/teams/9860.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/26554.png",
+      "goles_local": 3,
+      "goles_visitante": 1,
+      "goleadores": [
+        {
+          "min": 30,
+          "equipo": "Alfaro",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 45,
+          "equipo": "San Marcial",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 61,
+          "equipo": "Alfaro",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 90,
+          "equipo": "Alfaro",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1617405,
+      "fecha": "2026-11-28T16:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 16 - 13",
+      "liga_id": 454,
+      "id_local": 9865,
+      "id_visitante": 9870,
+      "local": "Calasancio",
+      "visitante": "Pradejón",
+      "escudo_local": "https://media.api-sports.io/football/teams/9865.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9870.png",
+      "goles_local": 1,
+      "goles_visitante": 0,
+      "goleadores": [
+        {
+          "min": 45,
+          "equipo": "Calasancio",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1617409,
+      "fecha": "2026-11-28T18:30:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 16 - 13",
+      "liga_id": 454,
+      "id_local": 9876,
+      "id_visitante": 9869,
+      "local": "Yagüe",
+      "visitante": "Oyonesa",
+      "escudo_local": "https://media.api-sports.io/football/teams/9876.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9869.png",
+      "goles_local": 0,
+      "goles_visitante": 2,
+      "goleadores": [
+        {
+          "min": 26,
+          "equipo": "Oyonesa",
+          "jugador": "R. Perez",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 77,
+          "equipo": "Oyonesa",
+          "jugador": "Fernandez Mario",
+          "tipo": "Penalty"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    }
+  ],
+  "clasificacion": [
+    {
+      "pos": 1,
+      "equipo": "Haro Deportivo",
+      "pts": 31,
+      "pj": 12,
+      "dg": 15,
+      "pg": 10,
+      "pe": 1,
+      "pp": 1,
+      "gf": 31,
+      "gc": 16,
+      "forma": "WWWWW",
+      "zona": "ascenso",
+      "escudo": "https://media.api-sports.io/football/teams/9389.png",
+      "equipo_id": 9389,
+      "casa": {
+        "pj": 6,
+        "pg": 6,
+        "pe": 0,
+        "pp": 0,
+        "gf": 18,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 1,
+        "pp": 1,
+        "gf": 13,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 2,
+      "equipo": "La Calzada",
+      "pts": 28,
+      "pj": 13,
+      "dg": 5,
+      "pg": 9,
+      "pe": 1,
+      "pp": 3,
+      "gf": 21,
+      "gc": 16,
+      "forma": "LDWWW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9867.png",
+      "equipo_id": 9867,
+      "casa": {
+        "pj": 6,
+        "pg": 5,
+        "pe": 1,
+        "pp": 0,
+        "gf": 11,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 4,
+        "pe": 0,
+        "pp": 3,
+        "gf": 10,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 3,
+      "equipo": "Calahorra",
+      "pts": 27,
+      "pj": 12,
+      "dg": 24,
+      "pg": 9,
+      "pe": 0,
+      "pp": 3,
+      "gf": 37,
+      "gc": 13,
+      "forma": "WWWWW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9581.png",
+      "equipo_id": 9581,
+      "casa": {
+        "pj": 6,
+        "pg": 6,
+        "pe": 0,
+        "pp": 0,
+        "gf": 23,
+        "gc": 2
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 0,
+        "pp": 3,
+        "gf": 14,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 4,
+      "equipo": "Alfaro",
+      "pts": 26,
+      "pj": 13,
+      "dg": 7,
+      "pg": 8,
+      "pe": 2,
+      "pp": 3,
+      "gf": 19,
+      "gc": 12,
+      "forma": "WLDWW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9860.png",
+      "equipo_id": 9860,
+      "casa": {
+        "pj": 7,
+        "pg": 5,
+        "pe": 1,
+        "pp": 1,
+        "gf": 10,
+        "gc": 5
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 9,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 5,
+      "equipo": "Oyonesa",
+      "pts": 24,
+      "pj": 13,
+      "dg": 9,
+      "pg": 7,
+      "pe": 3,
+      "pp": 3,
+      "gf": 21,
+      "gc": 12,
+      "forma": "WDWWW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9869.png",
+      "equipo_id": 9869,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 1,
+        "pp": 1,
+        "gf": 12,
+        "gc": 4
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 2,
+        "pp": 2,
+        "gf": 9,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 6,
+      "equipo": "Agoncillo",
+      "pts": 23,
+      "pj": 13,
+      "dg": 12,
+      "pg": 6,
+      "pe": 5,
+      "pp": 2,
+      "gf": 28,
+      "gc": 16,
+      "forma": "WWDDW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/15323.png",
+      "equipo_id": 15323,
+      "casa": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 3,
+        "pp": 1,
+        "gf": 12,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 16,
+        "gc": 6
+      }
+    },
+    {
+      "pos": 7,
+      "equipo": "Varea",
+      "pts": 22,
+      "pj": 12,
+      "dg": 4,
+      "pg": 6,
+      "pe": 4,
+      "pp": 2,
+      "gf": 13,
+      "gc": 9,
+      "forma": "WLWLW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9873.png",
+      "equipo_id": 9873,
+      "casa": {
+        "pj": 6,
+        "pg": 5,
+        "pe": 1,
+        "pp": 0,
+        "gf": 6,
+        "gc": 0
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 3,
+        "pp": 2,
+        "gf": 7,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 8,
+      "equipo": "Anguiano",
+      "pts": 21,
+      "pj": 12,
+      "dg": 11,
+      "pg": 6,
+      "pe": 3,
+      "pp": 3,
+      "gf": 22,
+      "gc": 11,
+      "forma": "DWLWW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9861.png",
+      "equipo_id": 9861,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 1,
+        "pp": 1,
+        "gf": 15,
+        "gc": 3
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 7,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 9,
+      "equipo": "Berceo",
+      "pts": 19,
+      "pj": 12,
+      "dg": 6,
+      "pg": 6,
+      "pe": 1,
+      "pp": 5,
+      "gf": 24,
+      "gc": 18,
+      "forma": "DLLWL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9863.png",
+      "equipo_id": 9863,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 18,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 0,
+        "pp": 3,
+        "gf": 6,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 10,
+      "equipo": "San Marcial",
+      "pts": 17,
+      "pj": 13,
+      "dg": 2,
+      "pg": 4,
+      "pe": 5,
+      "pp": 4,
+      "gf": 16,
+      "gc": 14,
+      "forma": "LDDLL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/26554.png",
+      "equipo_id": 26554,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 3,
+        "pp": 1,
+        "gf": 6,
+        "gc": 5
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 2,
+        "pp": 3,
+        "gf": 10,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 11,
+      "equipo": "Calasancio",
+      "pts": 15,
+      "pj": 13,
+      "dg": -7,
+      "pg": 4,
+      "pe": 3,
+      "pp": 6,
+      "gf": 16,
+      "gc": 23,
+      "forma": "WDLWL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9865.png",
+      "equipo_id": 9865,
+      "casa": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 2,
+        "pp": 3,
+        "gf": 6,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 10,
+        "gc": 16
+      }
+    },
+    {
+      "pos": 12,
+      "equipo": "Yagüe",
+      "pts": 13,
+      "pj": 13,
+      "dg": -12,
+      "pg": 4,
+      "pe": 1,
+      "pp": 8,
+      "gf": 15,
+      "gc": 27,
+      "forma": "LDLWW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9876.png",
+      "equipo_id": 9876,
+      "casa": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 0,
+        "pp": 4,
+        "gf": 10,
+        "gc": 11
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 5,
+        "gc": 16
+      }
+    },
+    {
+      "pos": 13,
+      "equipo": "Pradejón",
+      "pts": 13,
+      "pj": 13,
+      "dg": -12,
+      "pg": 4,
+      "pe": 1,
+      "pp": 8,
+      "gf": 10,
+      "gc": 22,
+      "forma": "LLLLL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9870.png",
+      "equipo_id": 9870,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 4,
+        "gc": 11
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 0,
+        "pp": 4,
+        "gf": 6,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 14,
+      "equipo": "Cenicero",
+      "pts": 12,
+      "pj": 12,
+      "dg": -6,
+      "pg": 3,
+      "pe": 3,
+      "pp": 6,
+      "gf": 14,
+      "gc": 20,
+      "forma": "WWDLL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/17612.png",
+      "equipo_id": 17612,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 8,
+        "gc": 9
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 6,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 15,
+      "equipo": "Vianés",
+      "pts": 8,
+      "pj": 12,
+      "dg": -7,
+      "pg": 2,
+      "pe": 2,
+      "pp": 8,
+      "gf": 14,
+      "gc": 21,
+      "forma": "DWLLL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9874.png",
+      "equipo_id": 9874,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 2,
+        "pp": 3,
+        "gf": 9,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 0,
+        "pp": 5,
+        "gf": 5,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 16,
+      "equipo": "River Ebro",
+      "pts": 8,
+      "pj": 12,
+      "dg": -15,
+      "pg": 2,
+      "pe": 2,
+      "pp": 8,
+      "gf": 11,
+      "gc": 26,
+      "forma": "LDLLW",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/9871.png",
+      "equipo_id": 9871,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 0,
+        "pp": 4,
+        "gf": 9,
+        "gc": 14
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 2,
+        "pp": 4,
+        "gf": 2,
+        "gc": 12
+      }
+    },
+    {
+      "pos": 17,
+      "equipo": "Comillas",
+      "pts": 6,
+      "pj": 12,
+      "dg": -15,
+      "pg": 1,
+      "pe": 3,
+      "pp": 8,
+      "gf": 8,
+      "gc": 23,
+      "forma": "LLLLL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/8154.png",
+      "equipo_id": 8154,
+      "casa": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 1,
+        "pp": 5,
+        "gf": 3,
+        "gc": 13
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 2,
+        "pp": 3,
+        "gf": 5,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 18,
+      "equipo": "Casalarreina",
+      "pts": 3,
+      "pj": 12,
+      "dg": -21,
+      "pg": 1,
+      "pe": 0,
+      "pp": 11,
+      "gf": 10,
+      "gc": 31,
+      "forma": "LLLLL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/9866.png",
+      "equipo_id": 9866,
+      "casa": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 0,
+        "pp": 6,
+        "gf": 6,
+        "gc": 18
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 0,
+        "pp": 5,
+        "gf": 4,
+        "gc": 13
+      }
+    }
+  ],
+  "movimientos": {
+    "La Calzada": {
+      "antes": 2,
+      "ahora": 2,
+      "cambio": "se mantiene"
+    },
+    "Alfaro": {
+      "antes": 4,
+      "ahora": 4,
+      "cambio": "se mantiene"
+    },
+    "Oyonesa": {
+      "antes": 7,
+      "ahora": 5,
+      "cambio": "sube 2 puestos"
+    },
+    "Agoncillo": {
+      "antes": 8,
+      "ahora": 6,
+      "cambio": "sube 2 puestos"
+    },
+    "San Marcial": {
+      "antes": 10,
+      "ahora": 10,
+      "cambio": "se mantiene"
+    },
+    "Calasancio": {
+      "antes": 14,
+      "ahora": 11,
+      "cambio": "sube 3 puestos"
+    },
+    "Yagüe": {
+      "antes": 11,
+      "ahora": 12,
+      "cambio": "baja 1 puesto"
+    },
+    "Pradejón": {
+      "antes": 12,
+      "ahora": 13,
+      "cambio": "baja 1 puesto"
+    }
+  }
+}

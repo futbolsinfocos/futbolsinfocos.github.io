@@ -28,6 +28,12 @@
       "rojas": 2
     },
     {
+      "equipo": "Langreo",
+      "escudo": "https://media.api-sports.io/football/teams/5265.png",
+      "amarillas": 0,
+      "rojas": 2
+    },
+    {
       "equipo": "Caudal",
       "escudo": "https://media.api-sports.io/football/teams/9619.png",
       "amarillas": 0,
@@ -54,12 +60,6 @@
     {
       "equipo": "L'Entregu",
       "escudo": "https://media.api-sports.io/football/teams/9625.png",
-      "amarillas": 0,
-      "rojas": 1
-    },
-    {
-      "equipo": "Langreo",
-      "escudo": "https://media.api-sports.io/football/teams/5265.png",
       "amarillas": 0,
       "rojas": 1
     },
@@ -112,5 +112,5 @@
       "rojas": 0
     }
   ],
-  "fecha": "2026-11-22"
+  "fecha": "2026-11-28"
 }

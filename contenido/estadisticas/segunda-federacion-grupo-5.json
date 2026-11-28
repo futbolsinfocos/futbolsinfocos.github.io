@@ -4,6 +4,12 @@
   "goleadores": [],
   "tarjetas": [
     {
+      "equipo": "Salamanca UDS",
+      "escudo": "https://media.api-sports.io/football/teams/9588.png",
+      "amarillas": 1,
+      "rojas": 3
+    },
+    {
       "equipo": "Atlético Tordesillas",
       "escudo": "https://media.api-sports.io/football/teams/9724.png",
       "amarillas": 1,
@@ -12,12 +18,6 @@
     {
       "equipo": "Real Valladolid B",
       "escudo": "https://media.api-sports.io/football/teams/9587.png",
-      "amarillas": 1,
-      "rojas": 2
-    },
-    {
-      "equipo": "Salamanca UDS",
-      "escudo": "https://media.api-sports.io/football/teams/9588.png",
       "amarillas": 1,
       "rojas": 2
     },
@@ -82,6 +82,12 @@
       "rojas": 1
     },
     {
+      "equipo": "SS Reyes",
+      "escudo": "https://media.api-sports.io/football/teams/9412.png",
+      "amarillas": 0,
+      "rojas": 1
+    },
+    {
       "equipo": "Albacete B",
       "escudo": "https://media.api-sports.io/football/teams/9895.png",
       "amarillas": 0,
@@ -104,13 +110,7 @@
       "escudo": "https://media.api-sports.io/football/teams/9899.png",
       "amarillas": 0,
       "rojas": 0
-    },
-    {
-      "equipo": "SS Reyes",
-      "escudo": "https://media.api-sports.io/football/teams/9412.png",
-      "amarillas": 0,
-      "rojas": 0
     }
   ],
-  "fecha": "2026-11-25"
+  "fecha": "2026-11-28"
 }

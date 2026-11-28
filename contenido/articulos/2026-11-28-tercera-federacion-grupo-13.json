@@ -1,0 +1,784 @@
+{
+  "slug": "2026-11-28-tercera-federacion-grupo-13",
+  "fecha": "2026-11-28",
+  "etiqueta": "Tercera Federación · Grupo 13",
+  "competicion": "Tercera Federación",
+  "grupo": "espana",
+  "prioridad": 2,
+  "titular": "Santa Cruz gana al Algar y sube al segundo puesto; el UCAM Murcia B remonta al Minerva",
+  "entradilla": "El Santa Cruz vence 2-0 al Algar, que sigue en zona de descenso con 9 puntos. El UCAM Murcia B sube tres puestos hasta el sexto tras remontar 1-2 al SFC Minerva.",
+  "cuerpo_markdown": "La jornada 13 del Grupo 13 de Tercera Federación deja al Santa Cruz en la segunda posición tras ganar 2-0 al Algar, y al UCAM Murcia B en el sexto puesto tras remontar al SFC Minerva. Balsicas Atlético y Mazarrón FC también se mueven en la tabla.\n\n## Santa Cruz 2-0 Algar\n\nEl Santa Cruz se impone al Algar con un gol de A. Nahuel en el minuto 28 y otro en el 90, en el descuento, de autor sin nombre registrado. Con 27 puntos, el Santa Cruz sube del tercer al segundo puesto y se sitúa en zona de playoff. El Algar se queda con 9 puntos en el 17.º puesto, en descenso.\n\n## SFC Minerva 1-2 UCAM Murcia B\n\nEl SFC Minerva se adelanta con un gol de A. Navarro en el minuto 4, pero el UCAM Murcia B da la vuelta al marcador: empata en el 57 con un tanto sin nombre registrado y se adelanta en el 72 con un penalti de M. Campillo. Es la remontada del partido, según el orden de los goles. El UCAM sube del noveno al sexto puesto con 19 puntos, a un punto del playoff. El SFC Minerva sigue en el 16.º puesto, en descenso, con 11 puntos.\n\n## Balsicas Atlético 1-0 Alcantarilla\n\nMorete marca en el minuto 46 y el Balsicas Atlético gana 1-0 al Alcantarilla. El Balsicas sube del 13.º al 11.º puesto con 16 puntos. El Alcantarilla baja del 7.º al 8.º puesto con 18 puntos.\n\n## Mazarrón FC 1-1 San Javier\n\nEl Mazarrón FC marca en el minuto 45 y el San Javier empata en el 90, en el descuento, ambos goles sin nombre registrado. El Mazarrón baja del 12.º al 13.º puesto con 14 puntos. El San Javier se mantiene en el 4.º puesto con 22 puntos.\n\n## Así queda la clasificación\n\nEl Santomera lidera con 29 puntos y la zona de ascenso. Santa Cruz (27), Águilas B (26), San Javier (22) y Bala Azul (20) completan la zona de playoff, y el UCAM Murcia B, con 19, queda a un punto de ella. En la parte baja, el Cotillas CD (11 puntos, 15.º) y el SFC Minerva (11, 16.º) están en descenso, con el Algar (9, 17.º) a dos puntos de ellos y el Bullas Deportivo (6, 18.º) a tres del Algar.",
+  "texto_instagram": "Santa Cruz gana 2-0 al Algar y sube al segundo puesto. El UCAM Murcia B remonta 1-2 al SFC Minerva y sube al sexto. ⚽\n\nSanta Cruz 2-0 Algar: A. Nahuel (28'), gol en el 90'.\nSFC Minerva 1-2 UCAM Murcia B: A. Navarro (4') para el Minerva; UCAM con gol en el 57' y penalti de M. Campillo (72').\nAlcantarilla 0-1 Balsicas Atlético: Morete (46').\nMazarrón FC 1-1 San Javier: gol del Mazarrón (45') y del San Javier (90').\n\nClasificación: Santomera 1.º con 29 puntos. 📊",
+  "hashtags": [
+    "#TerceraFederación",
+    "#Grupo13",
+    "#SantaCruz",
+    "#UCAMMurciaB",
+    "#Algar",
+    "#SFCMinerva"
+  ],
+  "imagenes": [
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-13-1.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-13-2.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-13-3.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-13-clasificacion.jpg"
+  ],
+  "partidos": [
+    {
+      "id": 1616491,
+      "fecha": "2026-11-28T16:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 13 - 13",
+      "liga_id": 451,
+      "id_local": 26850,
+      "id_visitante": 20438,
+      "local": "Santa Cruz",
+      "visitante": "Algar",
+      "escudo_local": "https://media.api-sports.io/football/teams/26850.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/20438.png",
+      "goles_local": 2,
+      "goles_visitante": 0,
+      "goleadores": [
+        {
+          "min": 28,
+          "equipo": "Santa Cruz",
+          "jugador": "A. Nahuel",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 90,
+          "equipo": "Santa Cruz",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1616488,
+      "fecha": "2026-11-28T16:15:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 13 - 13",
+      "liga_id": 451,
+      "id_local": 9821,
+      "id_visitante": 9822,
+      "local": "SFC Minerva",
+      "visitante": "UCAM Murcia B",
+      "escudo_local": "https://media.api-sports.io/football/teams/9821.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9822.png",
+      "goles_local": 1,
+      "goles_visitante": 2,
+      "goleadores": [
+        {
+          "min": 4,
+          "equipo": "SFC Minerva",
+          "jugador": "A. Navarro",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 57,
+          "equipo": "UCAM Murcia B",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 72,
+          "equipo": "UCAM Murcia B",
+          "jugador": "M. Campillo",
+          "tipo": "Penalty"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1616484,
+      "fecha": "2026-11-28T16:30:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 13 - 13",
+      "liga_id": 451,
+      "id_local": 20276,
+      "id_visitante": 22180,
+      "local": "Alcantarilla",
+      "visitante": "Balsicas Atlético",
+      "escudo_local": "https://media.api-sports.io/football/teams/20276.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/22180.png",
+      "goles_local": 0,
+      "goles_visitante": 1,
+      "goleadores": [
+        {
+          "min": 46,
+          "equipo": "Balsicas Atlético",
+          "jugador": "Morete",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1616487,
+      "fecha": "2026-11-28T16:30:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 13 - 13",
+      "liga_id": 451,
+      "id_local": 9816,
+      "id_visitante": 28116,
+      "local": "Mazarrón FC",
+      "visitante": "San Javier",
+      "escudo_local": "https://media.api-sports.io/football/teams/9816.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/28116.png",
+      "goles_local": 1,
+      "goles_visitante": 1,
+      "goleadores": [
+        {
+          "min": 45,
+          "equipo": "Mazarrón FC",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 90,
+          "equipo": "San Javier",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    }
+  ],
+  "clasificacion": [
+    {
+      "pos": 1,
+      "equipo": "Santomera",
+      "pts": 29,
+      "pj": 12,
+      "dg": 15,
+      "pg": 9,
+      "pe": 2,
+      "pp": 1,
+      "gf": 27,
+      "gc": 12,
+      "forma": "WDLWW",
+      "zona": "ascenso",
+      "escudo": "https://media.api-sports.io/football/teams/24655.png",
+      "equipo_id": 24655,
+      "casa": {
+        "pj": 6,
+        "pg": 6,
+        "pe": 0,
+        "pp": 0,
+        "gf": 15,
+        "gc": 1
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 12,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 2,
+      "equipo": "Santa Cruz",
+      "pts": 27,
+      "pj": 13,
+      "dg": 9,
+      "pg": 8,
+      "pe": 3,
+      "pp": 2,
+      "gf": 22,
+      "gc": 13,
+      "forma": "WWLWW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/26850.png",
+      "equipo_id": 26850,
+      "casa": {
+        "pj": 7,
+        "pg": 6,
+        "pe": 1,
+        "pp": 0,
+        "gf": 12,
+        "gc": 4
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 10,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 3,
+      "equipo": "Águilas B",
+      "pts": 26,
+      "pj": 12,
+      "dg": 17,
+      "pg": 7,
+      "pe": 5,
+      "pp": 0,
+      "gf": 23,
+      "gc": 6,
+      "forma": "WWWWW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/24656.png",
+      "equipo_id": 24656,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 3,
+        "pp": 0,
+        "gf": 9,
+        "gc": 2
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 2,
+        "pp": 0,
+        "gf": 14,
+        "gc": 4
+      }
+    },
+    {
+      "pos": 4,
+      "equipo": "San Javier",
+      "pts": 22,
+      "pj": 13,
+      "dg": 4,
+      "pg": 5,
+      "pe": 7,
+      "pp": 1,
+      "gf": 18,
+      "gc": 14,
+      "forma": "DDWDD",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/28116.png",
+      "equipo_id": 28116,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 2,
+        "pp": 0,
+        "gf": 8,
+        "gc": 3
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 5,
+        "pp": 1,
+        "gf": 10,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 5,
+      "equipo": "Bala Azul",
+      "pts": 20,
+      "pj": 12,
+      "dg": 6,
+      "pg": 5,
+      "pe": 5,
+      "pp": 2,
+      "gf": 17,
+      "gc": 11,
+      "forma": "WWDDW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/17607.png",
+      "equipo_id": 17607,
+      "casa": {
+        "pj": 5,
+        "pg": 3,
+        "pe": 1,
+        "pp": 1,
+        "gf": 6,
+        "gc": 1
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 4,
+        "pp": 1,
+        "gf": 11,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 6,
+      "equipo": "UCAM Murcia B",
+      "pts": 19,
+      "pj": 13,
+      "dg": 6,
+      "pg": 5,
+      "pe": 4,
+      "pp": 4,
+      "gf": 21,
+      "gc": 15,
+      "forma": "WDLLD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9822.png",
+      "equipo_id": 9822,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 3,
+        "pp": 0,
+        "gf": 15,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 1,
+        "pp": 4,
+        "gf": 6,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 7,
+      "equipo": "Unión Molinense",
+      "pts": 19,
+      "pj": 12,
+      "dg": 5,
+      "pg": 5,
+      "pe": 4,
+      "pp": 3,
+      "gf": 20,
+      "gc": 15,
+      "forma": "DWLWL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/20278.png",
+      "equipo_id": 20278,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 12,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 8,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 8,
+      "equipo": "Alcantarilla",
+      "pts": 18,
+      "pj": 13,
+      "dg": 4,
+      "pg": 5,
+      "pe": 3,
+      "pp": 5,
+      "gf": 18,
+      "gc": 14,
+      "forma": "LLWWW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/20276.png",
+      "equipo_id": 20276,
+      "casa": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 2,
+        "pp": 2,
+        "gf": 8,
+        "gc": 4
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 10,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 9,
+      "equipo": "Atlético Pulpileño",
+      "pts": 18,
+      "pj": 12,
+      "dg": 2,
+      "pg": 5,
+      "pe": 3,
+      "pp": 4,
+      "gf": 19,
+      "gc": 17,
+      "forma": "WWDLW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9808.png",
+      "equipo_id": 9808,
+      "casa": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 2,
+        "pp": 2,
+        "gf": 13,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 5,
+        "pg": 2,
+        "pe": 1,
+        "pp": 2,
+        "gf": 6,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 10,
+      "equipo": "Olímpico Totana",
+      "pts": 16,
+      "pj": 12,
+      "dg": 0,
+      "pg": 4,
+      "pe": 4,
+      "pp": 4,
+      "gf": 14,
+      "gc": 14,
+      "forma": "DWDLL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9818.png",
+      "equipo_id": 9818,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 6,
+        "gc": 5
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 2,
+        "pp": 3,
+        "gf": 8,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 11,
+      "equipo": "Balsicas Atlético",
+      "pts": 16,
+      "pj": 13,
+      "dg": -9,
+      "pg": 5,
+      "pe": 1,
+      "pp": 7,
+      "gf": 14,
+      "gc": 23,
+      "forma": "WLLLW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/22180.png",
+      "equipo_id": 22180,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 0,
+        "pp": 3,
+        "gf": 9,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 1,
+        "pp": 4,
+        "gf": 5,
+        "gc": 13
+      }
+    },
+    {
+      "pos": 12,
+      "equipo": "Los Garres",
+      "pts": 15,
+      "pj": 12,
+      "dg": -3,
+      "pg": 4,
+      "pe": 3,
+      "pp": 5,
+      "gf": 12,
+      "gc": 15,
+      "forma": "LLDWW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9814.png",
+      "equipo_id": 9814,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 7,
+        "gc": 9
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 5,
+        "gc": 6
+      }
+    },
+    {
+      "pos": 13,
+      "equipo": "Mazarrón FC",
+      "pts": 14,
+      "pj": 13,
+      "dg": -1,
+      "pg": 4,
+      "pe": 2,
+      "pp": 7,
+      "gf": 19,
+      "gc": 20,
+      "forma": "DWWWL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9816.png",
+      "equipo_id": 9816,
+      "casa": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 2,
+        "pp": 2,
+        "gf": 14,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 0,
+        "pp": 5,
+        "gf": 5,
+        "gc": 12
+      }
+    },
+    {
+      "pos": 14,
+      "equipo": "Cartagena LU B",
+      "pts": 11,
+      "pj": 12,
+      "dg": -4,
+      "pg": 2,
+      "pe": 5,
+      "pp": 5,
+      "gf": 16,
+      "gc": 20,
+      "forma": "LDDDL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/17715.png",
+      "equipo_id": 17715,
+      "casa": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 3,
+        "pp": 3,
+        "gf": 9,
+        "gc": 13
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 7,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 15,
+      "equipo": "Cotillas CD",
+      "pts": 11,
+      "pj": 12,
+      "dg": -6,
+      "pg": 3,
+      "pe": 2,
+      "pp": 7,
+      "gf": 11,
+      "gc": 17,
+      "forma": "DLLLL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/28418.png",
+      "equipo_id": 28418,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 5,
+        "gc": 9
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 6,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 16,
+      "equipo": "SFC Minerva",
+      "pts": 11,
+      "pj": 13,
+      "dg": -9,
+      "pg": 3,
+      "pe": 2,
+      "pp": 8,
+      "gf": 9,
+      "gc": 18,
+      "forma": "LLLWL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/9821.png",
+      "equipo_id": 9821,
+      "casa": {
+        "pj": 7,
+        "pg": 0,
+        "pe": 2,
+        "pp": 5,
+        "gf": 4,
+        "gc": 12
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 0,
+        "pp": 3,
+        "gf": 5,
+        "gc": 6
+      }
+    },
+    {
+      "pos": 17,
+      "equipo": "Algar",
+      "pts": 9,
+      "pj": 13,
+      "dg": -20,
+      "pg": 3,
+      "pe": 0,
+      "pp": 10,
+      "gf": 8,
+      "gc": 28,
+      "forma": "LLLWL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/20438.png",
+      "equipo_id": 20438,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 0,
+        "pp": 5,
+        "gf": 5,
+        "gc": 18
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 0,
+        "pp": 5,
+        "gf": 3,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 18,
+      "equipo": "Bullas Deportivo",
+      "pts": 6,
+      "pj": 12,
+      "dg": -16,
+      "pg": 1,
+      "pe": 3,
+      "pp": 8,
+      "gf": 11,
+      "gc": 27,
+      "forma": "DLLLL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/28115.png",
+      "equipo_id": 28115,
+      "casa": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 2,
+        "pp": 4,
+        "gf": 6,
+        "gc": 13
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 5,
+        "gc": 14
+      }
+    }
+  ],
+  "movimientos": {
+    "Santa Cruz": {
+      "antes": 3,
+      "ahora": 2,
+      "cambio": "sube 1 puesto"
+    },
+    "San Javier": {
+      "antes": 4,
+      "ahora": 4,
+      "cambio": "se mantiene"
+    },
+    "UCAM Murcia B": {
+      "antes": 9,
+      "ahora": 6,
+      "cambio": "sube 3 puestos"
+    },
+    "Alcantarilla": {
+      "antes": 7,
+      "ahora": 8,
+      "cambio": "baja 1 puesto"
+    },
+    "Balsicas Atlético": {
+      "antes": 13,
+      "ahora": 11,
+      "cambio": "sube 2 puestos"
+    },
+    "Mazarrón FC": {
+      "antes": 12,
+      "ahora": 13,
+      "cambio": "baja 1 puesto"
+    },
+    "SFC Minerva": {
+      "antes": 16,
+      "ahora": 16,
+      "cambio": "se mantiene"
+    },
+    "Algar": {
+      "antes": 17,
+      "ahora": 17,
+      "cambio": "se mantiene"
+    }
+  }
+}

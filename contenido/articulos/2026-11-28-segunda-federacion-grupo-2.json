@@ -1,0 +1,832 @@
+{
+  "slug": "2026-11-28-segunda-federacion-grupo-2",
+  "fecha": "2026-11-28",
+  "etiqueta": "Segunda Federación · Grupo 2",
+  "competicion": "Segunda Federación",
+  "grupo": "espana",
+  "prioridad": 1,
+  "titular": "El Barcelona B gana en el 90 al Terrassa y se escapa en el liderato con cuatro puntos",
+  "entradilla": "El filial azulgrana tumbó 2-1 al Terrassa con un gol de Gistau en el minuto 90 y suma 29 puntos. Espanyol B y Olot ganan fuera y suben dos puestos cada uno.",
+  "cuerpo_markdown": "La jornada 13 del Grupo 2 de Segunda Federación deja al Barcelona B más líder: 29 puntos, cuatro más que Espanyol B y Olot, que ganaron por 0-1 a domicilio y escalan a la segunda y tercera plaza. El gran perjudicado es el Terrassa, que perdió en el Johan Cruyff con un gol encajado en el 90 y cae del segundo al cuarto puesto. Abajo, el Calamocha encadena cinco derrotas seguidas y sigue colista con 5 puntos.\n\n## Barcelona B 2-1 Terrassa\n\nEl duelo entre el primero y el segundo se lo llevó el Barcelona B. A. Issah abrió el marcador en el 65 y O. Gistau firmó el 2-0 en el minuto 90. M. Domingo recortó también en el 90 para el Terrassa, sin tiempo para más.\n\nEl filial azulgrana suma su segunda victoria seguida y llega a 29 puntos, con nueve victorias, dos empates y dos derrotas. Es el mejor local del grupo: seis triunfos en siete partidos en casa. El Terrassa ve cortada su racha de tres victorias y baja del segundo al cuarto puesto, con 24 puntos.\n\n## Ebro 0-1 Espanyol B\n\nA. Soriano decidió en el minuto 69 y el Espanyol B sube del cuarto al segundo puesto, con 25 puntos y un partido menos que el líder, al que tiene a cuatro puntos. El filial perico solo ha perdido un partido en toda la temporada.\n\nEl Ebro, que venía de dos victorias y un empate, se mantiene sexto con 21 puntos, a dos del play-off.\n\n## Calamocha 0-1 Olot\n\nEl Olot ganó en el Municipal de Tarazona con un gol de M. Soler Cot en el minuto 52. Sube del quinto al tercer puesto, con 25 puntos, y confirma su fortaleza lejos de casa: cinco victorias en siete salidas. El Calamocha suma cinco derrotas seguidas y sigue último con 5 puntos.\n\n## Peña Sport 2-0 Osasuna B\n\nO. Sagastibeltza adelantó a Peña Sport en el minuto 3 y J. Asiron sentenció en el 75. Osasuna B jugó en inferioridad desde el 62 por una expulsión. Peña Sport sube del duodécimo al décimo puesto, con 16 puntos. Osasuna B sigue octavo con 20 y acumula cuatro derrotas en seis salidas.\n\n## Arnedo 1-1 Reddis\n\nEmpate en Arnedo que permite al conjunto riojano subir del decimoséptimo al decimosexto puesto, con 8 puntos, aún en descenso. Reddis se mantiene noveno con 18.\n\n## Así queda la clasificación\n\nEl Barcelona B lidera con 29 puntos y cuatro de ventaja sobre Espanyol B (25, con un partido menos) y Olot (25). Completan la zona de play-off Terrassa (24) y Girona B (23, con un partido menos). El Ebro, sexto con 21, está a dos puntos del play-off. Abajo, SD Logroñés y UD Logroñés B suman 11 puntos y marcan la frontera del descenso, por delante de Arnedo (8), Náxara (7, con dos partidos menos) y Calamocha (5).",
+  "texto_instagram": "⚽ El Barcelona B gana el duelo de cabeza al Terrassa con un gol en el 90 y se escapa con cuatro puntos de ventaja. Espanyol B y Olot ganan fuera y suben al segundo y tercer puesto 📈\n\nBarcelona B 2-1 Terrassa: Issah (65), Gistau (90); Domingo (90)\nEbro 0-1 Espanyol B: Soriano (69)\nCalamocha 0-1 Olot: Soler Cot (52)\nPeña Sport 2-0 Osasuna B: Sagastibeltza (3), Asiron (75)\nArnedo 1-1 Reddis\n\n📊 Líder: Barcelona B, 29 puntos",
+  "hashtags": [
+    "#SegundaFederacion",
+    "#2RFEF",
+    "#Grupo2",
+    "#BarcelonaB",
+    "#Terrassa",
+    "#EspanyolB",
+    "#Olot",
+    "#PeñaSport",
+    "#Osasuna"
+  ],
+  "imagenes": [
+    "img/2026-11-28/2026-11-28-segunda-federacion-grupo-2-1.jpg",
+    "img/2026-11-28/2026-11-28-segunda-federacion-grupo-2-2.jpg",
+    "img/2026-11-28/2026-11-28-segunda-federacion-grupo-2-3.jpg",
+    "img/2026-11-28/2026-11-28-segunda-federacion-grupo-2-clasificacion.jpg"
+  ],
+  "partidos": [
+    {
+      "id": 1572447,
+      "fecha": "2026-11-28T16:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 2 - 13",
+      "liga_id": 876,
+      "id_local": 5261,
+      "id_visitante": 9590,
+      "local": "Ebro",
+      "visitante": "Espanyol B",
+      "escudo_local": "https://media.api-sports.io/football/teams/5261.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9590.png",
+      "goles_local": 0,
+      "goles_visitante": 1,
+      "goleadores": [
+        {
+          "min": 69,
+          "equipo": "Espanyol B",
+          "jugador": "A. Soriano",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1572450,
+      "fecha": "2026-11-28T16:00:00+01:00",
+      "estadio": "Municipal de Tarazona",
+      "ciudad": "Tarazona",
+      "arbitro": null,
+      "jornada": "Group 2 - 13",
+      "liga_id": 876,
+      "id_local": 9885,
+      "id_visitante": 9403,
+      "local": "Calamocha",
+      "visitante": "Olot",
+      "escudo_local": "https://media.api-sports.io/football/teams/9885.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9403.png",
+      "goles_local": 0,
+      "goles_visitante": 1,
+      "goleadores": [
+        {
+          "min": 52,
+          "equipo": "Olot",
+          "jugador": "M. Soler Cot",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1572444,
+      "fecha": "2026-11-28T17:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 2 - 13",
+      "liga_id": 876,
+      "id_local": 9862,
+      "id_visitante": 22136,
+      "local": "Arnedo",
+      "visitante": "Reddis",
+      "escudo_local": "https://media.api-sports.io/football/teams/9862.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/22136.png",
+      "goles_local": 1,
+      "goles_visitante": 1,
+      "goleadores": [],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1572446,
+      "fecha": "2026-11-28T17:30:00+01:00",
+      "estadio": "Estadi Johan Cruyff",
+      "ciudad": "Barcelona",
+      "arbitro": null,
+      "jornada": "Group 2 - 13",
+      "liga_id": 876,
+      "id_local": 712,
+      "id_visitante": 9681,
+      "local": "Barcelona B",
+      "visitante": "Terrassa",
+      "escudo_local": "https://media.api-sports.io/football/teams/712.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9681.png",
+      "goles_local": 2,
+      "goles_visitante": 1,
+      "goleadores": [
+        {
+          "min": 65,
+          "equipo": "Barcelona B",
+          "jugador": "A. Issah",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 90,
+          "equipo": "Barcelona B",
+          "jugador": "O. Gistau",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 90,
+          "equipo": "Terrassa",
+          "jugador": "M. Domingo",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1572449,
+      "fecha": "2026-11-28T18:30:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 2 - 13",
+      "liga_id": 876,
+      "id_local": 9406,
+      "id_visitante": 9584,
+      "local": "Peña Sport",
+      "visitante": "Osasuna B",
+      "escudo_local": "https://media.api-sports.io/football/teams/9406.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9584.png",
+      "goles_local": 2,
+      "goles_visitante": 0,
+      "goleadores": [
+        {
+          "min": 3,
+          "equipo": "Peña Sport",
+          "jugador": "O. Sagastibeltza",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 75,
+          "equipo": "Peña Sport",
+          "jugador": "J. Asiron",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [
+        {
+          "min": 62,
+          "equipo": "Osasuna B",
+          "jugador": null
+        }
+      ],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    }
+  ],
+  "clasificacion": [
+    {
+      "pos": 1,
+      "equipo": "Barcelona B",
+      "pts": 29,
+      "pj": 13,
+      "dg": 15,
+      "pg": 9,
+      "pe": 2,
+      "pp": 2,
+      "gf": 22,
+      "gc": 7,
+      "forma": "WDLWW",
+      "zona": "ascenso",
+      "escudo": "https://media.api-sports.io/football/teams/712.png",
+      "equipo_id": 712,
+      "casa": {
+        "pj": 7,
+        "pg": 6,
+        "pe": 0,
+        "pp": 1,
+        "gf": 16,
+        "gc": 4
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 6,
+        "gc": 3
+      }
+    },
+    {
+      "pos": 2,
+      "equipo": "Espanyol B",
+      "pts": 25,
+      "pj": 12,
+      "dg": 15,
+      "pg": 7,
+      "pe": 4,
+      "pp": 1,
+      "gf": 23,
+      "gc": 8,
+      "forma": "WDDDW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9590.png",
+      "equipo_id": 9590,
+      "casa": {
+        "pj": 5,
+        "pg": 3,
+        "pe": 2,
+        "pp": 0,
+        "gf": 13,
+        "gc": 2
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 4,
+        "pe": 2,
+        "pp": 1,
+        "gf": 10,
+        "gc": 6
+      }
+    },
+    {
+      "pos": 3,
+      "equipo": "Olot",
+      "pts": 25,
+      "pj": 13,
+      "dg": 5,
+      "pg": 7,
+      "pe": 4,
+      "pp": 2,
+      "gf": 18,
+      "gc": 13,
+      "forma": "WWDLW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9403.png",
+      "equipo_id": 9403,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 3,
+        "pp": 1,
+        "gf": 7,
+        "gc": 5
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 5,
+        "pe": 1,
+        "pp": 1,
+        "gf": 11,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 4,
+      "equipo": "Terrassa",
+      "pts": 24,
+      "pj": 13,
+      "dg": 6,
+      "pg": 7,
+      "pe": 3,
+      "pp": 3,
+      "gf": 14,
+      "gc": 8,
+      "forma": "LLWWW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9681.png",
+      "equipo_id": 9681,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 1,
+        "pp": 1,
+        "gf": 7,
+        "gc": 2
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 2,
+        "pp": 2,
+        "gf": 7,
+        "gc": 6
+      }
+    },
+    {
+      "pos": 5,
+      "equipo": "Girona B",
+      "pts": 23,
+      "pj": 12,
+      "dg": 10,
+      "pg": 7,
+      "pe": 2,
+      "pp": 3,
+      "gf": 22,
+      "gc": 12,
+      "forma": "DWWWW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/15343.png",
+      "equipo_id": 15343,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 1,
+        "pp": 1,
+        "gf": 14,
+        "gc": 5
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 8,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 6,
+      "equipo": "Ebro",
+      "pts": 21,
+      "pj": 13,
+      "dg": 7,
+      "pg": 6,
+      "pe": 3,
+      "pp": 4,
+      "gf": 22,
+      "gc": 15,
+      "forma": "LDWWD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/5261.png",
+      "equipo_id": 5261,
+      "casa": {
+        "pj": 7,
+        "pg": 4,
+        "pe": 1,
+        "pp": 2,
+        "gf": 10,
+        "gc": 5
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 12,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 7,
+      "equipo": "Manresa",
+      "pts": 20,
+      "pj": 12,
+      "dg": 6,
+      "pg": 6,
+      "pe": 2,
+      "pp": 4,
+      "gf": 17,
+      "gc": 11,
+      "forma": "WWLLW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9675.png",
+      "equipo_id": 9675,
+      "casa": {
+        "pj": 5,
+        "pg": 2,
+        "pe": 1,
+        "pp": 2,
+        "gf": 5,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 4,
+        "pe": 1,
+        "pp": 2,
+        "gf": 12,
+        "gc": 5
+      }
+    },
+    {
+      "pos": 8,
+      "equipo": "Osasuna B",
+      "pts": 20,
+      "pj": 13,
+      "dg": 4,
+      "pg": 6,
+      "pe": 2,
+      "pp": 5,
+      "gf": 14,
+      "gc": 10,
+      "forma": "LLWLW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9584.png",
+      "equipo_id": 9584,
+      "casa": {
+        "pj": 7,
+        "pg": 5,
+        "pe": 1,
+        "pp": 1,
+        "gf": 11,
+        "gc": 2
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 3,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 9,
+      "equipo": "Reddis",
+      "pts": 18,
+      "pj": 13,
+      "dg": -2,
+      "pg": 5,
+      "pe": 3,
+      "pp": 5,
+      "gf": 13,
+      "gc": 15,
+      "forma": "DLWWL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/22136.png",
+      "equipo_id": 22136,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 5,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 2,
+        "pp": 2,
+        "gf": 8,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 10,
+      "equipo": "Peña Sport",
+      "pts": 16,
+      "pj": 13,
+      "dg": -1,
+      "pg": 4,
+      "pe": 4,
+      "pp": 5,
+      "gf": 19,
+      "gc": 20,
+      "forma": "WLDLW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9406.png",
+      "equipo_id": 9406,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 12,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 2,
+        "pp": 4,
+        "gf": 7,
+        "gc": 14
+      }
+    },
+    {
+      "pos": 11,
+      "equipo": "Utebo",
+      "pts": 15,
+      "pj": 12,
+      "dg": 1,
+      "pg": 3,
+      "pe": 6,
+      "pp": 3,
+      "gf": 13,
+      "gc": 12,
+      "forma": "WLWDD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9891.png",
+      "equipo_id": 9891,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 3,
+        "pp": 1,
+        "gf": 6,
+        "gc": 3
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 3,
+        "pp": 2,
+        "gf": 7,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 12,
+      "equipo": "Barbastro",
+      "pts": 13,
+      "pj": 12,
+      "dg": -1,
+      "pg": 2,
+      "pe": 7,
+      "pp": 3,
+      "gf": 13,
+      "gc": 14,
+      "forma": "WDDLD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9879.png",
+      "equipo_id": 9879,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 3,
+        "pp": 2,
+        "gf": 8,
+        "gc": 9
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 4,
+        "pp": 1,
+        "gf": 5,
+        "gc": 5
+      }
+    },
+    {
+      "pos": 13,
+      "equipo": "Tudelano",
+      "pts": 12,
+      "pj": 12,
+      "dg": -6,
+      "pg": 3,
+      "pe": 3,
+      "pp": 6,
+      "gf": 16,
+      "gc": 22,
+      "forma": "WLLLD",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/5279.png",
+      "equipo_id": 5279,
+      "casa": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 2,
+        "pp": 3,
+        "gf": 10,
+        "gc": 14
+      },
+      "fuera": {
+        "pj": 5,
+        "pg": 1,
+        "pe": 1,
+        "pp": 3,
+        "gf": 6,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 14,
+      "equipo": "SD Logroñés",
+      "pts": 11,
+      "pj": 12,
+      "dg": -6,
+      "pg": 2,
+      "pe": 5,
+      "pp": 5,
+      "gf": 11,
+      "gc": 17,
+      "forma": "WLWDD",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/9411.png",
+      "equipo_id": 9411,
+      "casa": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 3,
+        "pp": 2,
+        "gf": 8,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 5,
+        "pg": 0,
+        "pe": 2,
+        "pp": 3,
+        "gf": 3,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 15,
+      "equipo": "UD Logroñés B",
+      "pts": 11,
+      "pj": 12,
+      "dg": -7,
+      "pg": 2,
+      "pe": 5,
+      "pp": 5,
+      "gf": 11,
+      "gc": 18,
+      "forma": "DDLLD",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/9872.png",
+      "equipo_id": 9872,
+      "casa": {
+        "pj": 5,
+        "pg": 1,
+        "pe": 2,
+        "pp": 2,
+        "gf": 7,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 3,
+        "pp": 3,
+        "gf": 4,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 16,
+      "equipo": "Arnedo",
+      "pts": 8,
+      "pj": 13,
+      "dg": -16,
+      "pg": 1,
+      "pe": 5,
+      "pp": 7,
+      "gf": 12,
+      "gc": 28,
+      "forma": "DLDWL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/9862.png",
+      "equipo_id": 9862,
+      "casa": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 3,
+        "pp": 3,
+        "gf": 8,
+        "gc": 12
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 2,
+        "pp": 4,
+        "gf": 4,
+        "gc": 16
+      }
+    },
+    {
+      "pos": 17,
+      "equipo": "Náxara",
+      "pts": 7,
+      "pj": 11,
+      "dg": -12,
+      "pg": 1,
+      "pe": 4,
+      "pp": 6,
+      "gf": 6,
+      "gc": 18,
+      "forma": "DLLDL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/9868.png",
+      "equipo_id": 9868,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 3,
+        "pp": 2,
+        "gf": 4,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 5,
+        "pg": 0,
+        "pe": 1,
+        "pp": 4,
+        "gf": 2,
+        "gc": 12
+      }
+    },
+    {
+      "pos": 18,
+      "equipo": "Calamocha",
+      "pts": 5,
+      "pj": 13,
+      "dg": -18,
+      "pg": 1,
+      "pe": 2,
+      "pp": 10,
+      "gf": 5,
+      "gc": 23,
+      "forma": "LLLLL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/9885.png",
+      "equipo_id": 9885,
+      "casa": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 1,
+        "pp": 5,
+        "gf": 4,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 1,
+        "pp": 5,
+        "gf": 1,
+        "gc": 13
+      }
+    }
+  ],
+  "movimientos": {
+    "Barcelona B": {
+      "antes": 1,
+      "ahora": 1,
+      "cambio": "se mantiene"
+    },
+    "Espanyol B": {
+      "antes": 4,
+      "ahora": 2,
+      "cambio": "sube 2 puestos"
+    },
+    "Olot": {
+      "antes": 5,
+      "ahora": 3,
+      "cambio": "sube 2 puestos"
+    },
+    "Terrassa": {
+      "antes": 2,
+      "ahora": 4,
+      "cambio": "baja 2 puestos"
+    },
+    "Ebro": {
+      "antes": 6,
+      "ahora": 6,
+      "cambio": "se mantiene"
+    },
+    "Osasuna B": {
+      "antes": 8,
+      "ahora": 8,
+      "cambio": "se mantiene"
+    },
+    "Reddis": {
+      "antes": 9,
+      "ahora": 9,
+      "cambio": "se mantiene"
+    },
+    "Peña Sport": {
+      "antes": 12,
+      "ahora": 10,
+      "cambio": "sube 2 puestos"
+    },
+    "Arnedo": {
+      "antes": 17,
+      "ahora": 16,
+      "cambio": "sube 1 puesto"
+    },
+    "Calamocha": {
+      "antes": 18,
+      "ahora": 18,
+      "cambio": "se mantiene"
+    }
+  },
+  "cronica_estrella": {
+    "partido_id": 1572446,
+    "titular": "El Barcelona B tumba al Terrassa con un gol en el 90 y amplía su liderato",
+    "entradilla": "Issah y Gistau dieron el triunfo al filial azulgrana (2-1) en el duelo entre los dos primeros. El Terrassa cae del segundo al cuarto puesto.",
+    "parrafos": [
+      "El Barcelona B ganó 2-1 al Terrassa en el Estadi Johan Cruyff en el choque entre el primero y el segundo de la clasificación. El filial azulgrana suma 29 puntos y deja a cuatro a sus nuevos perseguidores, Espanyol B y Olot.",
+      "El marcador se movió en la segunda parte. A. Issah abrió el marcador en el minuto 65 para el Barcelona B, y O. Gistau firmó el 2-0 en el 90.",
+      "El Terrassa recortó también en el minuto 90, con un gol de M. Domingo, pero no tuvo margen para buscar el empate.",
+      "El Barcelona B encadena dos victorias y lleva nueve triunfos, dos empates y dos derrotas en trece jornadas. En casa ha ganado seis de los siete partidos, con 16 goles a favor y solo 4 en contra.",
+      "El Terrassa, que llegaba con tres victorias seguidas, ve cortada su racha y baja del segundo al cuarto puesto con 24 puntos, uno por detrás de Espanyol B y Olot, aunque sigue en zona de play-off."
+    ],
+    "el_dato": "El Barcelona B ha ganado seis de sus siete partidos en el Johan Cruyff y solo ha encajado cuatro goles como local.",
+    "slug": "2026-11-28-barcelona-b-terrassa"
+  }
+}

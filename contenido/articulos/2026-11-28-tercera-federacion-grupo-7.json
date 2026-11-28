@@ -1,0 +1,695 @@
+{
+  "slug": "2026-11-28-tercera-federacion-grupo-7",
+  "fecha": "2026-11-28",
+  "etiqueta": "Tercera Federación · Grupo 7",
+  "competicion": "Tercera Federación",
+  "grupo": "espana",
+  "prioridad": 2,
+  "titular": "El Alcobendas Sport vence 2-0 al RC Alcobendas con doblete de Munoz",
+  "entradilla": "El RC Alcobendas se queda con diez desde el minuto 61 y cae al puesto 16 con 11 puntos. El Colonia Moscardó gana 1-0 al Trival Valderas y sube al segundo puesto, en zona de playoff.",
+  "cuerpo_markdown": "La jornada 13 de Tercera Federación en el Grupo 7 deja dos partidos. El Alcobendas Sport gana 2-0 al RC Alcobendas, que jugó con diez desde el minuto 61, y el Colonia Moscardó suma su cuarta victoria en casa de la temporada con un 1-0 al Trival Valderas.\n\n## Alcobendas Sport 2-0 RC Alcobendas\n\nR. Munoz marcó los dos goles del Alcobendas Sport, en el 5 y en el 76. El RC Alcobendas vio la roja a C. Gomez en el minuto 61. Con el triunfo, el Alcobendas Sport sube un puesto hasta el 15 con 11 puntos, mientras que el RC Alcobendas baja al 16, en zona de descenso, también con 11 puntos.\n\n## Colonia Moscardó 1-0 Trival Valderas\n\nJ. Mena Mugica marcó el único gol del partido en el minuto 51. Con la victoria, el Colonia Moscardó sube del tercer al segundo puesto, con 25 puntos y en zona de playoff. El Trival Valderas se mantiene en el octavo puesto con 18 puntos.\n\n## Así queda la clasificación\n\nEl Móstoles encabeza la tabla con 26 puntos y está en zona de ascenso, seguido por el Colonia Moscardó con 25 y el Las Rozas con 24, ambos en zona de playoff. Galapagar y Fuenlabrada, con 19 puntos, completan las posiciones de playoff, y Pozuelo Alarcón, sexto, tiene también 19. En la parte baja, el RC Alcobendas ocupa el puesto 16 con 11 puntos, SS Reyes B es decimoséptimo con 8 y Villanueva Pardillo cierra la tabla con 7, a cuatro puntos del RC Alcobendas.",
+  "texto_instagram": "El Alcobendas Sport gana 2-0 al RC Alcobendas y el Colonia Moscardó sube al segundo puesto tras ganar 1-0 al Trival Valderas ⚽\n\nAlcobendas Sport 2-0 RC Alcobendas: R. Munoz (5' y 76'). Expulsión de C. Gomez (RC Alcobendas) en el 61'.\nColonia Moscardó 1-0 Trival Valderas: J. Mena Mugica (51').\n\n🏆 Consulta la clasificación completa del Grupo 7",
+  "hashtags": [
+    "#TerceraFederacion",
+    "#Grupo7",
+    "#Alcobendas",
+    "#ColoniaMoscardo",
+    "#TrivalValderas",
+    "#Jornada13"
+  ],
+  "imagenes": [
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-7-1.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-7-2.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-7-clasificacion.jpg"
+  ],
+  "partidos": [
+    {
+      "id": 1614652,
+      "fecha": "2026-11-28T17:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 7 - 13",
+      "liga_id": 445,
+      "id_local": 9705,
+      "id_visitante": 28105,
+      "local": "Alcobendas Sport",
+      "visitante": "RC Alcobendas",
+      "escudo_local": "https://media.api-sports.io/football/teams/9705.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/28105.png",
+      "goles_local": 2,
+      "goles_visitante": 0,
+      "goleadores": [
+        {
+          "min": 5,
+          "equipo": "Alcobendas Sport",
+          "jugador": "R. Munoz",
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 76,
+          "equipo": "Alcobendas Sport",
+          "jugador": "R. Munoz",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [
+        {
+          "min": 61,
+          "equipo": "RC Alcobendas",
+          "jugador": "C. Gomez"
+        }
+      ],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1614649,
+      "fecha": "2026-11-28T18:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 7 - 13",
+      "liga_id": 445,
+      "id_local": 17589,
+      "id_visitante": 9718,
+      "local": "Colonia Moscardó",
+      "visitante": "Trival Valderas",
+      "escudo_local": "https://media.api-sports.io/football/teams/17589.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9718.png",
+      "goles_local": 1,
+      "goles_visitante": 0,
+      "goleadores": [
+        {
+          "min": 51,
+          "equipo": "Colonia Moscardó",
+          "jugador": "J. Mena Mugica",
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    }
+  ],
+  "clasificacion": [
+    {
+      "pos": 1,
+      "equipo": "Móstoles",
+      "pts": 26,
+      "pj": 12,
+      "dg": 18,
+      "pg": 8,
+      "pe": 2,
+      "pp": 2,
+      "gf": 27,
+      "gc": 9,
+      "forma": "LWWWW",
+      "zona": "ascenso",
+      "escudo": "https://media.api-sports.io/football/teams/9712.png",
+      "equipo_id": 9712,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 2,
+        "pp": 0,
+        "gf": 12,
+        "gc": 2
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 0,
+        "pp": 2,
+        "gf": 15,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 2,
+      "equipo": "Colonia Moscardó",
+      "pts": 25,
+      "pj": 13,
+      "dg": 12,
+      "pg": 6,
+      "pe": 7,
+      "pp": 0,
+      "gf": 22,
+      "gc": 10,
+      "forma": "WDWDW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/17589.png",
+      "equipo_id": 17589,
+      "casa": {
+        "pj": 7,
+        "pg": 6,
+        "pe": 1,
+        "pp": 0,
+        "gf": 15,
+        "gc": 3
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 6,
+        "pp": 0,
+        "gf": 7,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 3,
+      "equipo": "Las Rozas",
+      "pts": 24,
+      "pj": 12,
+      "dg": 7,
+      "pg": 7,
+      "pe": 3,
+      "pp": 2,
+      "gf": 25,
+      "gc": 18,
+      "forma": "WWDLW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9395.png",
+      "equipo_id": 9395,
+      "casa": {
+        "pj": 6,
+        "pg": 5,
+        "pe": 1,
+        "pp": 0,
+        "gf": 18,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 7,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 4,
+      "equipo": "Galapagar",
+      "pts": 19,
+      "pj": 12,
+      "dg": 4,
+      "pg": 5,
+      "pe": 4,
+      "pp": 3,
+      "gf": 22,
+      "gc": 18,
+      "forma": "DLWDW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/17516.png",
+      "equipo_id": 17516,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 3,
+        "pp": 1,
+        "gf": 10,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 12,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 5,
+      "equipo": "Fuenlabrada",
+      "pts": 19,
+      "pj": 12,
+      "dg": 4,
+      "pg": 5,
+      "pe": 4,
+      "pp": 3,
+      "gf": 19,
+      "gc": 15,
+      "forma": "WWLWD",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/4906.png",
+      "equipo_id": 4906,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 0,
+        "pp": 2,
+        "gf": 12,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 4,
+        "pp": 1,
+        "gf": 7,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 6,
+      "equipo": "Pozuelo Alarcón",
+      "pts": 19,
+      "pj": 12,
+      "dg": -2,
+      "pg": 5,
+      "pe": 4,
+      "pp": 3,
+      "gf": 17,
+      "gc": 19,
+      "forma": "WDLLW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9713.png",
+      "equipo_id": 9713,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 1,
+        "pp": 1,
+        "gf": 11,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 3,
+        "pp": 2,
+        "gf": 6,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 7,
+      "equipo": "Leganés B",
+      "pts": 18,
+      "pj": 12,
+      "dg": 9,
+      "pg": 5,
+      "pe": 3,
+      "pp": 4,
+      "gf": 26,
+      "gc": 17,
+      "forma": "LWDWD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9710.png",
+      "equipo_id": 9710,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 14,
+        "gc": 11
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 12,
+        "gc": 6
+      }
+    },
+    {
+      "pos": 8,
+      "equipo": "Trival Valderas",
+      "pts": 18,
+      "pj": 13,
+      "dg": 1,
+      "pg": 4,
+      "pe": 6,
+      "pp": 3,
+      "gf": 17,
+      "gc": 16,
+      "forma": "LWLDD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9718.png",
+      "equipo_id": 9718,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 3,
+        "pp": 0,
+        "gf": 12,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 3,
+        "pp": 3,
+        "gf": 5,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 9,
+      "equipo": "Cala Pozuelo",
+      "pts": 18,
+      "pj": 12,
+      "dg": 0,
+      "pg": 5,
+      "pe": 3,
+      "pp": 4,
+      "gf": 16,
+      "gc": 16,
+      "forma": "DLWLD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/24709.png",
+      "equipo_id": 24709,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 6,
+        "gc": 5
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 10,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 10,
+      "equipo": "Unión Adarve",
+      "pts": 16,
+      "pj": 12,
+      "dg": 0,
+      "pg": 4,
+      "pe": 4,
+      "pp": 4,
+      "gf": 17,
+      "gc": 17,
+      "forma": "LLLWD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9719.png",
+      "equipo_id": 9719,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 12,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 2,
+        "pp": 3,
+        "gf": 5,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 11,
+      "equipo": "Real Aranjuez",
+      "pts": 16,
+      "pj": 12,
+      "dg": -4,
+      "pg": 4,
+      "pe": 4,
+      "pp": 4,
+      "gf": 18,
+      "gc": 22,
+      "forma": "WWWLD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/15352.png",
+      "equipo_id": 15352,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 8,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 2,
+        "pp": 2,
+        "gf": 10,
+        "gc": 12
+      }
+    },
+    {
+      "pos": 12,
+      "equipo": "Torrejón",
+      "pts": 15,
+      "pj": 12,
+      "dg": 6,
+      "pg": 4,
+      "pe": 3,
+      "pp": 5,
+      "gf": 17,
+      "gc": 11,
+      "forma": "DLDWL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9717.png",
+      "equipo_id": 9717,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 0,
+        "pp": 2,
+        "gf": 13,
+        "gc": 3
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 3,
+        "pp": 3,
+        "gf": 4,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 13,
+      "equipo": "Rayo Vallecano B",
+      "pts": 15,
+      "pj": 12,
+      "dg": -1,
+      "pg": 4,
+      "pe": 3,
+      "pp": 5,
+      "gf": 18,
+      "gc": 19,
+      "forma": "WWWDD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9715.png",
+      "equipo_id": 9715,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 10,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 2,
+        "pp": 3,
+        "gf": 8,
+        "gc": 13
+      }
+    },
+    {
+      "pos": 14,
+      "equipo": "Parla Escuela",
+      "pts": 11,
+      "pj": 12,
+      "dg": -5,
+      "pg": 2,
+      "pe": 5,
+      "pp": 5,
+      "gf": 17,
+      "gc": 22,
+      "forma": "LDLWD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/25035.png",
+      "equipo_id": 25035,
+      "casa": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 5,
+        "pp": 1,
+        "gf": 7,
+        "gc": 9
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 0,
+        "pp": 4,
+        "gf": 10,
+        "gc": 13
+      }
+    },
+    {
+      "pos": 15,
+      "equipo": "Alcobendas Sport",
+      "pts": 11,
+      "pj": 13,
+      "dg": -5,
+      "pg": 2,
+      "pe": 5,
+      "pp": 6,
+      "gf": 16,
+      "gc": 21,
+      "forma": "WDLLD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9705.png",
+      "equipo_id": 9705,
+      "casa": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 4,
+        "pp": 1,
+        "gf": 7,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 1,
+        "pp": 5,
+        "gf": 9,
+        "gc": 14
+      }
+    },
+    {
+      "pos": 16,
+      "equipo": "RC Alcobendas",
+      "pts": 11,
+      "pj": 13,
+      "dg": -9,
+      "pg": 2,
+      "pe": 5,
+      "pp": 6,
+      "gf": 18,
+      "gc": 27,
+      "forma": "LDDDL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/28105.png",
+      "equipo_id": 28105,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 3,
+        "pp": 1,
+        "gf": 12,
+        "gc": 8
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 0,
+        "pe": 2,
+        "pp": 5,
+        "gf": 6,
+        "gc": 19
+      }
+    },
+    {
+      "pos": 17,
+      "equipo": "SS Reyes B",
+      "pts": 8,
+      "pj": 12,
+      "dg": -14,
+      "pg": 2,
+      "pe": 2,
+      "pp": 8,
+      "gf": 17,
+      "gc": 31,
+      "forma": "LDLLD",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/26545.png",
+      "equipo_id": 26545,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 9,
+        "gc": 19
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 8,
+        "gc": 12
+      }
+    },
+    {
+      "pos": 18,
+      "equipo": "Villanueva Pardillo",
+      "pts": 7,
+      "pj": 12,
+      "dg": -21,
+      "pg": 2,
+      "pe": 1,
+      "pp": 9,
+      "gf": 10,
+      "gc": 31,
+      "forma": "LLWLL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/15353.png",
+      "equipo_id": 15353,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 6,
+        "gc": 16
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 0,
+        "pp": 5,
+        "gf": 4,
+        "gc": 15
+      }
+    }
+  ],
+  "movimientos": {
+    "Colonia Moscardó": {
+      "antes": 3,
+      "ahora": 2,
+      "cambio": "sube 1 puesto"
+    },
+    "Trival Valderas": {
+      "antes": 8,
+      "ahora": 8,
+      "cambio": "se mantiene"
+    },
+    "Alcobendas Sport": {
+      "antes": 16,
+      "ahora": 15,
+      "cambio": "sube 1 puesto"
+    },
+    "RC Alcobendas": {
+      "antes": 15,
+      "ahora": 16,
+      "cambio": "baja 1 puesto"
+    }
+  }
+}

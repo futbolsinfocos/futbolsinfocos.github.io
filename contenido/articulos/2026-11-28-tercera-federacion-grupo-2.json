@@ -1,0 +1,782 @@
+{
+  "slug": "2026-11-28-tercera-federacion-grupo-2",
+  "fecha": "2026-11-28",
+  "etiqueta": "Tercera Federación · Grupo 2",
+  "competicion": "Tercera Federación",
+  "grupo": "espana",
+  "prioridad": 2,
+  "titular": "Langreo gana 3-2 al Mosconia y sube al quinto puesto; Praviano, tercero",
+  "entradilla": "El Langreo supera 3-2 al Mosconia con un gol en el 84 y sube cuatro puestos hasta el quinto. El Praviano gana 3-1 al Astur y es tercero, mientras el Astur sigue en zona de descenso.",
+  "cuerpo_markdown": "La Tercera Federación, Grupo 2, cierra la jornada 13 con tres partidos. Langreo, Praviano y L'Entregu suman de tres y el Covadonga sigue líder con 29 puntos. En la parte baja, Ceares, Astur y Andes siguen en descenso.\n\n## Langreo 3-2 Mosconia\n\nEl Langreo ganó 3-2 al Mosconia. Marcó el Langreo en el 43 y en el 61, y el Mosconia en el 75 y en el 78 para igualar a dos. El Langreo marcó de nuevo en el 84 para cerrar el marcador. En el minuto 90 vio la roja un jugador del Langreo. Con el triunfo, el Langreo sube cuatro puestos, del 9.º al 5.º, con 21 puntos. El Mosconia baja del 6.º al 7.º, con 20 puntos.\n\n## Praviano 3-1 Astur\n\nEl Praviano ganó 3-1 al Astur con goles en el 39, el 41 y el 65. El Astur marcó en el 17. El Praviano sube del 4.º al 3.º puesto, con 23 puntos y en zona de playoff. El Astur se mantiene en el 17.º, con 6 puntos, en zona de descenso.\n\n## L'Entregu 2-1 Ceares\n\nL'Entregu ganó 2-1 al Ceares con goles en el 13 y en el 72. El Ceares marcó en el 69. L'Entregu sube dos puestos, del 15.º al 13.º, con 14 puntos. El Ceares se mantiene en el 16.º, con 9 puntos, en zona de descenso.\n\n## Así queda la clasificación\n\nEl Covadonga lidera con 29 puntos y ocupa la zona de ascenso. El Sporting Gijón B (27) y el Praviano (23) ocupan los puestos 2.º y 3.º de la zona de playoff, igual que el Lealtad (21) y el Langreo (21), 4.º y 5.º. En la parte baja, Ceares (9), Astur (6) y Andes (3) ocupan los puestos 16.º a 18.º en descenso. El Avilés Stadium, 15.º con 12 puntos, queda a tres del Ceares.",
+  "texto_instagram": "Tercera Federación · Grupo 2, jornada 13: el Langreo gana 3-2 al Mosconia y sube al quinto puesto. Praviano y L'Entregu también suman. ⚽🔥\n\nLangreo 3-2 Mosconia: Langreo 43', 61' y 84'; Mosconia 75' y 78'. Roja a un jugador del Langreo en el 90'.\nPraviano 3-1 Astur: Praviano 39', 41' y 65'; Astur 17'.\nL'Entregu 2-1 Ceares: L'Entregu 13' y 72'; Ceares 69'.",
+  "hashtags": [
+    "#TerceraFederacion",
+    "#Langreo",
+    "#Praviano",
+    "#LEntregu",
+    "#Mosconia",
+    "#Astur",
+    "#Ceares"
+  ],
+  "imagenes": [
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-2-1.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-2-2.jpg",
+    "img/2026-11-28/2026-11-28-tercera-federacion-grupo-2-clasificacion.jpg"
+  ],
+  "partidos": [
+    {
+      "id": 1613125,
+      "fecha": "2026-11-28T15:45:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 2 - 13",
+      "liga_id": 440,
+      "id_local": 9631,
+      "id_visitante": 25030,
+      "local": "Praviano",
+      "visitante": "Astur",
+      "escudo_local": "https://media.api-sports.io/football/teams/9631.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/25030.png",
+      "goles_local": 3,
+      "goles_visitante": 1,
+      "goleadores": [
+        {
+          "min": 17,
+          "equipo": "Astur",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 39,
+          "equipo": "Praviano",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 41,
+          "equipo": "Praviano",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 65,
+          "equipo": "Praviano",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1613123,
+      "fecha": "2026-11-28T17:30:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 2 - 13",
+      "liga_id": 440,
+      "id_local": 9625,
+      "id_visitante": 9620,
+      "local": "L'Entregu",
+      "visitante": "Ceares",
+      "escudo_local": "https://media.api-sports.io/football/teams/9625.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9620.png",
+      "goles_local": 2,
+      "goles_visitante": 1,
+      "goleadores": [
+        {
+          "min": 13,
+          "equipo": "L'Entregu",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 69,
+          "equipo": "Ceares",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 72,
+          "equipo": "L'Entregu",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    },
+    {
+      "id": 1613121,
+      "fecha": "2026-11-28T18:00:00+01:00",
+      "estadio": null,
+      "ciudad": null,
+      "arbitro": null,
+      "jornada": "Group 2 - 13",
+      "liga_id": 440,
+      "id_local": 5265,
+      "id_visitante": 9629,
+      "local": "Langreo",
+      "visitante": "Mosconia",
+      "escudo_local": "https://media.api-sports.io/football/teams/5265.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/9629.png",
+      "goles_local": 3,
+      "goles_visitante": 2,
+      "goleadores": [
+        {
+          "min": 43,
+          "equipo": "Langreo",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 61,
+          "equipo": "Langreo",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 75,
+          "equipo": "Mosconia",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 78,
+          "equipo": "Mosconia",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        },
+        {
+          "min": 84,
+          "equipo": "Langreo",
+          "jugador": null,
+          "tipo": "Normal Goal"
+        }
+      ],
+      "rojas": [
+        {
+          "min": 90,
+          "equipo": "Langreo",
+          "jugador": null
+        }
+      ],
+      "penaltis_fallados": [],
+      "estadisticas": null
+    }
+  ],
+  "clasificacion": [
+    {
+      "pos": 1,
+      "equipo": "Covadonga",
+      "pts": 29,
+      "pj": 12,
+      "dg": 21,
+      "pg": 9,
+      "pe": 2,
+      "pp": 1,
+      "gf": 32,
+      "gc": 11,
+      "forma": "WWWDW",
+      "zona": "ascenso",
+      "escudo": "https://media.api-sports.io/football/teams/9623.png",
+      "equipo_id": 9623,
+      "casa": {
+        "pj": 6,
+        "pg": 5,
+        "pe": 1,
+        "pp": 0,
+        "gf": 18,
+        "gc": 2
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 1,
+        "pp": 1,
+        "gf": 14,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 2,
+      "equipo": "Sporting Gijón B",
+      "pts": 27,
+      "pj": 12,
+      "dg": 15,
+      "pg": 8,
+      "pe": 3,
+      "pp": 1,
+      "gf": 24,
+      "gc": 9,
+      "forma": "WWDLW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9577.png",
+      "equipo_id": 9577,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 1,
+        "pp": 1,
+        "gf": 14,
+        "gc": 4
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 2,
+        "pp": 0,
+        "gf": 10,
+        "gc": 5
+      }
+    },
+    {
+      "pos": 3,
+      "equipo": "Praviano",
+      "pts": 23,
+      "pj": 13,
+      "dg": 10,
+      "pg": 7,
+      "pe": 2,
+      "pp": 4,
+      "gf": 28,
+      "gc": 18,
+      "forma": "WWWLW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9631.png",
+      "equipo_id": 9631,
+      "casa": {
+        "pj": 7,
+        "pg": 4,
+        "pe": 1,
+        "pp": 2,
+        "gf": 17,
+        "gc": 10
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 11,
+        "gc": 8
+      }
+    },
+    {
+      "pos": 4,
+      "equipo": "Lealtad",
+      "pts": 21,
+      "pj": 12,
+      "dg": 9,
+      "pg": 6,
+      "pe": 3,
+      "pp": 3,
+      "gf": 16,
+      "gc": 7,
+      "forma": "LDWWW",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/9396.png",
+      "equipo_id": 9396,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 3,
+        "pp": 1,
+        "gf": 8,
+        "gc": 4
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 0,
+        "pp": 2,
+        "gf": 8,
+        "gc": 3
+      }
+    },
+    {
+      "pos": 5,
+      "equipo": "Langreo",
+      "pts": 21,
+      "pj": 13,
+      "dg": 7,
+      "pg": 6,
+      "pe": 3,
+      "pp": 4,
+      "gf": 23,
+      "gc": 16,
+      "forma": "WWWWL",
+      "zona": "playoff",
+      "escudo": "https://media.api-sports.io/football/teams/5265.png",
+      "equipo_id": 5265,
+      "casa": {
+        "pj": 7,
+        "pg": 3,
+        "pe": 1,
+        "pp": 3,
+        "gf": 10,
+        "gc": 9
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 13,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 6,
+      "equipo": "Condal",
+      "pts": 20,
+      "pj": 12,
+      "dg": 6,
+      "pg": 5,
+      "pe": 5,
+      "pp": 2,
+      "gf": 15,
+      "gc": 9,
+      "forma": "LLWDD",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9622.png",
+      "equipo_id": 9622,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 4,
+        "gc": 2
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 3,
+        "pp": 1,
+        "gf": 11,
+        "gc": 7
+      }
+    },
+    {
+      "pos": 7,
+      "equipo": "Mosconia",
+      "pts": 20,
+      "pj": 13,
+      "dg": 3,
+      "pg": 5,
+      "pe": 5,
+      "pp": 3,
+      "gf": 23,
+      "gc": 20,
+      "forma": "LWDDL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9629.png",
+      "equipo_id": 9629,
+      "casa": {
+        "pj": 6,
+        "pg": 4,
+        "pe": 2,
+        "pp": 0,
+        "gf": 13,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 1,
+        "pe": 3,
+        "pp": 3,
+        "gf": 10,
+        "gc": 14
+      }
+    },
+    {
+      "pos": 8,
+      "equipo": "Gijón Industrial",
+      "pts": 20,
+      "pj": 12,
+      "dg": 1,
+      "pg": 6,
+      "pe": 2,
+      "pp": 4,
+      "gf": 18,
+      "gc": 17,
+      "forma": "WLWWL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9624.png",
+      "equipo_id": 9624,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 8,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 10,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 9,
+      "equipo": "Caudal",
+      "pts": 19,
+      "pj": 12,
+      "dg": 2,
+      "pg": 5,
+      "pe": 4,
+      "pp": 3,
+      "gf": 14,
+      "gc": 12,
+      "forma": "DLLWW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9619.png",
+      "equipo_id": 9619,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 9,
+        "gc": 7
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 3,
+        "pp": 1,
+        "gf": 5,
+        "gc": 5
+      }
+    },
+    {
+      "pos": 10,
+      "equipo": "Llanes",
+      "pts": 16,
+      "pj": 12,
+      "dg": -1,
+      "pg": 4,
+      "pe": 4,
+      "pp": 4,
+      "gf": 17,
+      "gc": 18,
+      "forma": "WWWWL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9628.png",
+      "equipo_id": 9628,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 3,
+        "pp": 1,
+        "gf": 9,
+        "gc": 9
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 8,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 11,
+      "equipo": "San Martín",
+      "pts": 16,
+      "pj": 12,
+      "dg": -5,
+      "pg": 4,
+      "pe": 4,
+      "pp": 4,
+      "gf": 15,
+      "gc": 20,
+      "forma": "LDLWW",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9633.png",
+      "equipo_id": 9633,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 1,
+        "pp": 3,
+        "gf": 8,
+        "gc": 14
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 3,
+        "pp": 1,
+        "gf": 7,
+        "gc": 6
+      }
+    },
+    {
+      "pos": 12,
+      "equipo": "Colunga",
+      "pts": 15,
+      "pj": 12,
+      "dg": -8,
+      "pg": 4,
+      "pe": 3,
+      "pp": 5,
+      "gf": 20,
+      "gc": 28,
+      "forma": "LWLDL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9621.png",
+      "equipo_id": 9621,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 1,
+        "pp": 4,
+        "gf": 11,
+        "gc": 18
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 2,
+        "pp": 1,
+        "gf": 9,
+        "gc": 10
+      }
+    },
+    {
+      "pos": 13,
+      "equipo": "L'Entregu",
+      "pts": 14,
+      "pj": 13,
+      "dg": -9,
+      "pg": 4,
+      "pe": 2,
+      "pp": 7,
+      "gf": 11,
+      "gc": 20,
+      "forma": "WWWLL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9625.png",
+      "equipo_id": 9625,
+      "casa": {
+        "pj": 7,
+        "pg": 2,
+        "pe": 2,
+        "pp": 3,
+        "gf": 8,
+        "gc": 11
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 0,
+        "pp": 4,
+        "gf": 3,
+        "gc": 9
+      }
+    },
+    {
+      "pos": 14,
+      "equipo": "Siero",
+      "pts": 13,
+      "pj": 12,
+      "dg": -7,
+      "pg": 4,
+      "pe": 1,
+      "pp": 7,
+      "gf": 11,
+      "gc": 18,
+      "forma": "DLLLL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/9634.png",
+      "equipo_id": 9634,
+      "casa": {
+        "pj": 6,
+        "pg": 3,
+        "pe": 1,
+        "pp": 2,
+        "gf": 8,
+        "gc": 4
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 0,
+        "pp": 5,
+        "gf": 3,
+        "gc": 14
+      }
+    },
+    {
+      "pos": 15,
+      "equipo": "Avilés Stadium",
+      "pts": 12,
+      "pj": 12,
+      "dg": -7,
+      "pg": 3,
+      "pe": 3,
+      "pp": 6,
+      "gf": 11,
+      "gc": 18,
+      "forma": "LDWDL",
+      "zona": "",
+      "escudo": "https://media.api-sports.io/football/teams/15333.png",
+      "equipo_id": 15333,
+      "casa": {
+        "pj": 6,
+        "pg": 1,
+        "pe": 3,
+        "pp": 2,
+        "gf": 5,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 0,
+        "pp": 4,
+        "gf": 6,
+        "gc": 12
+      }
+    },
+    {
+      "pos": 16,
+      "equipo": "Ceares",
+      "pts": 9,
+      "pj": 13,
+      "dg": -9,
+      "pg": 2,
+      "pe": 3,
+      "pp": 8,
+      "gf": 13,
+      "gc": 22,
+      "forma": "LLLDW",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/9620.png",
+      "equipo_id": 9620,
+      "casa": {
+        "pj": 6,
+        "pg": 2,
+        "pe": 0,
+        "pp": 4,
+        "gf": 9,
+        "gc": 11
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 0,
+        "pe": 3,
+        "pp": 4,
+        "gf": 4,
+        "gc": 11
+      }
+    },
+    {
+      "pos": 17,
+      "equipo": "Astur",
+      "pts": 6,
+      "pj": 13,
+      "dg": -12,
+      "pg": 0,
+      "pe": 6,
+      "pp": 7,
+      "gf": 10,
+      "gc": 22,
+      "forma": "LLLDL",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/25030.png",
+      "equipo_id": 25030,
+      "casa": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 3,
+        "pp": 3,
+        "gf": 1,
+        "gc": 6
+      },
+      "fuera": {
+        "pj": 7,
+        "pg": 0,
+        "pe": 3,
+        "pp": 4,
+        "gf": 9,
+        "gc": 16
+      }
+    },
+    {
+      "pos": 18,
+      "equipo": "Andes",
+      "pts": 3,
+      "pj": 12,
+      "dg": -16,
+      "pg": 0,
+      "pe": 3,
+      "pp": 9,
+      "gf": 9,
+      "gc": 25,
+      "forma": "LLLLD",
+      "zona": "descenso",
+      "escudo": "https://media.api-sports.io/football/teams/28097.png",
+      "equipo_id": 28097,
+      "casa": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 2,
+        "pp": 4,
+        "gf": 7,
+        "gc": 13
+      },
+      "fuera": {
+        "pj": 6,
+        "pg": 0,
+        "pe": 1,
+        "pp": 5,
+        "gf": 2,
+        "gc": 12
+      }
+    }
+  ],
+  "movimientos": {
+    "Praviano": {
+      "antes": 4,
+      "ahora": 3,
+      "cambio": "sube 1 puesto"
+    },
+    "Langreo": {
+      "antes": 9,
+      "ahora": 5,
+      "cambio": "sube 4 puestos"
+    },
+    "Mosconia": {
+      "antes": 6,
+      "ahora": 7,
+      "cambio": "baja 1 puesto"
+    },
+    "L'Entregu": {
+      "antes": 15,
+      "ahora": 13,
+      "cambio": "sube 2 puestos"
+    },
+    "Ceares": {
+      "antes": 16,
+      "ahora": 16,
+      "cambio": "se mantiene"
+    },
+    "Astur": {
+      "antes": 17,
+      "ahora": 17,
+      "cambio": "se mantiene"
+    }
+  }
+}
