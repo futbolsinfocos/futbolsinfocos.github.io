@@ -4,10 +4,22 @@
   "goleadores": [],
   "tarjetas": [
     {
+      "equipo": "Teruel",
+      "escudo": "https://media.api-sports.io/football/teams/5278.png",
+      "amarillas": 48,
+      "rojas": 4
+    },
+    {
       "equipo": "Hércules",
       "escudo": "https://media.api-sports.io/football/teams/4666.png",
       "amarillas": 45,
       "rojas": 4
+    },
+    {
+      "equipo": "Nàstic de Tarragona",
+      "escudo": "https://media.api-sports.io/football/teams/714.png",
+      "amarillas": 44,
+      "rojas": 3
     },
     {
       "equipo": "Algeciras",
@@ -16,34 +28,22 @@
       "rojas": 2
     },
     {
-      "equipo": "Teruel",
-      "escudo": "https://media.api-sports.io/football/teams/5278.png",
-      "amarillas": 42,
-      "rojas": 3
-    },
-    {
-      "equipo": "Nàstic de Tarragona",
-      "escudo": "https://media.api-sports.io/football/teams/714.png",
-      "amarillas": 40,
-      "rojas": 3
-    },
-    {
       "equipo": "Zaragoza",
       "escudo": "https://media.api-sports.io/football/teams/732.png",
-      "amarillas": 42,
+      "amarillas": 46,
       "rojas": 2
+    },
+    {
+      "equipo": "Rayo Majadahonda",
+      "escudo": "https://media.api-sports.io/football/teams/861.png",
+      "amarillas": 46,
+      "rojas": 1
     },
     {
       "equipo": "Antequera",
       "escudo": "https://media.api-sports.io/football/teams/9742.png",
       "amarillas": 41,
       "rojas": 2
-    },
-    {
-      "equipo": "Rayo Majadahonda",
-      "escudo": "https://media.api-sports.io/football/teams/861.png",
-      "amarillas": 42,
-      "rojas": 1
     },
     {
       "equipo": "Villarreal B",
@@ -70,6 +70,12 @@
       "rojas": 2
     },
     {
+      "equipo": "Sant Andreu",
+      "escudo": "https://media.api-sports.io/football/teams/5277.png",
+      "amarillas": 39,
+      "rojas": 1
+    },
+    {
       "equipo": "Real Jaén",
       "escudo": "https://media.api-sports.io/football/teams/5274.png",
       "amarillas": 32,
@@ -82,9 +88,9 @@
       "rojas": 1
     },
     {
-      "equipo": "Sant Andreu",
-      "escudo": "https://media.api-sports.io/football/teams/5277.png",
-      "amarillas": 36,
+      "equipo": "Alcorcón",
+      "escudo": "https://media.api-sports.io/football/teams/711.png",
+      "amarillas": 35,
       "rojas": 1
     },
     {
@@ -100,29 +106,23 @@
       "rojas": 3
     },
     {
-      "equipo": "Alcorcón",
-      "escudo": "https://media.api-sports.io/football/teams/711.png",
+      "equipo": "Europa Fc",
+      "escudo": "https://media.api-sports.io/football/teams/593.png",
       "amarillas": 31,
       "rojas": 1
     },
     {
       "equipo": "FC Cartagena",
       "escudo": "https://media.api-sports.io/football/teams/5262.png",
-      "amarillas": 29,
+      "amarillas": 31,
       "rojas": 1
-    },
-    {
-      "equipo": "Europa Fc",
-      "escudo": "https://media.api-sports.io/football/teams/593.png",
-      "amarillas": 30,
-      "rojas": 0
     },
     {
       "equipo": "Real Madrid Castilla",
       "escudo": "https://media.api-sports.io/football/teams/9575.png",
-      "amarillas": 24,
+      "amarillas": 27,
       "rojas": 0
     }
   ],
-  "fecha": "2026-11-28"
+  "fecha": "2026-11-29"
 }

@@ -100,16 +100,16 @@
       "rojas": 2
     },
     {
+      "equipo": "Racing de Ferrol",
+      "escudo": "https://media.api-sports.io/football/teams/9409.png",
+      "amarillas": 33,
+      "rojas": 2
+    },
+    {
       "equipo": "Athletic Club B",
       "escudo": "https://media.api-sports.io/football/teams/9579.png",
       "amarillas": 28,
       "rojas": 3
-    },
-    {
-      "equipo": "Racing de Ferrol",
-      "escudo": "https://media.api-sports.io/football/teams/9409.png",
-      "amarillas": 31,
-      "rojas": 2
     },
     {
       "equipo": "Deportivo La Coruña B",

@@ -10,20 +10,26 @@
       "rojas": 4
     },
     {
+      "equipo": "Atlético Central",
+      "escudo": "https://media.api-sports.io/football/teams/24723.png",
+      "amarillas": 0,
+      "rojas": 3
+    },
+    {
       "equipo": "Marbella",
       "escudo": "https://media.api-sports.io/football/teams/5267.png",
       "amarillas": 0,
       "rojas": 3
     },
     {
-      "equipo": "Antoniano",
-      "escudo": "https://media.api-sports.io/football/teams/7522.png",
+      "equipo": "Real Betis B",
+      "escudo": "https://media.api-sports.io/football/teams/9765.png",
       "amarillas": 0,
-      "rojas": 2
+      "rojas": 3
     },
     {
-      "equipo": "Atlético Central",
-      "escudo": "https://media.api-sports.io/football/teams/24723.png",
+      "equipo": "Antoniano",
+      "escudo": "https://media.api-sports.io/football/teams/7522.png",
       "amarillas": 0,
       "rojas": 2
     },
@@ -36,12 +42,6 @@
     {
       "equipo": "Puente Genil",
       "escudo": "https://media.api-sports.io/football/teams/9764.png",
-      "amarillas": 0,
-      "rojas": 2
-    },
-    {
-      "equipo": "Real Betis B",
-      "escudo": "https://media.api-sports.io/football/teams/9765.png",
       "amarillas": 0,
       "rojas": 2
     },

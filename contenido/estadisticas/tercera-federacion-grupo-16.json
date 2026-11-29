@@ -4,6 +4,12 @@
   "goleadores": [],
   "tarjetas": [
     {
+      "equipo": "Varea",
+      "escudo": "https://media.api-sports.io/football/teams/9873.png",
+      "amarillas": 1,
+      "rojas": 2
+    },
+    {
       "equipo": "Vianés",
       "escudo": "https://media.api-sports.io/football/teams/9874.png",
       "amarillas": 1,
@@ -30,12 +36,6 @@
     {
       "equipo": "Cenicero",
       "escudo": "https://media.api-sports.io/football/teams/17612.png",
-      "amarillas": 1,
-      "rojas": 1
-    },
-    {
-      "equipo": "Varea",
-      "escudo": "https://media.api-sports.io/football/teams/9873.png",
       "amarillas": 1,
       "rojas": 1
     },

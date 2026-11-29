@@ -40,6 +40,12 @@
       "rojas": 2
     },
     {
+      "equipo": "Tudelano",
+      "escudo": "https://media.api-sports.io/football/teams/5279.png",
+      "amarillas": 1,
+      "rojas": 2
+    },
+    {
       "equipo": "UD Logroñés B",
       "escudo": "https://media.api-sports.io/football/teams/9872.png",
       "amarillas": 1,
@@ -90,12 +96,6 @@
     {
       "equipo": "Terrassa",
       "escudo": "https://media.api-sports.io/football/teams/9681.png",
-      "amarillas": 0,
-      "rojas": 1
-    },
-    {
-      "equipo": "Tudelano",
-      "escudo": "https://media.api-sports.io/football/teams/5279.png",
       "amarillas": 0,
       "rojas": 1
     },

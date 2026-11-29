@@ -10,6 +10,12 @@
       "rojas": 1
     },
     {
+      "equipo": "Andorra CF",
+      "escudo": "https://media.api-sports.io/football/teams/17498.png",
+      "amarillas": 0,
+      "rojas": 1
+    },
+    {
       "equipo": "Atlético Monzón",
       "escudo": "https://media.api-sports.io/football/teams/9878.png",
       "amarillas": 0,
@@ -28,14 +34,14 @@
       "rojas": 1
     },
     {
-      "equipo": "Almudévar",
-      "escudo": "https://media.api-sports.io/football/teams/9877.png",
+      "equipo": "Illueca",
+      "escudo": "https://media.api-sports.io/football/teams/9391.png",
       "amarillas": 0,
-      "rojas": 0
+      "rojas": 1
     },
     {
-      "equipo": "Andorra CF",
-      "escudo": "https://media.api-sports.io/football/teams/17498.png",
+      "equipo": "Almudévar",
+      "escudo": "https://media.api-sports.io/football/teams/9877.png",
       "amarillas": 0,
       "rojas": 0
     },
@@ -84,12 +90,6 @@
     {
       "equipo": "Huesca B",
       "escudo": "https://media.api-sports.io/football/teams/15327.png",
-      "amarillas": 0,
-      "rojas": 0
-    },
-    {
-      "equipo": "Illueca",
-      "escudo": "https://media.api-sports.io/football/teams/9391.png",
       "amarillas": 0,
       "rojas": 0
     },

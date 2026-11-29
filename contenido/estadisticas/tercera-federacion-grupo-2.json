@@ -4,6 +4,12 @@
   "goleadores": [],
   "tarjetas": [
     {
+      "equipo": "Condal",
+      "escudo": "https://media.api-sports.io/football/teams/9622.png",
+      "amarillas": 0,
+      "rojas": 4
+    },
+    {
       "equipo": "Siero",
       "escudo": "https://media.api-sports.io/football/teams/9634.png",
       "amarillas": 2,
@@ -12,12 +18,6 @@
     {
       "equipo": "Avilés Stadium",
       "escudo": "https://media.api-sports.io/football/teams/15333.png",
-      "amarillas": 0,
-      "rojas": 2
-    },
-    {
-      "equipo": "Condal",
-      "escudo": "https://media.api-sports.io/football/teams/9622.png",
       "amarillas": 0,
       "rojas": 2
     },

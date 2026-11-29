@@ -40,6 +40,12 @@
       "rojas": 1
     },
     {
+      "equipo": "Llosetense",
+      "escudo": "https://media.api-sports.io/football/teams/9782.png",
+      "amarillas": 0,
+      "rojas": 1
+    },
+    {
       "equipo": "Porreres",
       "escudo": "https://media.api-sports.io/football/teams/24580.png",
       "amarillas": 0,
@@ -72,12 +78,6 @@
     {
       "equipo": "Ibiza Islas Pitiusas",
       "escudo": "https://media.api-sports.io/football/teams/9781.png",
-      "amarillas": 0,
-      "rojas": 0
-    },
-    {
-      "equipo": "Llosetense",
-      "escudo": "https://media.api-sports.io/football/teams/9782.png",
       "amarillas": 0,
       "rojas": 0
     },

@@ -16,6 +16,12 @@
       "rojas": 4
     },
     {
+      "equipo": "Real Aranjuez",
+      "escudo": "https://media.api-sports.io/football/teams/15352.png",
+      "amarillas": 2,
+      "rojas": 3
+    },
+    {
       "equipo": "Rayo Vallecano B",
       "escudo": "https://media.api-sports.io/football/teams/9715.png",
       "amarillas": 1,
@@ -40,12 +46,6 @@
       "rojas": 2
     },
     {
-      "equipo": "Real Aranjuez",
-      "escudo": "https://media.api-sports.io/football/teams/15352.png",
-      "amarillas": 1,
-      "rojas": 2
-    },
-    {
       "equipo": "Unión Adarve",
       "escudo": "https://media.api-sports.io/football/teams/9719.png",
       "amarillas": 1,
@@ -60,6 +60,18 @@
     {
       "equipo": "Fuenlabrada",
       "escudo": "https://media.api-sports.io/football/teams/4906.png",
+      "amarillas": 0,
+      "rojas": 1
+    },
+    {
+      "equipo": "Galapagar",
+      "escudo": "https://media.api-sports.io/football/teams/17516.png",
+      "amarillas": 0,
+      "rojas": 1
+    },
+    {
+      "equipo": "Las Rozas",
+      "escudo": "https://media.api-sports.io/football/teams/9395.png",
       "amarillas": 0,
       "rojas": 1
     },
@@ -96,18 +108,6 @@
     {
       "equipo": "Cala Pozuelo",
       "escudo": "https://media.api-sports.io/football/teams/24709.png",
-      "amarillas": 0,
-      "rojas": 0
-    },
-    {
-      "equipo": "Galapagar",
-      "escudo": "https://media.api-sports.io/football/teams/17516.png",
-      "amarillas": 0,
-      "rojas": 0
-    },
-    {
-      "equipo": "Las Rozas",
-      "escudo": "https://media.api-sports.io/football/teams/9395.png",
       "amarillas": 0,
       "rojas": 0
     }

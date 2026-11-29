@@ -4,6 +4,12 @@
   "goleadores": [],
   "tarjetas": [
     {
+      "equipo": "Atlético Porcuna",
+      "escudo": "https://media.api-sports.io/football/teams/7523.png",
+      "amarillas": 1,
+      "rojas": 3
+    },
+    {
       "equipo": "Alhaurino",
       "escudo": "https://media.api-sports.io/football/teams/15357.png",
       "amarillas": 1,
@@ -12,12 +18,6 @@
     {
       "equipo": "Atletico de Marbella",
       "escudo": "https://media.api-sports.io/football/teams/28107.png",
-      "amarillas": 1,
-      "rojas": 2
-    },
-    {
-      "equipo": "Atlético Porcuna",
-      "escudo": "https://media.api-sports.io/football/teams/7523.png",
       "amarillas": 1,
       "rojas": 2
     },
@@ -64,16 +64,16 @@
       "rojas": 2
     },
     {
-      "equipo": "Málaga B",
-      "escudo": "https://media.api-sports.io/football/teams/9752.png",
+      "equipo": "Almería B",
+      "escudo": "https://media.api-sports.io/football/teams/9741.png",
       "amarillas": 0,
       "rojas": 1
     },
     {
-      "equipo": "Almería B",
-      "escudo": "https://media.api-sports.io/football/teams/9741.png",
+      "equipo": "Málaga B",
+      "escudo": "https://media.api-sports.io/football/teams/9752.png",
       "amarillas": 0,
-      "rojas": 0
+      "rojas": 1
     },
     {
       "equipo": "Arenas Armilla",

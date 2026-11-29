@@ -24,7 +24,7 @@
       "escudo": "https://media.api-sports.io/football/teams/719.png",
       "goles": 8,
       "penaltis": 2,
-      "pj": 13
+      "pj": 14
     },
     {
       "jugador": "Fuentes",
@@ -33,6 +33,14 @@
       "goles": 7,
       "penaltis": 0,
       "pj": 14
+    },
+    {
+      "jugador": "V. Vanat",
+      "equipo": "Girona",
+      "escudo": "https://media.api-sports.io/football/teams/547.png",
+      "goles": 7,
+      "penaltis": 1,
+      "pj": 11
     },
     {
       "jugador": "Percan",
@@ -59,12 +67,20 @@
       "pj": 15
     },
     {
-      "jugador": "V. Vanat",
-      "equipo": "Girona",
-      "escudo": "https://media.api-sports.io/football/teams/547.png",
-      "goles": 6,
-      "penaltis": 1,
-      "pj": 10
+      "jugador": "T. Miyashiro",
+      "equipo": "Las Palmas",
+      "escudo": "https://media.api-sports.io/football/teams/534.png",
+      "goles": 5,
+      "penaltis": 0,
+      "pj": 16
+    },
+    {
+      "jugador": "Jon Guruzeta",
+      "equipo": "Eibar",
+      "escudo": "https://media.api-sports.io/football/teams/545.png",
+      "goles": 5,
+      "penaltis": 0,
+      "pj": 15
     },
     {
       "jugador": "Jordi Cano",
@@ -75,6 +91,14 @@
       "pj": 10
     },
     {
+      "jugador": "Y. Asprilla",
+      "equipo": "Girona",
+      "escudo": "https://media.api-sports.io/football/teams/547.png",
+      "goles": 5,
+      "penaltis": 0,
+      "pj": 13
+    },
+    {
       "jugador": "Jorge Pascual",
       "equipo": "Granada CF",
       "escudo": "https://media.api-sports.io/football/teams/715.png",
@@ -83,20 +107,12 @@
       "pj": 13
     },
     {
-      "jugador": "Y. Asprilla",
-      "equipo": "Girona",
-      "escudo": "https://media.api-sports.io/football/teams/547.png",
-      "goles": 5,
-      "penaltis": 0,
-      "pj": 12
-    },
-    {
       "jugador": "Adrian Arnuncio",
       "equipo": "Valladolid",
       "escudo": "https://media.api-sports.io/football/teams/720.png",
       "goles": 5,
       "penaltis": 0,
-      "pj": 11
+      "pj": 12
     },
     {
       "jugador": "Carlos Domínguez",
@@ -123,33 +139,17 @@
       "pj": 14
     },
     {
-      "jugador": "T. Miyashiro",
-      "equipo": "Las Palmas",
-      "escudo": "https://media.api-sports.io/football/teams/534.png",
+      "jugador": "Álex Forés",
+      "equipo": "Burgos",
+      "escudo": "https://media.api-sports.io/football/teams/9580.png",
       "goles": 4,
       "penaltis": 0,
-      "pj": 15
-    },
-    {
-      "jugador": "Jon Guruzeta",
-      "equipo": "Eibar",
-      "escudo": "https://media.api-sports.io/football/teams/545.png",
-      "goles": 4,
-      "penaltis": 0,
-      "pj": 14
+      "pj": 16
     },
     {
       "jugador": "Jordi Escobar",
       "equipo": "AD Ceuta FC",
       "escudo": "https://media.api-sports.io/football/teams/10139.png",
-      "goles": 4,
-      "penaltis": 0,
-      "pj": 15
-    },
-    {
-      "jugador": "Álex Forés",
-      "equipo": "Burgos",
-      "escudo": "https://media.api-sports.io/football/teams/9580.png",
       "goles": 4,
       "penaltis": 0,
       "pj": 15
@@ -165,33 +165,39 @@
   ],
   "tarjetas": [
     {
+      "equipo": "Córdoba",
+      "escudo": "https://media.api-sports.io/football/teams/713.png",
+      "amarillas": 57,
+      "rojas": 2
+    },
+    {
+      "equipo": "Leganés",
+      "escudo": "https://media.api-sports.io/football/teams/537.png",
+      "amarillas": 52,
+      "rojas": 3
+    },
+    {
+      "equipo": "Valladolid",
+      "escudo": "https://media.api-sports.io/football/teams/720.png",
+      "amarillas": 49,
+      "rojas": 4
+    },
+    {
+      "equipo": "FC Andorra",
+      "escudo": "https://media.api-sports.io/football/teams/8157.png",
+      "amarillas": 48,
+      "rojas": 4
+    },
+    {
       "equipo": "Real Sociedad B",
       "escudo": "https://media.api-sports.io/football/teams/9585.png",
       "amarillas": 48,
       "rojas": 4
     },
     {
-      "equipo": "Valladolid",
-      "escudo": "https://media.api-sports.io/football/teams/720.png",
-      "amarillas": 48,
-      "rojas": 4
-    },
-    {
-      "equipo": "Córdoba",
-      "escudo": "https://media.api-sports.io/football/teams/713.png",
-      "amarillas": 53,
-      "rojas": 2
-    },
-    {
-      "equipo": "FC Andorra",
-      "escudo": "https://media.api-sports.io/football/teams/8157.png",
+      "equipo": "AD Ceuta FC",
+      "escudo": "https://media.api-sports.io/football/teams/10139.png",
       "amarillas": 47,
-      "rojas": 4
-    },
-    {
-      "equipo": "Leganés",
-      "escudo": "https://media.api-sports.io/football/teams/537.png",
-      "amarillas": 48,
       "rojas": 3
     },
     {
@@ -201,10 +207,16 @@
       "rojas": 3
     },
     {
-      "equipo": "AD Ceuta FC",
-      "escudo": "https://media.api-sports.io/football/teams/10139.png",
+      "equipo": "Las Palmas",
+      "escudo": "https://media.api-sports.io/football/teams/534.png",
       "amarillas": 45,
       "rojas": 3
+    },
+    {
+      "equipo": "Sabadell",
+      "escudo": "https://media.api-sports.io/football/teams/9593.png",
+      "amarillas": 48,
+      "rojas": 2
     },
     {
       "equipo": "Oviedo",
@@ -213,16 +225,10 @@
       "rojas": 1
     },
     {
-      "equipo": "Las Palmas",
-      "escudo": "https://media.api-sports.io/football/teams/534.png",
-      "amarillas": 43,
+      "equipo": "Girona",
+      "escudo": "https://media.api-sports.io/football/teams/547.png",
+      "amarillas": 42,
       "rojas": 3
-    },
-    {
-      "equipo": "Sabadell",
-      "escudo": "https://media.api-sports.io/football/teams/9593.png",
-      "amarillas": 46,
-      "rojas": 2
     },
     {
       "equipo": "Celta de Vigo B",
@@ -231,9 +237,9 @@
       "rojas": 2
     },
     {
-      "equipo": "Girona",
-      "escudo": "https://media.api-sports.io/football/teams/547.png",
-      "amarillas": 41,
+      "equipo": "Mallorca",
+      "escudo": "https://media.api-sports.io/football/teams/798.png",
+      "amarillas": 44,
       "rojas": 2
     },
     {
@@ -243,38 +249,38 @@
       "rojas": 0
     },
     {
-      "equipo": "Albacete",
-      "escudo": "https://media.api-sports.io/football/teams/722.png",
-      "amarillas": 38,
-      "rojas": 2
-    },
-    {
-      "equipo": "Mallorca",
-      "escudo": "https://media.api-sports.io/football/teams/798.png",
-      "amarillas": 40,
-      "rojas": 1
-    },
-    {
       "equipo": "Eldense",
       "escudo": "https://media.api-sports.io/football/teams/9692.png",
-      "amarillas": 42,
+      "amarillas": 46,
       "rojas": 0
     },
     {
-      "equipo": "Tenerife",
-      "escudo": "https://media.api-sports.io/football/teams/719.png",
-      "amarillas": 35,
+      "equipo": "Albacete",
+      "escudo": "https://media.api-sports.io/football/teams/722.png",
+      "amarillas": 39,
       "rojas": 2
     },
     {
       "equipo": "Burgos",
       "escudo": "https://media.api-sports.io/football/teams/9580.png",
-      "amarillas": 40,
-      "rojas": 0
+      "amarillas": 42,
+      "rojas": 1
+    },
+    {
+      "equipo": "Tenerife",
+      "escudo": "https://media.api-sports.io/football/teams/719.png",
+      "amarillas": 38,
+      "rojas": 2
     },
     {
       "equipo": "Castellón",
       "escudo": "https://media.api-sports.io/football/teams/5254.png",
+      "amarillas": 32,
+      "rojas": 2
+    },
+    {
+      "equipo": "Eibar",
+      "escudo": "https://media.api-sports.io/football/teams/545.png",
       "amarillas": 30,
       "rojas": 2
     },
@@ -285,17 +291,11 @@
       "rojas": 1
     },
     {
-      "equipo": "Eibar",
-      "escudo": "https://media.api-sports.io/football/teams/545.png",
-      "amarillas": 28,
-      "rojas": 2
-    },
-    {
       "equipo": "Granada CF",
       "escudo": "https://media.api-sports.io/football/teams/715.png",
-      "amarillas": 30,
+      "amarillas": 34,
       "rojas": 0
     }
   ],
-  "fecha": "2026-11-27"
+  "fecha": "2026-11-29"
 }

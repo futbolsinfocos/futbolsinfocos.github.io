@@ -70,6 +70,12 @@
       "rojas": 1
     },
     {
+      "equipo": "Coruña",
+      "escudo": "https://media.api-sports.io/football/teams/26534.png",
+      "amarillas": 0,
+      "rojas": 1
+    },
+    {
       "equipo": "Lalin",
       "escudo": "https://media.api-sports.io/football/teams/28095.png",
       "amarillas": 0,
@@ -90,12 +96,6 @@
     {
       "equipo": "Barco",
       "escudo": "https://media.api-sports.io/football/teams/9608.png",
-      "amarillas": 0,
-      "rojas": 0
-    },
-    {
-      "equipo": "Coruña",
-      "escudo": "https://media.api-sports.io/football/teams/26534.png",
       "amarillas": 0,
       "rojas": 0
     },
