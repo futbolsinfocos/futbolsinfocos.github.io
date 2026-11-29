@@ -1,6 +1,5 @@
 {
-  "2026-11-26": [],
-  "2026-11-27": [
+  "2026-11-29": [
     {
       "etiqueta": "Primera Federación · Grupo 1",
       "competicion": "Primera Federación",
@@ -8,12 +7,22 @@
       "prioridad": 1,
       "partidos": [
         {
-          "id": 1570846,
-          "fecha": "2026-11-27T19:00:00+01:00",
-          "estadio": "Lezama Facilities",
+          "id": 1570850,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": "Estadio Municipal da Malata",
           "jornada": "Group 1 - 14",
-          "local": "Athletic Club B",
-          "visitante": "Cultural Leonesa",
+          "local": "Racing de Ferrol",
+          "visitante": "Mérida AD",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1570851,
+          "fecha": "2026-11-29T18:15:00+01:00",
+          "estadio": "Estadio Roman Suarez Puerta",
+          "jornada": "Group 1 - 14",
+          "local": "Real Avilés",
+          "visitante": "Mirandés",
           "goles_local": null,
           "goles_visitante": null
         }
@@ -26,12 +35,408 @@
       "prioridad": 1,
       "partidos": [
         {
-          "id": 1571230,
-          "fecha": "2026-11-27T21:15:00+01:00",
-          "estadio": null,
+          "id": 1571229,
+          "fecha": "2026-11-29T16:00:00+01:00",
+          "estadio": "Nou Estadi de Tarragona",
           "jornada": "Group 2 - 14",
-          "local": "Hércules",
-          "visitante": "Antequera",
+          "local": "Nàstic de Tarragona",
+          "visitante": "Teruel",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1571233,
+          "fecha": "2026-11-29T16:00:00+01:00",
+          "estadio": "Estadio Cerro del Espino",
+          "jornada": "Group 2 - 14",
+          "local": "Rayo Majadahonda",
+          "visitante": "Real Madrid Castilla",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1571232,
+          "fecha": "2026-11-29T20:30:00+01:00",
+          "estadio": "Estadio Enrique Roca",
+          "jornada": "Group 2 - 14",
+          "local": "Real Murcia",
+          "visitante": "Sant Andreu",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "Segunda Federación · Grupo 2",
+      "competicion": "Segunda Federación",
+      "grupo": "espana",
+      "prioridad": 1,
+      "partidos": [
+        {
+          "id": 1572445,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 2 - 13",
+          "local": "Barbastro",
+          "visitante": "SD Logroñés",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1572452,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 2 - 13",
+          "local": "UD Logroñés B",
+          "visitante": "Náxara",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1572451,
+          "fecha": "2026-11-29T17:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 2 - 13",
+          "local": "Tudelano",
+          "visitante": "Utebo",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1572448,
+          "fecha": "2026-11-29T18:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 2 - 13",
+          "local": "Manresa",
+          "visitante": "Girona B",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "Segunda Federación · Grupo 3",
+      "competicion": "Segunda Federación",
+      "grupo": "espana",
+      "prioridad": 1,
+      "partidos": [
+        {
+          "id": 1572753,
+          "fecha": "2026-11-29T11:30:00+01:00",
+          "estadio": "Camp Municipal Antonio Solana",
+          "jornada": "Group 3 - 13",
+          "local": "Intercity",
+          "visitante": "Peña Deportiva",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1572754,
+          "fecha": "2026-11-29T11:30:00+01:00",
+          "estadio": null,
+          "jornada": "Group 3 - 13",
+          "local": "Deportiva Minera",
+          "visitante": "Valencia B",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1572752,
+          "fecha": "2026-11-29T11:45:00+01:00",
+          "estadio": null,
+          "jornada": "Group 3 - 13",
+          "local": "Castellonense",
+          "visitante": "Elche B",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "Segunda Federación · Grupo 4",
+      "competicion": "Segunda Federación",
+      "grupo": "espana",
+      "prioridad": 1,
+      "partidos": [
+        {
+          "id": 1573062,
+          "fecha": "2026-11-29T11:30:00+01:00",
+          "estadio": "Estadio Jesus Navas",
+          "jornada": "Group 4 - 13",
+          "local": "Sevilla Atlético",
+          "visitante": "Don Benito",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1573056,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 4 - 13",
+          "local": "Puente Genil",
+          "visitante": "Tenerife B",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1573059,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 4 - 13",
+          "local": "Las Palmas B",
+          "visitante": "Estepona",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1573060,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": "Banus Football Center",
+          "jornada": "Group 4 - 13",
+          "local": "Marbella",
+          "visitante": "Recreativo Huelva",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1573057,
+          "fecha": "2026-11-29T13:00:00+01:00",
+          "estadio": "Ciudad Deportiva Luis de Sol",
+          "jornada": "Group 4 - 13",
+          "local": "Real Betis B",
+          "visitante": "Atlético Central",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1573063,
+          "fecha": "2026-11-29T13:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 4 - 13",
+          "local": "Tamaraceite",
+          "visitante": "Ciudad de Lucena",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1573064,
+          "fecha": "2026-11-29T18:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 4 - 13",
+          "local": "Xerez",
+          "visitante": "Linares Deportivo",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "Segunda Federación · Grupo 5",
+      "competicion": "Segunda Federación",
+      "grupo": "espana",
+      "prioridad": 1,
+      "partidos": [
+        {
+          "id": 1573365,
+          "fecha": "2026-11-29T11:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 5 - 13",
+          "local": "Guadalajara",
+          "visitante": "Atlético Paso",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1573370,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 5 - 13",
+          "local": "Real Valladolid B",
+          "visitante": "Conquense",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "Tercera Federación · Grupo 1",
+      "competicion": "Tercera Federación",
+      "grupo": "espana",
+      "prioridad": 2,
+      "partidos": [
+        {
+          "id": 1612813,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 1 - 13",
+          "local": "Arenteiro",
+          "visitante": "Viveiro",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1612812,
+          "fecha": "2026-11-29T16:30:00+01:00",
+          "estadio": null,
+          "jornada": "Group 1 - 13",
+          "local": "Antela",
+          "visitante": "Coruña",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1612816,
+          "fecha": "2026-11-29T17:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 1 - 13",
+          "local": "Portonovo SD",
+          "visitante": "Villalbés",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1612817,
+          "fecha": "2026-11-29T17:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 1 - 13",
+          "local": "Sarriana",
+          "visitante": "Atlético Arteixo",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1612814,
+          "fecha": "2026-11-29T17:15:00+01:00",
+          "estadio": null,
+          "jornada": "Group 1 - 13",
+          "local": "Barco",
+          "visitante": "Estradense",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "Tercera Federación · Grupo 10",
+      "competicion": "Tercera Federación",
+      "grupo": "espana",
+      "prioridad": 2,
+      "partidos": [
+        {
+          "id": 1615566,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 10 - 13",
+          "local": "Cádiz B",
+          "visitante": "Betis C",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1615567,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 10 - 13",
+          "local": "Utrera",
+          "visitante": "Xerez Deportivo",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1615569,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 10 - 13",
+          "local": "Conil",
+          "visitante": "Egabrense",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1615570,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 10 - 13",
+          "local": "Córdoba B",
+          "visitante": "Sevilla C",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1615571,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 10 - 13",
+          "local": "Dos Hermanas",
+          "visitante": "Chiclana",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1615572,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 10 - 13",
+          "local": "Linense",
+          "visitante": "Bollullos",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1615565,
+          "fecha": "2026-11-29T16:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 10 - 13",
+          "local": "Atlético Onubense",
+          "visitante": "Tomares",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1615573,
+          "fecha": "2026-11-29T17:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 10 - 13",
+          "local": "Pozoblanco",
+          "visitante": "San Roque Lepe",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "Tercera Federación · Grupo 11",
+      "competicion": "Tercera Federación",
+      "grupo": "espana",
+      "prioridad": 2,
+      "partidos": [
+        {
+          "id": 1615874,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 11 - 13",
+          "local": "Formentera",
+          "visitante": "Inter Ibiza",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1615878,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 11 - 13",
+          "local": "Ibiza Islas Pitiusas",
+          "visitante": "Llosetense",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1615871,
+          "fecha": "2026-11-29T12:15:00+01:00",
+          "estadio": null,
+          "jornada": "Group 11 - 13",
+          "local": "Andratx",
+          "visitante": "Arenal",
           "goles_local": null,
           "goles_visitante": null
         }
@@ -44,12 +449,398 @@
       "prioridad": 2,
       "partidos": [
         {
-          "id": 1616182,
-          "fecha": "2026-11-27T22:00:00+01:00",
+          "id": 1616177,
+          "fecha": "2026-11-29T13:00:00+01:00",
           "estadio": null,
           "jornada": "Group 12 - 13",
-          "local": "Real Unión de Tenerife",
-          "visitante": "Anaza",
+          "local": "Marino",
+          "visitante": "San Miguel",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1616183,
+          "fecha": "2026-11-29T13:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 12 - 13",
+          "local": "UD San Fernando",
+          "visitante": "San Bartolomé",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "Tercera Federación · Grupo 13",
+      "competicion": "Tercera Federación",
+      "grupo": "espana",
+      "prioridad": 2,
+      "partidos": [
+        {
+          "id": 1616490,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 13 - 13",
+          "local": "Atlético Pulpileño",
+          "visitante": "Olímpico Totana",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1616483,
+          "fecha": "2026-11-29T17:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 13 - 13",
+          "local": "Águilas B",
+          "visitante": "Cartagena LU B",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1616486,
+          "fecha": "2026-11-29T17:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 13 - 13",
+          "local": "Cotillas CD",
+          "visitante": "Santomera",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1616489,
+          "fecha": "2026-11-29T17:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 13 - 13",
+          "local": "Unión Molinense",
+          "visitante": "Los Garres",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1616485,
+          "fecha": "2026-11-29T18:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 13 - 13",
+          "local": "Bala Azul",
+          "visitante": "Bullas Deportivo",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "Tercera Federación · Grupo 14",
+      "competicion": "Tercera Federación",
+      "grupo": "espana",
+      "prioridad": 2,
+      "partidos": [
+        {
+          "id": 1616797,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 14 - 13",
+          "local": "Villanovense",
+          "visitante": "Puebla Calzada",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1616794,
+          "fecha": "2026-11-29T12:30:00+01:00",
+          "estadio": null,
+          "jornada": "Group 14 - 13",
+          "local": "Jerez",
+          "visitante": "Llerenense",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1616792,
+          "fecha": "2026-11-29T16:30:00+01:00",
+          "estadio": null,
+          "jornada": "Group 14 - 13",
+          "local": "Guadiana",
+          "visitante": "Castuera",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "Tercera Federación · Grupo 15",
+      "competicion": "Tercera Federación",
+      "grupo": "espana",
+      "prioridad": 2,
+      "partidos": [
+        {
+          "id": 1617103,
+          "fecha": "2026-11-29T11:30:00+01:00",
+          "estadio": null,
+          "jornada": "Group 15 - 13",
+          "local": "Subiza",
+          "visitante": "Mutilvera",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1617102,
+          "fecha": "2026-11-29T17:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 15 - 13",
+          "local": "Izarra",
+          "visitante": "Doneztebe FT",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "Tercera Federación · Grupo 16",
+      "competicion": "Tercera Federación",
+      "grupo": "espana",
+      "prioridad": 2,
+      "partidos": [
+        {
+          "id": 1617406,
+          "fecha": "2026-11-29T11:30:00+01:00",
+          "estadio": null,
+          "jornada": "Group 16 - 13",
+          "local": "Casalarreina",
+          "visitante": "Comillas",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1617403,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 16 - 13",
+          "local": "Anguiano",
+          "visitante": "River Ebro",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1617404,
+          "fecha": "2026-11-29T16:30:00+01:00",
+          "estadio": null,
+          "jornada": "Group 16 - 13",
+          "local": "Calahorra",
+          "visitante": "Berceo",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1617407,
+          "fecha": "2026-11-29T17:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 16 - 13",
+          "local": "Haro Deportivo",
+          "visitante": "Cenicero",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1617408,
+          "fecha": "2026-11-29T17:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 16 - 13",
+          "local": "Vianés",
+          "visitante": "Varea",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "Tercera Federación · Grupo 17",
+      "competicion": "Tercera Federación",
+      "grupo": "espana",
+      "prioridad": 2,
+      "partidos": [
+        {
+          "id": 1617711,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 17 - 13",
+          "local": "Épila",
+          "visitante": "Cuarte",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1617715,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 17 - 13",
+          "local": "Real Zaragoza B",
+          "visitante": "Ejea",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1617709,
+          "fecha": "2026-11-29T12:15:00+01:00",
+          "estadio": null,
+          "jornada": "Group 17 - 13",
+          "local": "Binéfar",
+          "visitante": "Brea",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1617714,
+          "fecha": "2026-11-29T15:30:00+01:00",
+          "estadio": null,
+          "jornada": "Group 17 - 13",
+          "local": "Robres",
+          "visitante": "Andorra CF",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1617707,
+          "fecha": "2026-11-29T16:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 17 - 13",
+          "local": "Almudévar",
+          "visitante": "La Almunia",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1617708,
+          "fecha": "2026-11-29T16:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 17 - 13",
+          "local": "Atlético Monzón",
+          "visitante": "Illueca",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1617710,
+          "fecha": "2026-11-29T16:30:00+01:00",
+          "estadio": null,
+          "jornada": "Group 17 - 13",
+          "local": "Caspe",
+          "visitante": "CDJ Tamarite",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1617712,
+          "fecha": "2026-11-29T16:30:00+01:00",
+          "estadio": null,
+          "jornada": "Group 17 - 13",
+          "local": "Fraga",
+          "visitante": "CD Sietamo",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "Tercera Federación · Grupo 18",
+      "competicion": "Tercera Federación",
+      "grupo": "espana",
+      "prioridad": 2,
+      "partidos": [
+        {
+          "id": 1618013,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 18 - 13",
+          "local": "Almansa",
+          "visitante": "Guadalajara B",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1618017,
+          "fecha": "2026-11-29T17:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 18 - 13",
+          "local": "Marchamalo",
+          "visitante": "Noblejas",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1618021,
+          "fecha": "2026-11-29T17:30:00+01:00",
+          "estadio": null,
+          "jornada": "Group 18 - 13",
+          "local": "Villarrobledo",
+          "visitante": "Illescas",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "Tercera Federación · Grupo 2",
+      "competicion": "Tercera Federación",
+      "grupo": "espana",
+      "prioridad": 2,
+      "partidos": [
+        {
+          "id": 1613117,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 2 - 13",
+          "local": "Avilés Stadium",
+          "visitante": "Gijón Industrial",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1613119,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 2 - 13",
+          "local": "Colunga",
+          "visitante": "Siero",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1613120,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 2 - 13",
+          "local": "Sporting Gijón B",
+          "visitante": "Andes",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1613122,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 2 - 13",
+          "local": "Lealtad",
+          "visitante": "Condal",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1613124,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 2 - 13",
+          "local": "Llanes",
+          "visitante": "Covadonga",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1613118,
+          "fecha": "2026-11-29T17:30:00+01:00",
+          "estadio": null,
+          "jornada": "Group 2 - 13",
+          "local": "Caudal",
+          "visitante": "San Martín",
           "goles_local": null,
           "goles_visitante": null
         }
@@ -62,12 +853,148 @@
       "prioridad": 2,
       "partidos": [
         {
-          "id": 1613428,
-          "fecha": "2026-11-27T20:30:00+01:00",
+          "id": 1613426,
+          "fecha": "2026-11-29T12:00:00+01:00",
           "estadio": null,
           "jornada": "Group 3 - 13",
-          "local": "Revilla",
-          "visitante": "Velarde",
+          "local": "Escobedo",
+          "visitante": "Vimenor",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1613430,
+          "fecha": "2026-11-29T12:30:00+01:00",
+          "estadio": null,
+          "jornada": "Group 3 - 13",
+          "local": "Solares",
+          "visitante": "Torina",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1613429,
+          "fecha": "2026-11-29T16:15:00+01:00",
+          "estadio": null,
+          "jornada": "Group 3 - 13",
+          "local": "Selaya",
+          "visitante": "Bezana",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1613425,
+          "fecha": "2026-11-29T17:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 3 - 13",
+          "local": "Castro",
+          "visitante": "Sámano",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "Tercera Federación · Grupo 4",
+      "competicion": "Tercera Federación",
+      "grupo": "espana",
+      "prioridad": 2,
+      "partidos": [
+        {
+          "id": 1613732,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": "Estadio Municipal de Ipurua",
+          "jornada": "Group 4 - 13",
+          "local": "Eibar C",
+          "visitante": "Pasaia KE",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1613729,
+          "fecha": "2026-11-29T12:30:00+01:00",
+          "estadio": null,
+          "jornada": "Group 4 - 13",
+          "local": "Deportivo Alavés C",
+          "visitante": "Durango",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1613730,
+          "fecha": "2026-11-29T17:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 4 - 13",
+          "local": "Amurrio Club",
+          "visitante": "Lagun Onak",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1613735,
+          "fecha": "2026-11-29T17:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 4 - 13",
+          "local": "Real Sociedad C",
+          "visitante": "San Ignacio",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "Tercera Federación · Grupo 5",
+      "competicion": "Tercera Federación",
+      "grupo": "espana",
+      "prioridad": 2,
+      "partidos": [
+        {
+          "id": 1614036,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 5 - 13",
+          "local": "Cerdanyola del Vallès",
+          "visitante": "Tona",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1614039,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 5 - 13",
+          "local": "L'Hospitalet",
+          "visitante": "Martinenc",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1614042,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 5 - 13",
+          "local": "Pobla Mafumet",
+          "visitante": "Grama",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1614040,
+          "fecha": "2026-11-29T12:30:00+01:00",
+          "estadio": null,
+          "jornada": "Group 5 - 13",
+          "local": "Mollerussa",
+          "visitante": "L'Escala",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1614041,
+          "fecha": "2026-11-29T16:30:00+01:00",
+          "estadio": null,
+          "jornada": "Group 5 - 13",
+          "local": "Peralada",
+          "visitante": "Europa B",
           "goles_local": null,
           "goles_visitante": null
         }
@@ -80,12 +1007,246 @@
       "prioridad": 2,
       "partidos": [
         {
-          "id": 1614344,
-          "fecha": "2026-11-27T19:30:00+01:00",
+          "id": 1614347,
+          "fecha": "2026-11-29T11:30:00+01:00",
           "estadio": null,
           "jornada": "Group 6 - 13",
-          "local": "Ontinyent 1931",
-          "visitante": "Torrent",
+          "local": "SC Torrevieja",
+          "visitante": "Jove Español",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1614341,
+          "fecha": "2026-11-29T17:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 6 - 13",
+          "local": "Buñol",
+          "visitante": "Soneja",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1614346,
+          "fecha": "2026-11-29T17:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 6 - 13",
+          "local": "Saguntino",
+          "visitante": "Vall de Uxó",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1614349,
+          "fecha": "2026-11-29T17:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 6 - 13",
+          "local": "Villarreal C",
+          "visitante": "Eldense B",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1614342,
+          "fecha": "2026-11-29T18:15:00+01:00",
+          "estadio": null,
+          "jornada": "Group 6 - 13",
+          "local": "Crevillente",
+          "visitante": "Atzeneta",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "Tercera Federación · Grupo 7",
+      "competicion": "Tercera Federación",
+      "grupo": "espana",
+      "prioridad": 2,
+      "partidos": [
+        {
+          "id": 1614647,
+          "fecha": "2026-11-29T11:30:00+01:00",
+          "estadio": null,
+          "jornada": "Group 7 - 13",
+          "local": "Torrejón",
+          "visitante": "Leganés B",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1614650,
+          "fecha": "2026-11-29T11:30:00+01:00",
+          "estadio": null,
+          "jornada": "Group 7 - 13",
+          "local": "Parla Escuela",
+          "visitante": "Las Rozas",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1614654,
+          "fecha": "2026-11-29T11:30:00+01:00",
+          "estadio": null,
+          "jornada": "Group 7 - 13",
+          "local": "Villanueva Pardillo",
+          "visitante": "Rayo Vallecano B",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1614648,
+          "fecha": "2026-11-29T11:45:00+01:00",
+          "estadio": null,
+          "jornada": "Group 7 - 13",
+          "local": "Móstoles",
+          "visitante": "SS Reyes B",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1614651,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": "Estadio Fernando Torres",
+          "jornada": "Group 7 - 13",
+          "local": "Fuenlabrada",
+          "visitante": "Galapagar",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1614653,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 7 - 13",
+          "local": "Pozuelo Alarcón",
+          "visitante": "Real Aranjuez",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1614655,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 7 - 13",
+          "local": "Unión Adarve",
+          "visitante": "Cala Pozuelo",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "Tercera Federación · Grupo 8",
+      "competicion": "Tercera Federación",
+      "grupo": "espana",
+      "prioridad": 2,
+      "partidos": [
+        {
+          "id": 1614956,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 8 - 13",
+          "local": "La Virgen del Camino",
+          "visitante": "Palencia CF",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1614961,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": "Las Pistas del Helmantico",
+          "jornada": "Group 8 - 13",
+          "local": "Unionistas B",
+          "visitante": "Colegios Diocesanos",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1614958,
+          "fecha": "2026-11-29T15:30:00+01:00",
+          "estadio": null,
+          "jornada": "Group 8 - 13",
+          "local": "Mirandés B",
+          "visitante": "Calasanz de Soria",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1614955,
+          "fecha": "2026-11-29T16:30:00+01:00",
+          "estadio": null,
+          "jornada": "Group 8 - 13",
+          "local": "Guijuelo",
+          "visitante": "Cultural Leonesa B",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "Tercera Federación · Grupo 9",
+      "competicion": "Tercera Federación",
+      "grupo": "espana",
+      "prioridad": 2,
+      "partidos": [
+        {
+          "id": 1615264,
+          "fecha": "2026-11-29T11:00:00+01:00",
+          "estadio": "Ciudad Deportiva del Granada",
+          "jornada": "Group 9 - 13",
+          "local": "Granada B",
+          "visitante": "Mancha Real",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1615259,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 9 - 13",
+          "local": "Almería B",
+          "visitante": "Arenas Armilla",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1615262,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 9 - 13",
+          "local": "Cantoria",
+          "visitante": "Huétor Vega",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1615267,
+          "fecha": "2026-11-29T12:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 9 - 13",
+          "local": "UD San Pedro",
+          "visitante": "Malaga City",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1615263,
+          "fecha": "2026-11-29T12:30:00+01:00",
+          "estadio": null,
+          "jornada": "Group 9 - 13",
+          "local": "Churriana Vega",
+          "visitante": "Marbelli",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1615261,
+          "fecha": "2026-11-29T18:00:00+01:00",
+          "estadio": null,
+          "jornada": "Group 9 - 13",
+          "local": "Atlético Porcuna",
+          "visitante": "Torre del Mar",
           "goles_local": null,
           "goles_visitante": null
         }
@@ -98,12 +1259,32 @@
       "prioridad": 3,
       "partidos": [
         {
-          "id": 1575237,
-          "fecha": "2026-11-27T20:30:00+01:00",
-          "estadio": "Weser-Stadion",
+          "id": 1575233,
+          "fecha": "2026-11-29T15:30:00+01:00",
+          "estadio": "Europa-Park-Stadion",
           "jornada": "Regular Season - 11",
-          "local": "Werder Bremen",
-          "visitante": "Borussia Mönchengladbach",
+          "local": "SC Freiburg",
+          "visitante": "RB Leipzig",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1575232,
+          "fecha": "2026-11-29T17:30:00+01:00",
+          "estadio": "Prezero Arena",
+          "jornada": "Regular Season - 11",
+          "local": "1899 Hoffenheim",
+          "visitante": "FC Augsburg",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1575230,
+          "fecha": "2026-11-29T19:30:00+01:00",
+          "estadio": "Signal Iduna Park",
+          "jornada": "Regular Season - 11",
+          "local": "Borussia Dortmund",
+          "visitante": "Bayer Leverkusen",
           "goles_local": null,
           "goles_visitante": null
         }
@@ -116,12 +1297,52 @@
       "prioridad": 3,
       "partidos": [
         {
-          "id": 1552238,
-          "fecha": "2026-11-27T20:00:00+01:00",
-          "estadio": "Hitachi Capital Mobility Stadion",
+          "id": 1552235,
+          "fecha": "2026-11-29T12:15:00+01:00",
+          "estadio": "Bingoal Stadion",
           "jornada": "Regular Season - 14",
-          "local": "Groningen",
-          "visitante": "Willem B",
+          "local": "ADO Den Haag",
+          "visitante": "Utrecht",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1552237,
+          "fecha": "2026-11-29T14:30:00+01:00",
+          "estadio": "Stadion Feijenoord",
+          "jornada": "Regular Season - 14",
+          "local": "Feyenoord",
+          "visitante": "Ajax",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1552241,
+          "fecha": "2026-11-29T14:30:00+01:00",
+          "estadio": "Fortuna Sittard Stadion",
+          "jornada": "Regular Season - 14",
+          "local": "Fortuna Sittard",
+          "visitante": "Heerenveen",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1552242,
+          "fecha": "2026-11-29T16:45:00+01:00",
+          "estadio": "MAC³PARK Stadion",
+          "jornada": "Regular Season - 14",
+          "local": "PEC Zwolle",
+          "visitante": "AZ Alkmaar",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1552239,
+          "fecha": "2026-11-29T20:00:00+01:00",
+          "estadio": "Stadion de Goffert",
+          "jornada": "Regular Season - 14",
+          "local": "NEC Nijmegen",
+          "visitante": "Twente",
           "goles_local": null,
           "goles_visitante": null
         }
@@ -134,12 +1355,42 @@
       "prioridad": 3,
       "partidos": [
         {
-          "id": 1570468,
-          "fecha": "2026-11-27T21:00:00+01:00",
-          "estadio": "Estadio Ciudad de Valencia",
+          "id": 1570472,
+          "fecha": "2026-11-29T14:00:00+01:00",
+          "estadio": "Estadio de Mestalla",
           "jornada": "Regular Season - 14",
-          "local": "Levante",
-          "visitante": "Racing de Santander",
+          "local": "Valencia",
+          "visitante": "Osasuna",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1570465,
+          "fecha": "2026-11-29T16:15:00+01:00",
+          "estadio": "Estadio de Riazor",
+          "jornada": "Regular Season - 14",
+          "local": "Deportivo de La Coruña",
+          "visitante": "Barcelona",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1570464,
+          "fecha": "2026-11-29T18:30:00+01:00",
+          "estadio": "Municipal de Balaídos",
+          "jornada": "Regular Season - 14",
+          "local": "Celta de Vigo",
+          "visitante": "Villarreal",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1570471,
+          "fecha": "2026-11-29T21:00:00+01:00",
+          "estadio": "Anoeta Stadium",
+          "jornada": "Regular Season - 14",
+          "local": "Real Sociedad",
+          "visitante": "Sevilla",
           "goles_local": null,
           "goles_visitante": null
         }
@@ -152,12 +1403,42 @@
       "prioridad": 3,
       "partidos": [
         {
-          "id": 1570043,
-          "fecha": "2026-11-27T20:30:00+01:00",
-          "estadio": "Municipal de Butarque",
+          "id": 1570041,
+          "fecha": "2026-11-29T14:00:00+01:00",
+          "estadio": "Nuevo Los Cármenes",
           "jornada": "Regular Season - 16",
-          "local": "Leganés",
-          "visitante": "Sabadell",
+          "local": "Granada CF",
+          "visitante": "AD Ceuta FC",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1570044,
+          "fecha": "2026-11-29T16:15:00+01:00",
+          "estadio": "Estadi Mallorca Son Moix",
+          "jornada": "Regular Season - 16",
+          "local": "Mallorca",
+          "visitante": "Castellón",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1570038,
+          "fecha": "2026-11-29T18:30:00+01:00",
+          "estadio": "Nuevo Mirandilla",
+          "jornada": "Regular Season - 16",
+          "local": "Cádiz",
+          "visitante": "Córdoba",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1570037,
+          "fecha": "2026-11-29T21:00:00+01:00",
+          "estadio": "UD Almería Stadium",
+          "jornada": "Regular Season - 16",
+          "local": "Almería",
+          "visitante": "Sporting de Gijón",
           "goles_local": null,
           "goles_visitante": null
         }
@@ -170,12 +1451,22 @@
       "prioridad": 3,
       "partidos": [
         {
-          "id": 1575551,
-          "fecha": "2026-11-27T21:15:00+01:00",
-          "estadio": "Estádio do Marítimo",
+          "id": 1575550,
+          "fecha": "2026-11-29T19:00:00+01:00",
+          "estadio": "Estadio Cidade de Barcelos",
           "jornada": "Regular Season - 12",
-          "local": "Maritimo",
-          "visitante": "Nacional",
+          "local": "GIL Vicente",
+          "visitante": "Estoril",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1575549,
+          "fecha": "2026-11-29T21:30:00+01:00",
+          "estadio": "Estádio do Dragão",
+          "jornada": "Regular Season - 12",
+          "local": "Oporto",
+          "visitante": "Sporting de Portugal",
           "goles_local": null,
           "goles_visitante": null
         }
@@ -188,12 +1479,32 @@
       "prioridad": 3,
       "partidos": [
         {
-          "id": 1552830,
-          "fecha": "2026-11-27T20:45:00+01:00",
-          "estadio": "Stade Francis-Le-Blé",
+          "id": 1552829,
+          "fecha": "2026-11-29T15:00:00+01:00",
+          "estadio": "Stade de l'Abbé-Deschamps",
           "jornada": "Regular Season - 12",
-          "local": "Stade Brestois 29",
-          "visitante": "Paris FC",
+          "local": "Auxerre",
+          "visitante": "Olympique de Marsella",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1552836,
+          "fecha": "2026-11-29T17:15:00+01:00",
+          "estadio": "Stadium Municipal",
+          "jornada": "Regular Season - 12",
+          "local": "Toulouse",
+          "visitante": "Rennes",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1552833,
+          "fecha": "2026-11-29T20:45:00+01:00",
+          "estadio": "Groupama Stadium",
+          "jornada": "Regular Season - 12",
+          "local": "Olympique de Lyon",
+          "visitante": "Monaco",
           "goles_local": null,
           "goles_visitante": null
         }
@@ -206,12 +1517,62 @@
       "prioridad": 3,
       "partidos": [
         {
-          "id": 1557485,
-          "fecha": "2026-11-27T21:00:00+01:00",
-          "estadio": "City Ground",
+          "id": 1557480,
+          "fecha": "2026-11-29T13:00:00+01:00",
+          "estadio": "Hill Dickinson Stadium",
           "jornada": "Regular Season - 12",
-          "local": "Nottingham Forest",
-          "visitante": "Chelsea",
+          "local": "Everton",
+          "visitante": "Liverpool",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1557478,
+          "fecha": "2026-11-29T15:05:00+01:00",
+          "estadio": "American Express Stadium",
+          "jornada": "Regular Season - 12",
+          "local": "Brighton",
+          "visitante": "Newcastle",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1557479,
+          "fecha": "2026-11-29T15:05:00+01:00",
+          "estadio": "Selhurst Park",
+          "jornada": "Regular Season - 12",
+          "local": "Crystal Palace",
+          "visitante": "Hull City",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1557481,
+          "fecha": "2026-11-29T15:05:00+01:00",
+          "estadio": "Craven Cottage",
+          "jornada": "Regular Season - 12",
+          "local": "Fulham",
+          "visitante": "Bournemouth",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1557486,
+          "fecha": "2026-11-29T15:05:00+01:00",
+          "estadio": "Stadium of Light",
+          "jornada": "Regular Season - 12",
+          "local": "Sunderland",
+          "visitante": "Tottenham",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1557477,
+          "fecha": "2026-11-29T17:30:00+01:00",
+          "estadio": "Emirates Stadium",
+          "jornada": "Regular Season - 12",
+          "local": "Arsenal",
+          "visitante": "Manchester City",
           "goles_local": null,
           "goles_visitante": null
         }
@@ -224,12 +1585,136 @@
       "prioridad": 3,
       "partidos": [
         {
-          "id": 1550216,
-          "fecha": "2026-11-27T20:45:00+01:00",
-          "estadio": "Stadio Pier Luigi Penzo",
+          "id": 1550215,
+          "fecha": "2026-11-29T12:30:00+01:00",
+          "estadio": "Bluenergy Stadium",
           "jornada": "Regular Season - 13",
-          "local": "Venezia",
-          "visitante": "Bologna",
+          "local": "Udinese",
+          "visitante": "Fiorentina",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1550213,
+          "fecha": "2026-11-29T15:00:00+01:00",
+          "estadio": "Mapei Stadium – Città del Tricolore",
+          "jornada": "Regular Season - 13",
+          "local": "Sassuolo",
+          "visitante": "Nápoles",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1550207,
+          "fecha": "2026-11-29T18:00:00+01:00",
+          "estadio": "Stadio Olimpico",
+          "jornada": "Regular Season - 13",
+          "local": "AS Roma",
+          "visitante": "Monza",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1550209,
+          "fecha": "2026-11-29T20:45:00+01:00",
+          "estadio": "Stadio Giuseppe Sinigaglia",
+          "jornada": "Regular Season - 13",
+          "local": "Como",
+          "visitante": "Juventus",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    }
+  ],
+  "2026-11-30": [
+    {
+      "etiqueta": "LaLiga EA Sports",
+      "competicion": "LaLiga EA Sports",
+      "grupo": "espana",
+      "prioridad": 3,
+      "partidos": [
+        {
+          "id": 1570467,
+          "fecha": "2026-11-30T21:00:00+01:00",
+          "estadio": "RCDE Stadium",
+          "jornada": "Regular Season - 14",
+          "local": "Espanyol",
+          "visitante": "Getafe",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "LaLiga Hypermotion",
+      "competicion": "LaLiga Hypermotion",
+      "grupo": "espana",
+      "prioridad": 3,
+      "partidos": [
+        {
+          "id": 1570045,
+          "fecha": "2026-11-30T20:30:00+01:00",
+          "estadio": "Nuevo Carlos Tartiere",
+          "jornada": "Regular Season - 16",
+          "local": "Oviedo",
+          "visitante": "Celta de Vigo B",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "Liga Portugal",
+      "competicion": "Liga Portugal",
+      "grupo": "internacional",
+      "prioridad": 3,
+      "partidos": [
+        {
+          "id": 1575547,
+          "fecha": "2026-11-30T21:15:00+01:00",
+          "estadio": "Estádio da Luz",
+          "jornada": "Regular Season - 12",
+          "local": "Benfica",
+          "visitante": "Famalicao",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1575548,
+          "fecha": "2026-11-30T21:15:00+01:00",
+          "estadio": "Estadio Municipal de Rio Maior",
+          "jornada": "Regular Season - 12",
+          "local": "Casa Pia",
+          "visitante": "SC Braga",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "Serie A",
+      "competicion": "Serie A",
+      "grupo": "internacional",
+      "prioridad": 3,
+      "partidos": [
+        {
+          "id": 1550212,
+          "fecha": "2026-11-30T18:30:00+01:00",
+          "estadio": "Stadio Via del Mare",
+          "jornada": "Regular Season - 13",
+          "local": "Lecce",
+          "visitante": "Atalanta",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1550208,
+          "fecha": "2026-11-30T20:45:00+01:00",
+          "estadio": "Unipol Domus",
+          "jornada": "Regular Season - 13",
+          "local": "Cagliari",
+          "visitante": "Milan",
           "goles_local": null,
           "goles_visitante": null
         }

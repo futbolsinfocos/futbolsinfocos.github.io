@@ -1,0 +1,553 @@
+{
+  "slug": "2026-11-29-previa-primera-federacion-grupo-1",
+  "tipo": "previa",
+  "fecha": "2026-11-29",
+  "etiqueta": "Primera Federación · Grupo 1",
+  "competicion": "Primera Federación",
+  "grupo": "espana",
+  "prioridad": 1,
+  "titular": "Ferrol y Avilés buscan cerrar la jornada 14 dentro del play-off",
+  "entradilla": "Dos partidos aplazados de la jornada 14 con cuatro equipos separados por un punto. El Real Avilés, cuarto con 21, recibe al Mirandés; el Racing de Ferrol, sexto con 21, al Mérida AD.",
+  "cuerpo_markdown": "Los cuatro protagonistas tienen un partido menos que el resto. El Real Avilés, Barakaldo, Racing de Ferrol, Ponferradina y Pontevedra suman 21 puntos, y el Athletic Club B, tercero, 22. El Mérida AD y el Mirandés tienen 20. Una victoria puede llevar a cualquiera de ellos hasta la tercera plaza. El Lugo manda con 34 y el UD Logroñés es segundo con 27.\n\n## Claves de la jornada\n\n- Cinco equipos empatan a 21 puntos entre el cuarto y el octavo puesto.\n- El Real Avilés es el máximo goleador del grupo, con 27 tantos, igualado con el Extremadura 1924.\n- El Mérida AD ganó los dos últimos duelos en su campo ante el Racing de Ferrol, ambos por 2-1.\n\n## Racing de Ferrol - Mérida AD\n\n<p class=\"ficha\"><b>12:00</b> · Estadio Municipal da Malata (Ferrol) · Jornada 14</p><p class=\"forma\"><span class=\"eq\">Racing de Ferrol</span><span class=\"fP\" title=\"0-2 vs Mirandés\">P</span><span class=\"fE\" title=\"0-0 vs Ponferradina\">E</span><span class=\"fP\" title=\"1-2 vs UD Logroñés\">P</span><span class=\"fE\" title=\"0-0 vs Athletic Club B\">E</span><span class=\"fG\" title=\"3-2 vs UD Ourense\">G</span><br><span class=\"eq\">Mérida AD</span><span class=\"fE\" title=\"0-0 vs CD Coria\">E</span><span class=\"fP\" title=\"1-2 vs Lugo\">P</span><span class=\"fG\" title=\"2-0 vs Athletic Club B\">G</span><span class=\"fG\" title=\"3-1 vs UD Ourense\">G</span><span class=\"fE\" title=\"1-1 vs Real Unión\">E</span></p>\n\nUn punto separa al sexto del noveno. El ganador se mete de lleno en la pelea por el play-off.\n\n[Leer la previa completa →](../previas/2026-11-29-racing-de-ferrol-merida-ad.html)\n\n## Real Avilés - Mirandés\n\n<p class=\"ficha\"><b>18:15</b> · Estadio Roman Suarez Puerta · Jornada 14</p><p class=\"forma\"><span class=\"eq\">Real Avilés</span><span class=\"fP\" title=\"1-3 vs UD Logroñés\">P</span><span class=\"fG\" title=\"3-0 vs Real Unión\">G</span><span class=\"fG\" title=\"5-2 vs Extremadura 1924\">G</span><span class=\"fE\" title=\"2-2 vs Zamora\">E</span><span class=\"fG\" title=\"2-1 vs Arenas Getxo\">G</span><br><span class=\"eq\">Mirandés</span><span class=\"fE\" title=\"3-3 vs Atlético Tordesillas\">E</span><span class=\"fG\" title=\"1-0 vs UD Logroñés\">G</span><span class=\"fP\" title=\"0-2 vs CD Coria\">P</span><span class=\"fG\" title=\"3-1 vs Lugo\">G</span><span class=\"fP\" title=\"0-1 vs Athletic Club B\">P</span></p>\n\nEl cuarto clasificado recibe al décimo, a un solo punto. Si gana, el Real Avilés alcanza los 24 y supera al Athletic Club B en la tercera plaza.\n\n[Leer la previa completa →](../previas/2026-11-29-real-aviles-mirandes.html)",
+  "texto_instagram": "⚽ Primera Federación · Grupo 1, jornada 14. Dos partidos con cuatro equipos separados por un punto en la pelea por el play-off. El Real Avilés, cuarto y con 27 goles, recibe a un Mirandés que ya ganó en Lugo y Logroño. El Racing de Ferrol, que solo ha encajado cuatro goles en casa, mide su defensa ante el Mérida AD.\n\n12:00 Racing de Ferrol - Mérida AD\n18:15 Real Avilés - Mirandés",
+  "hashtags": [
+    "#PrimeraFederación",
+    "#RacingFerrol",
+    "#MéridaAD",
+    "#RealAvilés",
+    "#Mirandés"
+  ],
+  "imagenes_web": [
+    "img/2026-11-29/2026-11-29-previa-primera-federacion-grupo-1.jpg"
+  ],
+  "imagenes": [
+    "img/2026-11-29/2026-11-29-previa-primera-federacion-grupo-1.jpg"
+  ],
+  "proximos": [
+    {
+      "id": 1570850,
+      "fecha": "2026-11-29T12:00:00+01:00",
+      "estadio": "Estadio Municipal da Malata",
+      "ciudad": "Ferrol",
+      "jornada": "Group 1 - 14",
+      "arbitro": null,
+      "local": "Racing de Ferrol",
+      "visitante": "Mérida AD",
+      "escudo_local": "https://media.api-sports.io/football/teams/9409.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/10140.png",
+      "contexto": {
+        "local": {
+          "pos": 6,
+          "pts": 21,
+          "pj": 13,
+          "pg": 6,
+          "pe": 3,
+          "pp": 4,
+          "gf": 13,
+          "gc": 11,
+          "dg": 2,
+          "zona": "",
+          "casa": {
+            "pj": 6,
+            "pg": 4,
+            "pe": 1,
+            "pp": 1,
+            "gf": 8,
+            "gc": 4
+          },
+          "racha": [
+            {
+              "fecha": "2026-11-22",
+              "rival": "UD Ourense",
+              "campo": "fuera",
+              "marcador": "3-2",
+              "resultado": "G",
+              "competicion": "Primera Federación · Grupo 1"
+            },
+            {
+              "fecha": "2026-11-14",
+              "rival": "Athletic Club B",
+              "campo": "fuera",
+              "marcador": "0-0",
+              "resultado": "E",
+              "competicion": "Primera Federación · Grupo 1"
+            },
+            {
+              "fecha": "2026-11-07",
+              "rival": "UD Logroñés",
+              "campo": "casa",
+              "marcador": "1-2",
+              "resultado": "P",
+              "competicion": "Primera Federación · Grupo 1"
+            },
+            {
+              "fecha": "2026-10-31",
+              "rival": "Ponferradina",
+              "campo": "casa",
+              "marcador": "0-0",
+              "resultado": "E",
+              "competicion": "Primera Federación · Grupo 1"
+            },
+            {
+              "fecha": "2026-10-24",
+              "rival": "Mirandés",
+              "campo": "fuera",
+              "marcador": "0-2",
+              "resultado": "P",
+              "competicion": "Primera Federación · Grupo 1"
+            }
+          ]
+        },
+        "visitante": {
+          "pos": 9,
+          "pts": 20,
+          "pj": 13,
+          "pg": 6,
+          "pe": 2,
+          "pp": 5,
+          "gf": 22,
+          "gc": 16,
+          "dg": 6,
+          "zona": "",
+          "fuera": {
+            "pj": 6,
+            "pg": 3,
+            "pe": 0,
+            "pp": 3,
+            "gf": 10,
+            "gc": 6
+          },
+          "racha": [
+            {
+              "fecha": "2026-11-22",
+              "rival": "Real Unión",
+              "campo": "casa",
+              "marcador": "1-1",
+              "resultado": "E",
+              "competicion": "Primera Federación · Grupo 1"
+            },
+            {
+              "fecha": "2026-11-14",
+              "rival": "UD Ourense",
+              "campo": "fuera",
+              "marcador": "3-1",
+              "resultado": "G",
+              "competicion": "Primera Federación · Grupo 1"
+            },
+            {
+              "fecha": "2026-11-08",
+              "rival": "Athletic Club B",
+              "campo": "casa",
+              "marcador": "2-0",
+              "resultado": "G",
+              "competicion": "Primera Federación · Grupo 1"
+            },
+            {
+              "fecha": "2026-11-01",
+              "rival": "Lugo",
+              "campo": "fuera",
+              "marcador": "1-2",
+              "resultado": "P",
+              "competicion": "Primera Federación · Grupo 1"
+            },
+            {
+              "fecha": "2026-10-25",
+              "rival": "CD Coria",
+              "campo": "casa",
+              "marcador": "0-0",
+              "resultado": "E",
+              "competicion": "Primera Federación · Grupo 1"
+            }
+          ]
+        }
+      },
+      "historial": [
+        {
+          "fecha": "2026-03-28",
+          "competicion": "Primera Federación · Grupo 1",
+          "resultado": "Mérida AD 2-1 Racing de Ferrol"
+        },
+        {
+          "fecha": "2025-11-29",
+          "competicion": "Primera Federación · Grupo 1",
+          "resultado": "Racing de Ferrol 2-2 Mérida AD"
+        },
+        {
+          "fecha": "2023-04-09",
+          "competicion": "Primera Federación · Grupo 1",
+          "resultado": "Mérida AD 2-1 Racing de Ferrol"
+        },
+        {
+          "fecha": "2022-11-27",
+          "competicion": "Primera Federación · Grupo 1",
+          "resultado": "Racing de Ferrol 1-1 Mérida AD"
+        }
+      ]
+    },
+    {
+      "id": 1570851,
+      "fecha": "2026-11-29T18:15:00+01:00",
+      "estadio": "Estadio Roman Suarez Puerta",
+      "ciudad": null,
+      "jornada": "Group 1 - 14",
+      "arbitro": null,
+      "local": "Real Avilés",
+      "visitante": "Mirandés",
+      "escudo_local": "https://media.api-sports.io/football/teams/9632.png",
+      "escudo_visitante": "https://media.api-sports.io/football/teams/799.png",
+      "contexto": {
+        "local": {
+          "pos": 4,
+          "pts": 21,
+          "pj": 13,
+          "pg": 6,
+          "pe": 3,
+          "pp": 4,
+          "gf": 27,
+          "gc": 18,
+          "dg": 9,
+          "zona": "playoff",
+          "casa": {
+            "pj": 6,
+            "pg": 3,
+            "pe": 0,
+            "pp": 3,
+            "gf": 13,
+            "gc": 9
+          },
+          "racha": [
+            {
+              "fecha": "2026-11-22",
+              "rival": "Arenas Getxo",
+              "campo": "fuera",
+              "marcador": "2-1",
+              "resultado": "G",
+              "competicion": "Primera Federación · Grupo 1"
+            },
+            {
+              "fecha": "2026-11-15",
+              "rival": "Zamora",
+              "campo": "fuera",
+              "marcador": "2-2",
+              "resultado": "E",
+              "competicion": "Primera Federación · Grupo 1"
+            },
+            {
+              "fecha": "2026-11-06",
+              "rival": "Extremadura 1924",
+              "campo": "casa",
+              "marcador": "5-2",
+              "resultado": "G",
+              "competicion": "Primera Federación · Grupo 1"
+            },
+            {
+              "fecha": "2026-10-31",
+              "rival": "Real Unión",
+              "campo": "fuera",
+              "marcador": "3-0",
+              "resultado": "G",
+              "competicion": "Primera Federación · Grupo 1"
+            },
+            {
+              "fecha": "2026-10-24",
+              "rival": "UD Logroñés",
+              "campo": "casa",
+              "marcador": "1-3",
+              "resultado": "P",
+              "competicion": "Primera Federación · Grupo 1"
+            }
+          ]
+        },
+        "visitante": {
+          "pos": 10,
+          "pts": 20,
+          "pj": 13,
+          "pg": 6,
+          "pe": 2,
+          "pp": 5,
+          "gf": 16,
+          "gc": 14,
+          "dg": 2,
+          "zona": "",
+          "fuera": {
+            "pj": 7,
+            "pg": 3,
+            "pe": 1,
+            "pp": 3,
+            "gf": 10,
+            "gc": 10
+          },
+          "racha": [
+            {
+              "fecha": "2026-11-21",
+              "rival": "Athletic Club B",
+              "campo": "casa",
+              "marcador": "0-1",
+              "resultado": "P",
+              "competicion": "Primera Federación · Grupo 1"
+            },
+            {
+              "fecha": "2026-11-15",
+              "rival": "Lugo",
+              "campo": "fuera",
+              "marcador": "3-1",
+              "resultado": "G",
+              "competicion": "Primera Federación · Grupo 1"
+            },
+            {
+              "fecha": "2026-11-08",
+              "rival": "CD Coria",
+              "campo": "casa",
+              "marcador": "0-2",
+              "resultado": "P",
+              "competicion": "Primera Federación · Grupo 1"
+            },
+            {
+              "fecha": "2026-10-31",
+              "rival": "UD Logroñés",
+              "campo": "fuera",
+              "marcador": "1-0",
+              "resultado": "G",
+              "competicion": "Primera Federación · Grupo 1"
+            },
+            {
+              "fecha": "2026-10-27",
+              "rival": "Atlético Tordesillas",
+              "campo": "fuera",
+              "marcador": "3-3",
+              "resultado": "E",
+              "competicion": "Copa del Rey"
+            }
+          ]
+        }
+      },
+      "historial": null
+    }
+  ],
+  "forma": {
+    "Mirandés": [
+      {
+        "fecha": "2026-11-21",
+        "rival": "Athletic Club B",
+        "campo": "casa",
+        "marcador": "0-1",
+        "resultado": "P",
+        "competicion": "Primera Federación · Grupo 1"
+      },
+      {
+        "fecha": "2026-11-15",
+        "rival": "Lugo",
+        "campo": "fuera",
+        "marcador": "3-1",
+        "resultado": "G",
+        "competicion": "Primera Federación · Grupo 1"
+      },
+      {
+        "fecha": "2026-11-08",
+        "rival": "CD Coria",
+        "campo": "casa",
+        "marcador": "0-2",
+        "resultado": "P",
+        "competicion": "Primera Federación · Grupo 1"
+      },
+      {
+        "fecha": "2026-10-31",
+        "rival": "UD Logroñés",
+        "campo": "fuera",
+        "marcador": "1-0",
+        "resultado": "G",
+        "competicion": "Primera Federación · Grupo 1"
+      },
+      {
+        "fecha": "2026-10-27",
+        "rival": "Atlético Tordesillas",
+        "campo": "fuera",
+        "marcador": "3-3",
+        "resultado": "E",
+        "competicion": "Copa del Rey"
+      }
+    ],
+    "Mérida AD": [
+      {
+        "fecha": "2026-11-22",
+        "rival": "Real Unión",
+        "campo": "casa",
+        "marcador": "1-1",
+        "resultado": "E",
+        "competicion": "Primera Federación · Grupo 1"
+      },
+      {
+        "fecha": "2026-11-14",
+        "rival": "UD Ourense",
+        "campo": "fuera",
+        "marcador": "3-1",
+        "resultado": "G",
+        "competicion": "Primera Federación · Grupo 1"
+      },
+      {
+        "fecha": "2026-11-08",
+        "rival": "Athletic Club B",
+        "campo": "casa",
+        "marcador": "2-0",
+        "resultado": "G",
+        "competicion": "Primera Federación · Grupo 1"
+      },
+      {
+        "fecha": "2026-11-01",
+        "rival": "Lugo",
+        "campo": "fuera",
+        "marcador": "1-2",
+        "resultado": "P",
+        "competicion": "Primera Federación · Grupo 1"
+      },
+      {
+        "fecha": "2026-10-25",
+        "rival": "CD Coria",
+        "campo": "casa",
+        "marcador": "0-0",
+        "resultado": "E",
+        "competicion": "Primera Federación · Grupo 1"
+      }
+    ],
+    "Real Avilés": [
+      {
+        "fecha": "2026-11-22",
+        "rival": "Arenas Getxo",
+        "campo": "fuera",
+        "marcador": "2-1",
+        "resultado": "G",
+        "competicion": "Primera Federación · Grupo 1"
+      },
+      {
+        "fecha": "2026-11-15",
+        "rival": "Zamora",
+        "campo": "fuera",
+        "marcador": "2-2",
+        "resultado": "E",
+        "competicion": "Primera Federación · Grupo 1"
+      },
+      {
+        "fecha": "2026-11-06",
+        "rival": "Extremadura 1924",
+        "campo": "casa",
+        "marcador": "5-2",
+        "resultado": "G",
+        "competicion": "Primera Federación · Grupo 1"
+      },
+      {
+        "fecha": "2026-10-31",
+        "rival": "Real Unión",
+        "campo": "fuera",
+        "marcador": "3-0",
+        "resultado": "G",
+        "competicion": "Primera Federación · Grupo 1"
+      },
+      {
+        "fecha": "2026-10-24",
+        "rival": "UD Logroñés",
+        "campo": "casa",
+        "marcador": "1-3",
+        "resultado": "P",
+        "competicion": "Primera Federación · Grupo 1"
+      }
+    ],
+    "Racing de Ferrol": [
+      {
+        "fecha": "2026-11-22",
+        "rival": "UD Ourense",
+        "campo": "fuera",
+        "marcador": "3-2",
+        "resultado": "G",
+        "competicion": "Primera Federación · Grupo 1"
+      },
+      {
+        "fecha": "2026-11-14",
+        "rival": "Athletic Club B",
+        "campo": "fuera",
+        "marcador": "0-0",
+        "resultado": "E",
+        "competicion": "Primera Federación · Grupo 1"
+      },
+      {
+        "fecha": "2026-11-07",
+        "rival": "UD Logroñés",
+        "campo": "casa",
+        "marcador": "1-2",
+        "resultado": "P",
+        "competicion": "Primera Federación · Grupo 1"
+      },
+      {
+        "fecha": "2026-10-31",
+        "rival": "Ponferradina",
+        "campo": "casa",
+        "marcador": "0-0",
+        "resultado": "E",
+        "competicion": "Primera Federación · Grupo 1"
+      },
+      {
+        "fecha": "2026-10-24",
+        "rival": "Mirandés",
+        "campo": "fuera",
+        "marcador": "0-2",
+        "resultado": "P",
+        "competicion": "Primera Federación · Grupo 1"
+      }
+    ]
+  },
+  "previas_partido": [
+    {
+      "id": 1570850,
+      "slug": "2026-11-29-racing-de-ferrol-merida-ad",
+      "titular": "El Racing de Ferrol se apoya en La Malata para frenar al goleador Mérida",
+      "entradilla": "Un punto separa al sexto del noveno. El ganador se mete de lleno en la pelea por el play-off.",
+      "parrafos": [
+        "El Racing de Ferrol recibe al Mérida AD este domingo a las 12:00 en el Estadio Municipal da Malata, en partido de la jornada 14 de Primera Federación. Los gallegos suman 21 puntos y los extremeños, 20. Ambos tienen un partido menos que la mayoría del grupo.",
+        "El Racing de Ferrol es sexto y su fortaleza está en casa: cuatro victorias, un empate y una derrota en seis partidos, con solo cuatro goles encajados. Su problema es el gol: 13 tantos en 13 jornadas, de los menos del grupo alto. Llega de ganar 3-2 en Ourense, su único triunfo en los últimos cinco, tras dos derrotas y dos empates.",
+        "El Mérida AD, noveno, tiene el ataque más productivo de los dos: 22 goles. Fuera de casa alterna resultados: tres victorias y tres derrotas, sin empates. En las últimas cinco jornadas solo ha perdido una vez, en Lugo (1-2), y el domingo pasado empató 1-1 con el Real Unión."
+      ],
+      "precedente": "El Mérida AD ganó 2-1 el último enfrentamiento, el 28 de marzo de 2026. En La Malata, el último duelo terminó 2-2.",
+      "el_dato": "El Racing de Ferrol solo ha encajado cuatro goles en seis partidos en casa.",
+      "claves": [
+        {
+          "titulo": "Defensa local",
+          "texto": "El Racing de Ferrol encaja 0,67 goles por partido en La Malata."
+        },
+        {
+          "titulo": "Pegada visitante",
+          "texto": "El Mérida AD ha marcado 22 goles, nueve más que su rival."
+        },
+        {
+          "titulo": "Sin empates fuera",
+          "texto": "El Mérida AD ha ganado tres y perdido tres de sus seis salidas."
+        }
+      ]
+    },
+    {
+      "id": 1570851,
+      "slug": "2026-11-29-real-aviles-mirandes",
+      "titular": "El Real Avilés defiende el cuarto puesto con el ataque más letal del grupo",
+      "entradilla": "El cuarto clasificado recibe al décimo, a un solo punto. Si gana, el Real Avilés alcanza los 24 y supera al Athletic Club B en la tercera plaza.",
+      "parrafos": [
+        "El Real Avilés recibe al Mirandés este domingo a las 18:15 en el Estadio Román Suárez Puerta, en la jornada 14 de Primera Federación. Los asturianos son cuartos con 21 puntos; los burgaleses, décimos con 20.",
+        "El Real Avilés llega con tres victorias y un empate en sus últimos cuatro partidos, entre ellos el 5-2 al Extremadura 1924 en casa. Suma 27 goles, la mejor cifra del grupo junto al Extremadura 1924. Su rendimiento en casa, sin embargo, es irregular: tres victorias y tres derrotas, con nueve goles encajados en seis partidos.",
+        "El Mirandés alterna triunfos y derrotas. Ganó en Logroño (1-0) y en Lugo (3-1), ante los dos primeros, pero perdió en casa contra el CD Coria (0-2) y el Athletic Club B (0-1). Fuera suma tres victorias, un empate y tres derrotas, con diez goles a favor y diez en contra."
+      ],
+      "precedente": "",
+      "el_dato": "El Mirandés ha ganado fuera a los dos primeros, Lugo y UD Logroñés, en sus últimas salidas ligueras.",
+      "claves": [
+        {
+          "titulo": "Avilés en racha",
+          "texto": "El Real Avilés suma 10 de los últimos 12 puntos."
+        },
+        {
+          "titulo": "Visitante incómodo",
+          "texto": "El Mirandés ganó 3-1 en Lugo y 1-0 en Logroño."
+        },
+        {
+          "titulo": "Casa irregular",
+          "texto": "El Real Avilés ha perdido tres de sus seis partidos como local."
+        }
+      ]
+    }
+  ]
+}
