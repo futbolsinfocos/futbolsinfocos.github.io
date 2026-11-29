@@ -4,6 +4,18 @@
   "goleadores": [],
   "tarjetas": [
     {
+      "equipo": "UD Ourense",
+      "escudo": "https://media.api-sports.io/football/teams/9617.png",
+      "amarillas": 46,
+      "rojas": 5
+    },
+    {
+      "equipo": "Unionistas de Salamanca",
+      "escudo": "https://media.api-sports.io/football/teams/5281.png",
+      "amarillas": 43,
+      "rojas": 5
+    },
+    {
       "equipo": "CD Coria",
       "escudo": "https://media.api-sports.io/football/teams/9827.png",
       "amarillas": 45,
@@ -22,21 +34,9 @@
       "rojas": 5
     },
     {
-      "equipo": "Unionistas de Salamanca",
-      "escudo": "https://media.api-sports.io/football/teams/5281.png",
-      "amarillas": 42,
-      "rojas": 5
-    },
-    {
-      "equipo": "UD Ourense",
-      "escudo": "https://media.api-sports.io/football/teams/9617.png",
-      "amarillas": 39,
-      "rojas": 4
-    },
-    {
       "equipo": "Mérida AD",
       "escudo": "https://media.api-sports.io/football/teams/10140.png",
-      "amarillas": 41,
+      "amarillas": 47,
       "rojas": 3
     },
     {
@@ -52,16 +52,16 @@
       "rojas": 3
     },
     {
-      "equipo": "Extremadura 1924",
-      "escudo": "https://media.api-sports.io/football/teams/24612.png",
-      "amarillas": 34,
-      "rojas": 4
-    },
-    {
       "equipo": "Cacereño",
       "escudo": "https://media.api-sports.io/football/teams/9384.png",
-      "amarillas": 36,
+      "amarillas": 39,
       "rojas": 3
+    },
+    {
+      "equipo": "Extremadura 1924",
+      "escudo": "https://media.api-sports.io/football/teams/24612.png",
+      "amarillas": 36,
+      "rojas": 4
     },
     {
       "equipo": "Cultural Leonesa",
@@ -70,21 +70,21 @@
       "rojas": 3
     },
     {
+      "equipo": "Pontevedra",
+      "escudo": "https://media.api-sports.io/football/teams/9407.png",
+      "amarillas": 33,
+      "rojas": 4
+    },
+    {
       "equipo": "Real Avilés",
       "escudo": "https://media.api-sports.io/football/teams/9632.png",
       "amarillas": 33,
       "rojas": 4
     },
     {
-      "equipo": "Pontevedra",
-      "escudo": "https://media.api-sports.io/football/teams/9407.png",
-      "amarillas": 32,
-      "rojas": 4
-    },
-    {
       "equipo": "Lugo",
       "escudo": "https://media.api-sports.io/football/teams/716.png",
-      "amarillas": 33,
+      "amarillas": 34,
       "rojas": 3
     },
     {
@@ -96,7 +96,7 @@
     {
       "equipo": "Zamora",
       "escudo": "https://media.api-sports.io/football/teams/9418.png",
-      "amarillas": 33,
+      "amarillas": 34,
       "rojas": 2
     },
     {
@@ -120,9 +120,9 @@
     {
       "equipo": "Real Unión",
       "escudo": "https://media.api-sports.io/football/teams/9586.png",
-      "amarillas": 31,
+      "amarillas": 33,
       "rojas": 0
     }
   ],
-  "fecha": "2026-11-28"
+  "fecha": "2026-11-29"
 }

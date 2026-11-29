@@ -13,7 +13,7 @@
       "equipo": "Atlético Baleares",
       "escudo": "https://media.api-sports.io/football/teams/9381.png",
       "amarillas": 1,
-      "rojas": 3
+      "rojas": 4
     },
     {
       "equipo": "La Nucía",
@@ -46,6 +46,12 @@
       "rojas": 2
     },
     {
+      "equipo": "Peña Deportiva",
+      "escudo": "https://media.api-sports.io/football/teams/9405.png",
+      "amarillas": 1,
+      "rojas": 2
+    },
+    {
       "equipo": "Castellón B",
       "escudo": "https://media.api-sports.io/football/teams/17588.png",
       "amarillas": 0,
@@ -60,12 +66,6 @@
     {
       "equipo": "Alcoyano",
       "escudo": "https://media.api-sports.io/football/teams/9686.png",
-      "amarillas": 1,
-      "rojas": 1
-    },
-    {
-      "equipo": "Peña Deportiva",
-      "escudo": "https://media.api-sports.io/football/teams/9405.png",
       "amarillas": 1,
       "rojas": 1
     },
@@ -112,5 +112,5 @@
       "rojas": 0
     }
   ],
-  "fecha": "2026-11-28"
+  "fecha": "2026-11-29"
 }

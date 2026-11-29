@@ -19,6 +19,14 @@
       "pj": 11
     },
     {
+      "jugador": "M. Thuram",
+      "equipo": "Inter de Milán",
+      "escudo": "https://media.api-sports.io/football/teams/505.png",
+      "goles": 8,
+      "penaltis": 0,
+      "pj": 12
+    },
+    {
       "jugador": "A. Raimondo",
       "equipo": "Frosinone",
       "escudo": "https://media.api-sports.io/football/teams/512.png",
@@ -40,15 +48,7 @@
       "escudo": "https://media.api-sports.io/football/teams/487.png",
       "goles": 6,
       "penaltis": 0,
-      "pj": 11
-    },
-    {
-      "jugador": "M. Thuram",
-      "equipo": "Inter de Milán",
-      "escudo": "https://media.api-sports.io/football/teams/505.png",
-      "goles": 6,
-      "penaltis": 0,
-      "pj": 11
+      "pj": 12
     },
     {
       "jugador": "F. Esposito",
@@ -56,7 +56,7 @@
       "escudo": "https://media.api-sports.io/football/teams/505.png",
       "goles": 6,
       "penaltis": 0,
-      "pj": 12
+      "pj": 13
     },
     {
       "jugador": "M. Osmajić",
@@ -64,7 +64,7 @@
       "escudo": "https://media.api-sports.io/football/teams/495.png",
       "goles": 6,
       "penaltis": 0,
-      "pj": 11
+      "pj": 12
     },
     {
       "jugador": "A. Cissè",
@@ -83,6 +83,14 @@
       "pj": 10
     },
     {
+      "jugador": "G. Isaksen",
+      "equipo": "Lazio",
+      "escudo": "https://media.api-sports.io/football/teams/487.png",
+      "goles": 5,
+      "penaltis": 0,
+      "pj": 13
+    },
+    {
       "jugador": "C. Pulišić",
       "equipo": "Milan",
       "escudo": "https://media.api-sports.io/football/teams/489.png",
@@ -91,12 +99,20 @@
       "pj": 9
     },
     {
+      "jugador": "Lautaro Martínez",
+      "equipo": "Inter de Milán",
+      "escudo": "https://media.api-sports.io/football/teams/505.png",
+      "goles": 5,
+      "penaltis": 0,
+      "pj": 7
+    },
+    {
       "jugador": "D. Frattesi",
       "equipo": "Lazio",
       "escudo": "https://media.api-sports.io/football/teams/487.png",
       "goles": 5,
       "penaltis": 0,
-      "pj": 12
+      "pj": 13
     },
     {
       "jugador": "T. Douvikas",
@@ -105,6 +121,14 @@
       "goles": 5,
       "penaltis": 0,
       "pj": 12
+    },
+    {
+      "jugador": "C. Adams",
+      "equipo": "Torino",
+      "escudo": "https://media.api-sports.io/football/teams/503.png",
+      "goles": 5,
+      "penaltis": 0,
+      "pj": 11
     },
     {
       "jugador": "Rodrigo Mora",
@@ -120,7 +144,7 @@
       "escudo": "https://media.api-sports.io/football/teams/512.png",
       "goles": 5,
       "penaltis": 1,
-      "pj": 12
+      "pj": 13
     },
     {
       "jugador": "D. Maldini",
@@ -137,30 +161,6 @@
       "goles": 4,
       "penaltis": 0,
       "pj": 8
-    },
-    {
-      "jugador": "G. Isaksen",
-      "equipo": "Lazio",
-      "escudo": "https://media.api-sports.io/football/teams/487.png",
-      "goles": 4,
-      "penaltis": 0,
-      "pj": 12
-    },
-    {
-      "jugador": "Mateo Pellegrino",
-      "equipo": "Fiorentina",
-      "escudo": "https://media.api-sports.io/football/teams/502.png",
-      "goles": 4,
-      "penaltis": 0,
-      "pj": 12
-    },
-    {
-      "jugador": "Franco Mastantuono",
-      "equipo": "Fiorentina",
-      "escudo": "https://media.api-sports.io/football/teams/502.png",
-      "goles": 4,
-      "penaltis": 0,
-      "pj": 12
     }
   ],
   "tarjetas": [
@@ -173,14 +173,26 @@
     {
       "equipo": "Genoa",
       "escudo": "https://media.api-sports.io/football/teams/495.png",
-      "amarillas": 24,
+      "amarillas": 25,
       "rojas": 1
+    },
+    {
+      "equipo": "Bologna",
+      "escudo": "https://media.api-sports.io/football/teams/500.png",
+      "amarillas": 27,
+      "rojas": 0
     },
     {
       "equipo": "Lecce",
       "escudo": "https://media.api-sports.io/football/teams/867.png",
       "amarillas": 24,
       "rojas": 1
+    },
+    {
+      "equipo": "Venezia",
+      "escudo": "https://media.api-sports.io/football/teams/517.png",
+      "amarillas": 26,
+      "rojas": 0
     },
     {
       "equipo": "Cagliari",
@@ -195,22 +207,16 @@
       "rojas": 0
     },
     {
-      "equipo": "Bologna",
-      "escudo": "https://media.api-sports.io/football/teams/500.png",
-      "amarillas": 24,
-      "rojas": 0
-    },
-    {
       "equipo": "Frosinone",
       "escudo": "https://media.api-sports.io/football/teams/512.png",
-      "amarillas": 24,
+      "amarillas": 25,
       "rojas": 0
     },
     {
-      "equipo": "Venezia",
-      "escudo": "https://media.api-sports.io/football/teams/517.png",
-      "amarillas": 23,
-      "rojas": 0
+      "equipo": "Parma",
+      "escudo": "https://media.api-sports.io/football/teams/523.png",
+      "amarillas": 21,
+      "rojas": 1
     },
     {
       "equipo": "Milan",
@@ -221,12 +227,6 @@
     {
       "equipo": "AS Roma",
       "escudo": "https://media.api-sports.io/football/teams/497.png",
-      "amarillas": 18,
-      "rojas": 1
-    },
-    {
-      "equipo": "Parma",
-      "escudo": "https://media.api-sports.io/football/teams/523.png",
       "amarillas": 18,
       "rojas": 1
     },
@@ -261,15 +261,21 @@
       "rojas": 1
     },
     {
+      "equipo": "Inter de Milán",
+      "escudo": "https://media.api-sports.io/football/teams/505.png",
+      "amarillas": 18,
+      "rojas": 0
+    },
+    {
       "equipo": "Lazio",
       "escudo": "https://media.api-sports.io/football/teams/487.png",
       "amarillas": 18,
       "rojas": 0
     },
     {
-      "equipo": "Inter de Milán",
-      "escudo": "https://media.api-sports.io/football/teams/505.png",
-      "amarillas": 16,
+      "equipo": "Torino",
+      "escudo": "https://media.api-sports.io/football/teams/503.png",
+      "amarillas": 13,
       "rojas": 0
     },
     {
@@ -277,13 +283,7 @@
       "escudo": "https://media.api-sports.io/football/teams/895.png",
       "amarillas": 12,
       "rojas": 0
-    },
-    {
-      "equipo": "Torino",
-      "escudo": "https://media.api-sports.io/football/teams/503.png",
-      "amarillas": 12,
-      "rojas": 0
     }
   ],
-  "fecha": "2026-11-27"
+  "fecha": "2026-11-29"
 }

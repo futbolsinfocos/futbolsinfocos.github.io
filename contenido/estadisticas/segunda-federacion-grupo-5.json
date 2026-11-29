@@ -82,12 +82,6 @@
       "rojas": 1
     },
     {
-      "equipo": "SS Reyes",
-      "escudo": "https://media.api-sports.io/football/teams/9412.png",
-      "amarillas": 0,
-      "rojas": 1
-    },
-    {
       "equipo": "Albacete B",
       "escudo": "https://media.api-sports.io/football/teams/9895.png",
       "amarillas": 0,
@@ -110,7 +104,13 @@
       "escudo": "https://media.api-sports.io/football/teams/9899.png",
       "amarillas": 0,
       "rojas": 0
+    },
+    {
+      "equipo": "SS Reyes",
+      "escudo": "https://media.api-sports.io/football/teams/9412.png",
+      "amarillas": 0,
+      "rojas": 0
     }
   ],
-  "fecha": "2026-11-28"
+  "fecha": "2026-11-29"
 }

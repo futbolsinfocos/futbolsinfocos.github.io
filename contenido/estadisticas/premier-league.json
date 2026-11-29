@@ -27,6 +27,14 @@
       "pj": 11
     },
     {
+      "jugador": "N. Jackson",
+      "equipo": "Aston Villa",
+      "escudo": "https://media.api-sports.io/football/teams/66.png",
+      "goles": 6,
+      "penaltis": 0,
+      "pj": 11
+    },
+    {
       "jugador": "T. Barry",
       "equipo": "Everton",
       "escudo": "https://media.api-sports.io/football/teams/45.png",
@@ -35,12 +43,12 @@
       "pj": 11
     },
     {
-      "jugador": "N. Jackson",
-      "equipo": "Aston Villa",
-      "escudo": "https://media.api-sports.io/football/teams/66.png",
+      "jugador": "D. Calvert-Lewin",
+      "equipo": "Leeds",
+      "escudo": "https://media.api-sports.io/football/teams/63.png",
       "goles": 6,
-      "penaltis": 0,
-      "pj": 10
+      "penaltis": 1,
+      "pj": 12
     },
     {
       "jugador": "João Pedro",
@@ -56,7 +64,7 @@
       "escudo": "https://media.api-sports.io/football/teams/49.png",
       "goles": 5,
       "penaltis": 0,
-      "pj": 11
+      "pj": 12
     },
     {
       "jugador": "R. Cherki",
@@ -75,20 +83,20 @@
       "pj": 11
     },
     {
-      "jugador": "D. Calvert-Lewin",
-      "equipo": "Leeds",
-      "escudo": "https://media.api-sports.io/football/teams/63.png",
-      "goles": 5,
-      "penaltis": 1,
-      "pj": 11
-    },
-    {
       "jugador": "K. Lewis-Potter",
       "equipo": "Brentford",
       "escudo": "https://media.api-sports.io/football/teams/55.png",
       "goles": 4,
       "penaltis": 0,
-      "pj": 11
+      "pj": 12
+    },
+    {
+      "jugador": "K. Schade",
+      "equipo": "Brentford",
+      "escudo": "https://media.api-sports.io/football/teams/55.png",
+      "goles": 4,
+      "penaltis": 0,
+      "pj": 12
     },
     {
       "jugador": "B. Mbeumo",
@@ -96,7 +104,7 @@
       "escudo": "https://media.api-sports.io/football/teams/33.png",
       "goles": 4,
       "penaltis": 0,
-      "pj": 11
+      "pj": 12
     },
     {
       "jugador": "N. Okafor",
@@ -104,7 +112,7 @@
       "escudo": "https://media.api-sports.io/football/teams/63.png",
       "goles": 4,
       "penaltis": 0,
-      "pj": 10
+      "pj": 11
     },
     {
       "jugador": "O. McBurnie",
@@ -128,7 +136,7 @@
       "escudo": "https://media.api-sports.io/football/teams/33.png",
       "goles": 4,
       "penaltis": 2,
-      "pj": 10
+      "pj": 11
     },
     {
       "jugador": "M. Belloumi",
@@ -139,25 +147,17 @@
       "pj": 10
     },
     {
-      "jugador": "C. Kostoulas",
-      "equipo": "Brighton",
-      "escudo": "https://media.api-sports.io/football/teams/51.png",
-      "goles": 3,
-      "penaltis": 0,
-      "pj": 11
-    },
-    {
-      "jugador": "H. Barnes",
-      "equipo": "Newcastle",
-      "escudo": "https://media.api-sports.io/football/teams/34.png",
-      "goles": 3,
-      "penaltis": 0,
-      "pj": 11
-    },
-    {
       "jugador": "Pedro Neto",
       "equipo": "Chelsea",
       "escudo": "https://media.api-sports.io/football/teams/49.png",
+      "goles": 3,
+      "penaltis": 0,
+      "pj": 12
+    },
+    {
+      "jugador": "C. Kostoulas",
+      "equipo": "Brighton",
+      "escudo": "https://media.api-sports.io/football/teams/51.png",
       "goles": 3,
       "penaltis": 0,
       "pj": 11
@@ -167,7 +167,7 @@
     {
       "equipo": "Brentford",
       "escudo": "https://media.api-sports.io/football/teams/55.png",
-      "amarillas": 25,
+      "amarillas": 26,
       "rojas": 3
     },
     {
@@ -201,6 +201,18 @@
       "rojas": 1
     },
     {
+      "equipo": "Manchester United",
+      "escudo": "https://media.api-sports.io/football/teams/33.png",
+      "amarillas": 25,
+      "rojas": 2
+    },
+    {
+      "equipo": "Aston Villa",
+      "escudo": "https://media.api-sports.io/football/teams/66.png",
+      "amarillas": 27,
+      "rojas": 1
+    },
+    {
       "equipo": "Chelsea",
       "escudo": "https://media.api-sports.io/football/teams/49.png",
       "amarillas": 26,
@@ -219,14 +231,14 @@
       "rojas": 0
     },
     {
-      "equipo": "Manchester United",
-      "escudo": "https://media.api-sports.io/football/teams/33.png",
-      "amarillas": 22,
-      "rojas": 2
+      "equipo": "Ipswich",
+      "escudo": "https://media.api-sports.io/football/teams/57.png",
+      "amarillas": 24,
+      "rojas": 1
     },
     {
-      "equipo": "Aston Villa",
-      "escudo": "https://media.api-sports.io/football/teams/66.png",
+      "equipo": "Everton",
+      "escudo": "https://media.api-sports.io/football/teams/45.png",
       "amarillas": 22,
       "rojas": 1
     },
@@ -237,10 +249,10 @@
       "rojas": 1
     },
     {
-      "equipo": "Ipswich",
-      "escudo": "https://media.api-sports.io/football/teams/57.png",
-      "amarillas": 22,
-      "rojas": 1
+      "equipo": "Leeds",
+      "escudo": "https://media.api-sports.io/football/teams/63.png",
+      "amarillas": 24,
+      "rojas": 0
     },
     {
       "equipo": "Tottenham",
@@ -255,35 +267,23 @@
       "rojas": 2
     },
     {
-      "equipo": "Everton",
-      "escudo": "https://media.api-sports.io/football/teams/45.png",
-      "amarillas": 20,
-      "rojas": 1
-    },
-    {
-      "equipo": "Leeds",
-      "escudo": "https://media.api-sports.io/football/teams/63.png",
-      "amarillas": 23,
-      "rojas": 0
-    },
-    {
       "equipo": "Arsenal",
       "escudo": "https://media.api-sports.io/football/teams/42.png",
       "amarillas": 17,
       "rojas": 0
     },
     {
-      "equipo": "Manchester City",
-      "escudo": "https://media.api-sports.io/football/teams/50.png",
+      "equipo": "Coventry",
+      "escudo": "https://media.api-sports.io/football/teams/1346.png",
       "amarillas": 14,
       "rojas": 1
     },
     {
-      "equipo": "Coventry",
-      "escudo": "https://media.api-sports.io/football/teams/1346.png",
-      "amarillas": 13,
+      "equipo": "Manchester City",
+      "escudo": "https://media.api-sports.io/football/teams/50.png",
+      "amarillas": 14,
       "rojas": 1
     }
   ],
-  "fecha": "2026-11-27"
+  "fecha": "2026-11-29"
 }
