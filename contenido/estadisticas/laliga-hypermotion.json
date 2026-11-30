@@ -195,15 +195,15 @@
       "rojas": 4
     },
     {
-      "equipo": "AD Ceuta FC",
-      "escudo": "https://media.api-sports.io/football/teams/10139.png",
-      "amarillas": 47,
+      "equipo": "Sporting de Gijón",
+      "escudo": "https://media.api-sports.io/football/teams/731.png",
+      "amarillas": 50,
       "rojas": 3
     },
     {
-      "equipo": "Sporting de Gijón",
-      "escudo": "https://media.api-sports.io/football/teams/731.png",
-      "amarillas": 46,
+      "equipo": "AD Ceuta FC",
+      "escudo": "https://media.api-sports.io/football/teams/10139.png",
+      "amarillas": 47,
       "rojas": 3
     },
     {
@@ -245,7 +245,7 @@
     {
       "equipo": "Cádiz",
       "escudo": "https://media.api-sports.io/football/teams/724.png",
-      "amarillas": 46,
+      "amarillas": 49,
       "rojas": 0
     },
     {
@@ -279,16 +279,16 @@
       "rojas": 2
     },
     {
+      "equipo": "Almería",
+      "escudo": "https://media.api-sports.io/football/teams/723.png",
+      "amarillas": 33,
+      "rojas": 1
+    },
+    {
       "equipo": "Eibar",
       "escudo": "https://media.api-sports.io/football/teams/545.png",
       "amarillas": 30,
       "rojas": 2
-    },
-    {
-      "equipo": "Almería",
-      "escudo": "https://media.api-sports.io/football/teams/723.png",
-      "amarillas": 31,
-      "rojas": 1
     },
     {
       "equipo": "Granada CF",

@@ -4,15 +4,15 @@
   "goleadores": [],
   "tarjetas": [
     {
-      "equipo": "Real Zaragoza B",
-      "escudo": "https://media.api-sports.io/football/teams/9887.png",
+      "equipo": "Andorra CF",
+      "escudo": "https://media.api-sports.io/football/teams/17498.png",
       "amarillas": 1,
       "rojas": 1
     },
     {
-      "equipo": "Andorra CF",
-      "escudo": "https://media.api-sports.io/football/teams/17498.png",
-      "amarillas": 0,
+      "equipo": "Real Zaragoza B",
+      "escudo": "https://media.api-sports.io/football/teams/9887.png",
+      "amarillas": 1,
       "rojas": 1
     },
     {
