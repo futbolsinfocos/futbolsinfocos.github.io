@@ -8,7 +8,7 @@
       "escudo": "https://media.api-sports.io/football/teams/723.png",
       "goles": 9,
       "penaltis": 0,
-      "pj": 15
+      "pj": 16
     },
     {
       "jugador": "A. Marin",
@@ -32,7 +32,7 @@
       "escudo": "https://media.api-sports.io/football/teams/798.png",
       "goles": 7,
       "penaltis": 0,
-      "pj": 14
+      "pj": 15
     },
     {
       "jugador": "V. Vanat",
@@ -48,7 +48,7 @@
       "escudo": "https://media.api-sports.io/football/teams/713.png",
       "goles": 6,
       "penaltis": 0,
-      "pj": 15
+      "pj": 16
     },
     {
       "jugador": "Israel Suero",
@@ -56,7 +56,15 @@
       "escudo": "https://media.api-sports.io/football/teams/5254.png",
       "goles": 6,
       "penaltis": 0,
-      "pj": 10
+      "pj": 11
+    },
+    {
+      "jugador": "Jorge Pascual",
+      "equipo": "Granada CF",
+      "escudo": "https://media.api-sports.io/football/teams/715.png",
+      "goles": 6,
+      "penaltis": 0,
+      "pj": 14
     },
     {
       "jugador": "Antonio Cordero",
@@ -64,7 +72,7 @@
       "escudo": "https://media.api-sports.io/football/teams/724.png",
       "goles": 6,
       "penaltis": 1,
-      "pj": 15
+      "pj": 16
     },
     {
       "jugador": "T. Miyashiro",
@@ -99,14 +107,6 @@
       "pj": 13
     },
     {
-      "jugador": "Jorge Pascual",
-      "equipo": "Granada CF",
-      "escudo": "https://media.api-sports.io/football/teams/715.png",
-      "goles": 5,
-      "penaltis": 0,
-      "pj": 13
-    },
-    {
       "jugador": "Adrian Arnuncio",
       "equipo": "Valladolid",
       "escudo": "https://media.api-sports.io/football/teams/720.png",
@@ -128,7 +128,15 @@
       "escudo": "https://media.api-sports.io/football/teams/723.png",
       "goles": 5,
       "penaltis": 2,
-      "pj": 12
+      "pj": 13
+    },
+    {
+      "jugador": "Diego Bri",
+      "equipo": "Córdoba",
+      "escudo": "https://media.api-sports.io/football/teams/713.png",
+      "goles": 4,
+      "penaltis": 0,
+      "pj": 15
     },
     {
       "jugador": "Eder García",
@@ -136,7 +144,7 @@
       "escudo": "https://media.api-sports.io/football/teams/713.png",
       "goles": 4,
       "penaltis": 0,
-      "pj": 14
+      "pj": 15
     },
     {
       "jugador": "Álex Forés",
@@ -147,20 +155,12 @@
       "pj": 16
     },
     {
-      "jugador": "Jordi Escobar",
-      "equipo": "AD Ceuta FC",
-      "escudo": "https://media.api-sports.io/football/teams/10139.png",
-      "goles": 4,
-      "penaltis": 0,
-      "pj": 15
-    },
-    {
       "jugador": "Carlos Hernández",
       "equipo": "AD Ceuta FC",
       "escudo": "https://media.api-sports.io/football/teams/10139.png",
       "goles": 4,
       "penaltis": 0,
-      "pj": 15
+      "pj": 16
     }
   ],
   "tarjetas": [
@@ -207,6 +207,12 @@
       "rojas": 3
     },
     {
+      "equipo": "Oviedo",
+      "escudo": "https://media.api-sports.io/football/teams/718.png",
+      "amarillas": 53,
+      "rojas": 1
+    },
+    {
       "equipo": "Las Palmas",
       "escudo": "https://media.api-sports.io/football/teams/534.png",
       "amarillas": 45,
@@ -217,12 +223,6 @@
       "escudo": "https://media.api-sports.io/football/teams/9593.png",
       "amarillas": 48,
       "rojas": 2
-    },
-    {
-      "equipo": "Oviedo",
-      "escudo": "https://media.api-sports.io/football/teams/718.png",
-      "amarillas": 50,
-      "rojas": 1
     },
     {
       "equipo": "Girona",
@@ -297,5 +297,5 @@
       "rojas": 0
     }
   ],
-  "fecha": "2026-11-29"
+  "fecha": "2026-11-30"
 }

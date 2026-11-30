@@ -16,7 +16,7 @@
       "escudo": "https://media.api-sports.io/football/teams/228.png",
       "goles": 9,
       "penaltis": 2,
-      "pj": 11
+      "pj": 12
     },
     {
       "jugador": "G. Prestianni",
@@ -32,7 +32,31 @@
       "escudo": "https://media.api-sports.io/football/teams/212.png",
       "goles": 6,
       "penaltis": 0,
-      "pj": 11
+      "pj": 12
+    },
+    {
+      "jugador": "Gabri Veiga",
+      "equipo": "Oporto",
+      "escudo": "https://media.api-sports.io/football/teams/212.png",
+      "goles": 6,
+      "penaltis": 1,
+      "pj": 12
+    },
+    {
+      "jugador": "André Clóvis",
+      "equipo": "Academico Viseu",
+      "escudo": "https://media.api-sports.io/football/teams/238.png",
+      "goles": 5,
+      "penaltis": 0,
+      "pj": 12
+    },
+    {
+      "jugador": "L. Antonetti",
+      "equipo": "Estrela",
+      "escudo": "https://media.api-sports.io/football/teams/15130.png",
+      "goles": 5,
+      "penaltis": 0,
+      "pj": 12
     },
     {
       "jugador": "Pau Victor",
@@ -43,36 +67,12 @@
       "pj": 11
     },
     {
-      "jugador": "André Clóvis",
-      "equipo": "Academico Viseu",
-      "escudo": "https://media.api-sports.io/football/teams/238.png",
-      "goles": 5,
-      "penaltis": 0,
-      "pj": 11
-    },
-    {
-      "jugador": "L. Antonetti",
-      "equipo": "Estrela",
-      "escudo": "https://media.api-sports.io/football/teams/15130.png",
-      "goles": 5,
-      "penaltis": 0,
-      "pj": 11
-    },
-    {
       "jugador": "Barbero",
       "equipo": "Arouca",
       "escudo": "https://media.api-sports.io/football/teams/240.png",
       "goles": 5,
       "penaltis": 0,
-      "pj": 11
-    },
-    {
-      "jugador": "Gabri Veiga",
-      "equipo": "Oporto",
-      "escudo": "https://media.api-sports.io/football/teams/212.png",
-      "goles": 5,
-      "penaltis": 1,
-      "pj": 11
+      "pj": 12
     },
     {
       "jugador": "Gonçalo Paciência",
@@ -80,7 +80,7 @@
       "escudo": "https://media.api-sports.io/football/teams/227.png",
       "goles": 5,
       "penaltis": 1,
-      "pj": 9
+      "pj": 10
     },
     {
       "jugador": "G. Koutsias",
@@ -96,7 +96,15 @@
       "escudo": "https://media.api-sports.io/football/teams/15130.png",
       "goles": 4,
       "penaltis": 0,
-      "pj": 11
+      "pj": 12
+    },
+    {
+      "jugador": "D. Camara",
+      "equipo": "Alverca",
+      "escudo": "https://media.api-sports.io/football/teams/4724.png",
+      "goles": 4,
+      "penaltis": 0,
+      "pj": 8
     },
     {
       "jugador": "André Silva",
@@ -104,7 +112,7 @@
       "escudo": "https://media.api-sports.io/football/teams/212.png",
       "goles": 4,
       "penaltis": 1,
-      "pj": 11
+      "pj": 12
     },
     {
       "jugador": "I. Stoica",
@@ -112,6 +120,30 @@
       "escudo": "https://media.api-sports.io/football/teams/15130.png",
       "goles": 4,
       "penaltis": 1,
+      "pj": 12
+    },
+    {
+      "jugador": "Héctor Hernández",
+      "equipo": "GIL Vicente",
+      "escudo": "https://media.api-sports.io/football/teams/762.png",
+      "goles": 4,
+      "penaltis": 1,
+      "pj": 8
+    },
+    {
+      "jugador": "Walace",
+      "equipo": "GIL Vicente",
+      "escudo": "https://media.api-sports.io/football/teams/762.png",
+      "goles": 4,
+      "penaltis": 1,
+      "pj": 6
+    },
+    {
+      "jugador": "Murilo",
+      "equipo": "GIL Vicente",
+      "escudo": "https://media.api-sports.io/football/teams/762.png",
+      "goles": 3,
+      "penaltis": 0,
       "pj": 11
     },
     {
@@ -120,39 +152,7 @@
       "escudo": "https://media.api-sports.io/football/teams/238.png",
       "goles": 3,
       "penaltis": 0,
-      "pj": 11
-    },
-    {
-      "jugador": "Flávio Gonçalves",
-      "equipo": "Sporting de Portugal",
-      "escudo": "https://media.api-sports.io/football/teams/228.png",
-      "goles": 3,
-      "penaltis": 0,
-      "pj": 10
-    },
-    {
-      "jugador": "N. John",
-      "equipo": "Moreirense",
-      "escudo": "https://media.api-sports.io/football/teams/215.png",
-      "goles": 3,
-      "penaltis": 0,
-      "pj": 11
-    },
-    {
-      "jugador": "João Guilherme",
-      "equipo": "Academico Viseu",
-      "escudo": "https://media.api-sports.io/football/teams/238.png",
-      "goles": 3,
-      "penaltis": 0,
-      "pj": 11
-    },
-    {
-      "jugador": "Vivaldo Semedo",
-      "equipo": "Alverca",
-      "escudo": "https://media.api-sports.io/football/teams/4724.png",
-      "goles": 3,
-      "penaltis": 0,
-      "pj": 10
+      "pj": 12
     },
     {
       "jugador": "Victor Mow Froholdt",
@@ -160,45 +160,57 @@
       "escudo": "https://media.api-sports.io/football/teams/212.png",
       "goles": 3,
       "penaltis": 0,
-      "pj": 10
+      "pj": 11
     }
   ],
   "tarjetas": [
     {
       "equipo": "Santa Clara",
       "escudo": "https://media.api-sports.io/football/teams/227.png",
-      "amarillas": 34,
+      "amarillas": 37,
       "rojas": 3
     },
     {
       "equipo": "Arouca",
       "escudo": "https://media.api-sports.io/football/teams/240.png",
-      "amarillas": 31,
+      "amarillas": 35,
       "rojas": 2
+    },
+    {
+      "equipo": "Vitória SC",
+      "escudo": "https://media.api-sports.io/football/teams/224.png",
+      "amarillas": 35,
+      "rojas": 1
     },
     {
       "equipo": "Alverca",
       "escudo": "https://media.api-sports.io/football/teams/4724.png",
-      "amarillas": 26,
+      "amarillas": 28,
+      "rojas": 3
+    },
+    {
+      "equipo": "Rio Ave",
+      "escudo": "https://media.api-sports.io/football/teams/226.png",
+      "amarillas": 27,
       "rojas": 3
     },
     {
       "equipo": "Academico Viseu",
       "escudo": "https://media.api-sports.io/football/teams/238.png",
-      "amarillas": 32,
+      "amarillas": 35,
       "rojas": 0
     },
     {
-      "equipo": "Vitória SC",
-      "escudo": "https://media.api-sports.io/football/teams/224.png",
-      "amarillas": 29,
+      "equipo": "Estrela",
+      "escudo": "https://media.api-sports.io/football/teams/15130.png",
+      "amarillas": 28,
       "rojas": 1
     },
     {
-      "equipo": "Rio Ave",
-      "escudo": "https://media.api-sports.io/football/teams/226.png",
-      "amarillas": 22,
-      "rojas": 3
+      "equipo": "GIL Vicente",
+      "escudo": "https://media.api-sports.io/football/teams/762.png",
+      "amarillas": 25,
+      "rojas": 2
     },
     {
       "equipo": "Benfica",
@@ -213,6 +225,12 @@
       "rojas": 2
     },
     {
+      "equipo": "Maritimo",
+      "escudo": "https://media.api-sports.io/football/teams/214.png",
+      "amarillas": 24,
+      "rojas": 2
+    },
+    {
       "equipo": "Casa Pia",
       "escudo": "https://media.api-sports.io/football/teams/4716.png",
       "amarillas": 23,
@@ -221,25 +239,25 @@
     {
       "equipo": "Estoril",
       "escudo": "https://media.api-sports.io/football/teams/230.png",
-      "amarillas": 22,
-      "rojas": 2
-    },
-    {
-      "equipo": "Sporting de Portugal",
-      "escudo": "https://media.api-sports.io/football/teams/228.png",
       "amarillas": 23,
-      "rojas": 1
-    },
-    {
-      "equipo": "GIL Vicente",
-      "escudo": "https://media.api-sports.io/football/teams/762.png",
-      "amarillas": 22,
-      "rojas": 1
+      "rojas": 2
     },
     {
       "equipo": "Moreirense",
       "escudo": "https://media.api-sports.io/football/teams/215.png",
-      "amarillas": 22,
+      "amarillas": 25,
+      "rojas": 1
+    },
+    {
+      "equipo": "Sporting de Portugal",
+      "escudo": "https://media.api-sports.io/football/teams/228.png",
+      "amarillas": 24,
+      "rojas": 1
+    },
+    {
+      "equipo": "Nacional",
+      "escudo": "https://media.api-sports.io/football/teams/225.png",
+      "amarillas": 23,
       "rojas": 1
     },
     {
@@ -249,29 +267,11 @@
       "rojas": 0
     },
     {
-      "equipo": "Estrela",
-      "escudo": "https://media.api-sports.io/football/teams/15130.png",
-      "amarillas": 24,
-      "rojas": 0
-    },
-    {
-      "equipo": "Nacional",
-      "escudo": "https://media.api-sports.io/football/teams/225.png",
-      "amarillas": 18,
-      "rojas": 1
-    },
-    {
-      "equipo": "Maritimo",
-      "escudo": "https://media.api-sports.io/football/teams/214.png",
-      "amarillas": 20,
-      "rojas": 0
-    },
-    {
       "equipo": "Oporto",
       "escudo": "https://media.api-sports.io/football/teams/212.png",
-      "amarillas": 14,
+      "amarillas": 16,
       "rojas": 0
     }
   ],
-  "fecha": "2026-11-27"
+  "fecha": "2026-11-30"
 }

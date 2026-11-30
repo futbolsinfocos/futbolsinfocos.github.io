@@ -6,9 +6,9 @@
       "jugador": "D. Malen",
       "equipo": "AS Roma",
       "escudo": "https://media.api-sports.io/football/teams/497.png",
-      "goles": 12,
+      "goles": 13,
       "penaltis": 0,
-      "pj": 11
+      "pj": 12
     },
     {
       "jugador": "Gustavo Varela",
@@ -16,7 +16,7 @@
       "escudo": "https://media.api-sports.io/football/teams/1579.png",
       "goles": 11,
       "penaltis": 3,
-      "pj": 11
+      "pj": 12
     },
     {
       "jugador": "M. Thuram",
@@ -41,6 +41,14 @@
       "goles": 7,
       "penaltis": 0,
       "pj": 12
+    },
+    {
+      "jugador": "T. Douvikas",
+      "equipo": "Como",
+      "escudo": "https://media.api-sports.io/football/teams/895.png",
+      "goles": 7,
+      "penaltis": 0,
+      "pj": 13
     },
     {
       "jugador": "T. Noslin",
@@ -83,12 +91,28 @@
       "pj": 10
     },
     {
+      "jugador": "M. Soulé",
+      "equipo": "AS Roma",
+      "escudo": "https://media.api-sports.io/football/teams/497.png",
+      "goles": 5,
+      "penaltis": 0,
+      "pj": 13
+    },
+    {
       "jugador": "G. Isaksen",
       "equipo": "Lazio",
       "escudo": "https://media.api-sports.io/football/teams/487.png",
       "goles": 5,
       "penaltis": 0,
       "pj": 13
+    },
+    {
+      "jugador": "Rodrigo Mora",
+      "equipo": "AS Roma",
+      "escudo": "https://media.api-sports.io/football/teams/497.png",
+      "goles": 5,
+      "penaltis": 0,
+      "pj": 11
     },
     {
       "jugador": "C. Pulišić",
@@ -115,28 +139,12 @@
       "pj": 13
     },
     {
-      "jugador": "T. Douvikas",
-      "equipo": "Como",
-      "escudo": "https://media.api-sports.io/football/teams/895.png",
-      "goles": 5,
-      "penaltis": 0,
-      "pj": 12
-    },
-    {
       "jugador": "C. Adams",
       "equipo": "Torino",
       "escudo": "https://media.api-sports.io/football/teams/503.png",
       "goles": 5,
       "penaltis": 0,
       "pj": 11
-    },
-    {
-      "jugador": "Rodrigo Mora",
-      "equipo": "AS Roma",
-      "escudo": "https://media.api-sports.io/football/teams/497.png",
-      "goles": 5,
-      "penaltis": 0,
-      "pj": 10
     },
     {
       "jugador": "G. Calò",
@@ -153,21 +161,13 @@
       "goles": 5,
       "penaltis": 1,
       "pj": 12
-    },
-    {
-      "jugador": "Diego Moreira",
-      "equipo": "Milan",
-      "escudo": "https://media.api-sports.io/football/teams/489.png",
-      "goles": 4,
-      "penaltis": 0,
-      "pj": 8
     }
   ],
   "tarjetas": [
     {
       "equipo": "Monza",
       "escudo": "https://media.api-sports.io/football/teams/1579.png",
-      "amarillas": 23,
+      "amarillas": 24,
       "rojas": 2
     },
     {
@@ -179,6 +179,12 @@
     {
       "equipo": "Bologna",
       "escudo": "https://media.api-sports.io/football/teams/500.png",
+      "amarillas": 27,
+      "rojas": 0
+    },
+    {
+      "equipo": "Fiorentina",
+      "escudo": "https://media.api-sports.io/football/teams/502.png",
       "amarillas": 27,
       "rojas": 0
     },
@@ -201,12 +207,6 @@
       "rojas": 2
     },
     {
-      "equipo": "Fiorentina",
-      "escudo": "https://media.api-sports.io/football/teams/502.png",
-      "amarillas": 25,
-      "rojas": 0
-    },
-    {
       "equipo": "Frosinone",
       "escudo": "https://media.api-sports.io/football/teams/512.png",
       "amarillas": 25,
@@ -219,46 +219,46 @@
       "rojas": 1
     },
     {
-      "equipo": "Milan",
-      "escudo": "https://media.api-sports.io/football/teams/489.png",
-      "amarillas": 22,
-      "rojas": 0
-    },
-    {
       "equipo": "AS Roma",
       "escudo": "https://media.api-sports.io/football/teams/497.png",
-      "amarillas": 18,
+      "amarillas": 20,
       "rojas": 1
     },
     {
-      "equipo": "Udinese",
-      "escudo": "https://media.api-sports.io/football/teams/494.png",
-      "amarillas": 21,
+      "equipo": "Milan",
+      "escudo": "https://media.api-sports.io/football/teams/489.png",
+      "amarillas": 23,
       "rojas": 0
-    },
-    {
-      "equipo": "Nápoles",
-      "escudo": "https://media.api-sports.io/football/teams/492.png",
-      "amarillas": 14,
-      "rojas": 2
-    },
-    {
-      "equipo": "Atalanta",
-      "escudo": "https://media.api-sports.io/football/teams/499.png",
-      "amarillas": 13,
-      "rojas": 2
     },
     {
       "equipo": "Juventus",
       "escudo": "https://media.api-sports.io/football/teams/496.png",
       "amarillas": 16,
-      "rojas": 1
+      "rojas": 2
+    },
+    {
+      "equipo": "Udinese",
+      "escudo": "https://media.api-sports.io/football/teams/494.png",
+      "amarillas": 22,
+      "rojas": 0
+    },
+    {
+      "equipo": "Nápoles",
+      "escudo": "https://media.api-sports.io/football/teams/492.png",
+      "amarillas": 15,
+      "rojas": 2
     },
     {
       "equipo": "Sassuolo",
       "escudo": "https://media.api-sports.io/football/teams/488.png",
-      "amarillas": 16,
+      "amarillas": 18,
       "rojas": 1
+    },
+    {
+      "equipo": "Atalanta",
+      "escudo": "https://media.api-sports.io/football/teams/499.png",
+      "amarillas": 14,
+      "rojas": 2
     },
     {
       "equipo": "Inter de Milán",
@@ -273,17 +273,17 @@
       "rojas": 0
     },
     {
+      "equipo": "Como",
+      "escudo": "https://media.api-sports.io/football/teams/895.png",
+      "amarillas": 14,
+      "rojas": 0
+    },
+    {
       "equipo": "Torino",
       "escudo": "https://media.api-sports.io/football/teams/503.png",
       "amarillas": 13,
       "rojas": 0
-    },
-    {
-      "equipo": "Como",
-      "escudo": "https://media.api-sports.io/football/teams/895.png",
-      "amarillas": 12,
-      "rojas": 0
     }
   ],
-  "fecha": "2026-11-29"
+  "fecha": "2026-11-30"
 }

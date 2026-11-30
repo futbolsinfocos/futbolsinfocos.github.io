@@ -6,33 +6,33 @@
       "jugador": "Raphinha",
       "equipo": "Barcelona",
       "escudo": "https://media.api-sports.io/football/teams/529.png",
-      "goles": 15,
+      "goles": 18,
       "penaltis": 3,
-      "pj": 12
+      "pj": 13
     },
     {
       "jugador": "Kylian Mbappé",
       "equipo": "Real Madrid",
       "escudo": "https://media.api-sports.io/football/teams/541.png",
-      "goles": 13,
+      "goles": 14,
       "penaltis": 3,
-      "pj": 13
+      "pj": 14
     },
     {
       "jugador": "M. Zabiri",
       "equipo": "Racing de Santander",
       "escudo": "https://media.api-sports.io/football/teams/4665.png",
-      "goles": 11,
+      "goles": 12,
       "penaltis": 0,
-      "pj": 13
+      "pj": 14
     },
     {
       "jugador": "Lamine Yamal",
       "equipo": "Barcelona",
       "escudo": "https://media.api-sports.io/football/teams/529.png",
-      "goles": 10,
+      "goles": 11,
       "penaltis": 1,
-      "pj": 13
+      "pj": 14
     },
     {
       "jugador": "A. Budimir",
@@ -40,7 +40,7 @@
       "escudo": "https://media.api-sports.io/football/teams/727.png",
       "goles": 9,
       "penaltis": 4,
-      "pj": 13
+      "pj": 14
     },
     {
       "jugador": "Fermín",
@@ -56,7 +56,15 @@
       "escudo": "https://media.api-sports.io/football/teams/728.png",
       "goles": 7,
       "penaltis": 0,
-      "pj": 13
+      "pj": 14
+    },
+    {
+      "jugador": "Adrián Niño Heredia",
+      "equipo": "Málaga",
+      "escudo": "https://media.api-sports.io/football/teams/535.png",
+      "goles": 7,
+      "penaltis": 0,
+      "pj": 10
     },
     {
       "jugador": "Roberto Fernández",
@@ -72,7 +80,15 @@
       "escudo": "https://media.api-sports.io/football/teams/530.png",
       "goles": 6,
       "penaltis": 0,
-      "pj": 13
+      "pj": 14
+    },
+    {
+      "jugador": "P. Aubameyang",
+      "equipo": "Deportivo de La Coruña",
+      "escudo": "https://media.api-sports.io/football/teams/544.png",
+      "goles": 6,
+      "penaltis": 0,
+      "pj": 11
     },
     {
       "jugador": "L. Boyé",
@@ -88,6 +104,14 @@
       "escudo": "https://media.api-sports.io/football/teams/797.png",
       "goles": 6,
       "penaltis": 1,
+      "pj": 14
+    },
+    {
+      "jugador": "Álex Grimaldo",
+      "equipo": "Atlético de Madrid",
+      "escudo": "https://media.api-sports.io/football/teams/530.png",
+      "goles": 6,
+      "penaltis": 4,
       "pj": 13
     },
     {
@@ -96,15 +120,7 @@
       "escudo": "https://media.api-sports.io/football/teams/541.png",
       "goles": 5,
       "penaltis": 0,
-      "pj": 13
-    },
-    {
-      "jugador": "P. Aubameyang",
-      "equipo": "Deportivo de La Coruña",
-      "escudo": "https://media.api-sports.io/football/teams/544.png",
-      "goles": 5,
-      "penaltis": 0,
-      "pj": 10
+      "pj": 14
     },
     {
       "jugador": "Brugui",
@@ -112,23 +128,31 @@
       "escudo": "https://media.api-sports.io/football/teams/539.png",
       "goles": 5,
       "penaltis": 0,
-      "pj": 12
+      "pj": 13
     },
     {
-      "jugador": "Adrián Niño Heredia",
-      "equipo": "Málaga",
-      "escudo": "https://media.api-sports.io/football/teams/535.png",
+      "jugador": "L. Sučić",
+      "equipo": "Real Sociedad",
+      "escudo": "https://media.api-sports.io/football/teams/548.png",
       "goles": 5,
       "penaltis": 0,
-      "pj": 9
+      "pj": 13
     },
     {
-      "jugador": "Álex Grimaldo",
-      "equipo": "Atlético de Madrid",
-      "escudo": "https://media.api-sports.io/football/teams/530.png",
+      "jugador": "Álex Berenguer",
+      "equipo": "Athletic Club",
+      "escudo": "https://media.api-sports.io/football/teams/531.png",
       "goles": 5,
-      "penaltis": 3,
-      "pj": 12
+      "penaltis": 2,
+      "pj": 14
+    },
+    {
+      "jugador": "G. Mikautadze",
+      "equipo": "Villarreal",
+      "escudo": "https://media.api-sports.io/football/teams/533.png",
+      "goles": 5,
+      "penaltis": 2,
+      "pj": 14
     },
     {
       "jugador": "M. Díaz",
@@ -136,31 +160,7 @@
       "escudo": "https://media.api-sports.io/football/teams/542.png",
       "goles": 4,
       "penaltis": 0,
-      "pj": 13
-    },
-    {
-      "jugador": "G. Simeone",
-      "equipo": "Atlético de Madrid",
-      "escudo": "https://media.api-sports.io/football/teams/530.png",
-      "goles": 4,
-      "penaltis": 0,
-      "pj": 13
-    },
-    {
-      "jugador": "L. Sučić",
-      "equipo": "Real Sociedad",
-      "escudo": "https://media.api-sports.io/football/teams/548.png",
-      "goles": 4,
-      "penaltis": 0,
-      "pj": 12
-    },
-    {
-      "jugador": "O. Óskarsson",
-      "equipo": "Real Sociedad",
-      "escudo": "https://media.api-sports.io/football/teams/548.png",
-      "goles": 4,
-      "penaltis": 0,
-      "pj": 11
+      "pj": 14
     }
   ],
   "tarjetas": [
@@ -173,8 +173,14 @@
     {
       "equipo": "Sevilla",
       "escudo": "https://media.api-sports.io/football/teams/536.png",
-      "amarillas": 39,
+      "amarillas": 43,
       "rojas": 4
+    },
+    {
+      "equipo": "Valencia",
+      "escudo": "https://media.api-sports.io/football/teams/532.png",
+      "amarillas": 37,
+      "rojas": 2
     },
     {
       "equipo": "Espanyol",
@@ -185,105 +191,99 @@
     {
       "equipo": "Osasuna",
       "escudo": "https://media.api-sports.io/football/teams/727.png",
-      "amarillas": 36,
+      "amarillas": 38,
       "rojas": 1
     },
     {
-      "equipo": "Valencia",
-      "escudo": "https://media.api-sports.io/football/teams/532.png",
-      "amarillas": 33,
+      "equipo": "Villarreal",
+      "escudo": "https://media.api-sports.io/football/teams/533.png",
+      "amarillas": 35,
       "rojas": 2
     },
     {
       "equipo": "Deportivo de La Coruña",
       "escudo": "https://media.api-sports.io/football/teams/544.png",
-      "amarillas": 29,
+      "amarillas": 31,
       "rojas": 3
     },
     {
       "equipo": "Elche",
       "escudo": "https://media.api-sports.io/football/teams/797.png",
-      "amarillas": 34,
-      "rojas": 1
-    },
-    {
-      "equipo": "Real Sociedad",
-      "escudo": "https://media.api-sports.io/football/teams/548.png",
-      "amarillas": 28,
-      "rojas": 3
-    },
-    {
-      "equipo": "Racing de Santander",
-      "escudo": "https://media.api-sports.io/football/teams/4665.png",
-      "amarillas": 33,
-      "rojas": 1
-    },
-    {
-      "equipo": "Rayo Vallecano",
-      "escudo": "https://media.api-sports.io/football/teams/728.png",
-      "amarillas": 29,
-      "rojas": 2
-    },
-    {
-      "equipo": "Villarreal",
-      "escudo": "https://media.api-sports.io/football/teams/533.png",
-      "amarillas": 29,
-      "rojas": 2
-    },
-    {
-      "equipo": "Málaga",
-      "escudo": "https://media.api-sports.io/football/teams/535.png",
-      "amarillas": 31,
-      "rojas": 1
-    },
-    {
-      "equipo": "Atlético de Madrid",
-      "escudo": "https://media.api-sports.io/football/teams/530.png",
-      "amarillas": 30,
+      "amarillas": 37,
       "rojas": 1
     },
     {
       "equipo": "Real Madrid",
       "escudo": "https://media.api-sports.io/football/teams/541.png",
-      "amarillas": 26,
+      "amarillas": 30,
+      "rojas": 3
+    },
+    {
+      "equipo": "Racing de Santander",
+      "escudo": "https://media.api-sports.io/football/teams/4665.png",
+      "amarillas": 35,
+      "rojas": 1
+    },
+    {
+      "equipo": "Real Sociedad",
+      "escudo": "https://media.api-sports.io/football/teams/548.png",
+      "amarillas": 29,
+      "rojas": 3
+    },
+    {
+      "equipo": "Rayo Vallecano",
+      "escudo": "https://media.api-sports.io/football/teams/728.png",
+      "amarillas": 31,
       "rojas": 2
+    },
+    {
+      "equipo": "Atlético de Madrid",
+      "escudo": "https://media.api-sports.io/football/teams/530.png",
+      "amarillas": 33,
+      "rojas": 1
+    },
+    {
+      "equipo": "Málaga",
+      "escudo": "https://media.api-sports.io/football/teams/535.png",
+      "amarillas": 32,
+      "rojas": 1
     },
     {
       "equipo": "Alavés",
       "escudo": "https://media.api-sports.io/football/teams/542.png",
-      "amarillas": 27,
+      "amarillas": 30,
       "rojas": 1
     },
     {
       "equipo": "Athletic Club",
       "escudo": "https://media.api-sports.io/football/teams/531.png",
-      "amarillas": 24,
+      "amarillas": 27,
       "rojas": 2
     },
     {
       "equipo": "Real Betis",
       "escudo": "https://media.api-sports.io/football/teams/543.png",
-      "amarillas": 22,
+      "amarillas": 26,
       "rojas": 1
     },
     {
       "equipo": "Barcelona",
       "escudo": "https://media.api-sports.io/football/teams/529.png",
-      "amarillas": 21,
-      "rojas": 1
-    },
-    {
-      "equipo": "Celta de Vigo",
-      "escudo": "https://media.api-sports.io/football/teams/538.png",
-      "amarillas": 21,
+      "amarillas": 23,
       "rojas": 1
     },
     {
       "equipo": "Levante",
       "escudo": "https://media.api-sports.io/football/teams/539.png",
-      "amarillas": 24,
+      "amarillas": 26,
       "rojas": 0
+    },
+    {
+      "equipo": "Celta de Vigo",
+      "escudo": "https://media.api-sports.io/football/teams/538.png",
+      "amarillas": 22,
+      "rojas": 1
     }
   ],
-  "fecha": "2026-11-27"
+  "fecha": "2026-11-30"
 }
