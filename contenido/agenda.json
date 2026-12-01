@@ -1,98 +1,4 @@
 {
-  "2026-11-30": [
-    {
-      "etiqueta": "LaLiga EA Sports",
-      "competicion": "LaLiga EA Sports",
-      "grupo": "espana",
-      "prioridad": 3,
-      "partidos": [
-        {
-          "id": 1570467,
-          "fecha": "2026-11-30T21:00:00+01:00",
-          "estadio": "RCDE Stadium",
-          "jornada": "Regular Season - 14",
-          "local": "Espanyol",
-          "visitante": "Getafe",
-          "goles_local": null,
-          "goles_visitante": null
-        }
-      ]
-    },
-    {
-      "etiqueta": "LaLiga Hypermotion",
-      "competicion": "LaLiga Hypermotion",
-      "grupo": "espana",
-      "prioridad": 3,
-      "partidos": [
-        {
-          "id": 1570045,
-          "fecha": "2026-11-30T20:30:00+01:00",
-          "estadio": "Nuevo Carlos Tartiere",
-          "jornada": "Regular Season - 16",
-          "local": "Oviedo",
-          "visitante": "Celta de Vigo B",
-          "goles_local": null,
-          "goles_visitante": null
-        }
-      ]
-    },
-    {
-      "etiqueta": "Liga Portugal",
-      "competicion": "Liga Portugal",
-      "grupo": "internacional",
-      "prioridad": 3,
-      "partidos": [
-        {
-          "id": 1575547,
-          "fecha": "2026-11-30T21:15:00+01:00",
-          "estadio": "Estádio da Luz",
-          "jornada": "Regular Season - 12",
-          "local": "Benfica",
-          "visitante": "Famalicao",
-          "goles_local": null,
-          "goles_visitante": null
-        },
-        {
-          "id": 1575548,
-          "fecha": "2026-11-30T21:15:00+01:00",
-          "estadio": "Estadio Municipal de Rio Maior",
-          "jornada": "Regular Season - 12",
-          "local": "Casa Pia",
-          "visitante": "SC Braga",
-          "goles_local": null,
-          "goles_visitante": null
-        }
-      ]
-    },
-    {
-      "etiqueta": "Serie A",
-      "competicion": "Serie A",
-      "grupo": "internacional",
-      "prioridad": 3,
-      "partidos": [
-        {
-          "id": 1550212,
-          "fecha": "2026-11-30T18:30:00+01:00",
-          "estadio": "Stadio Via del Mare",
-          "jornada": "Regular Season - 13",
-          "local": "Lecce",
-          "visitante": "Atalanta",
-          "goles_local": null,
-          "goles_visitante": null
-        },
-        {
-          "id": 1550208,
-          "fecha": "2026-11-30T20:45:00+01:00",
-          "estadio": "Unipol Domus",
-          "jornada": "Regular Season - 13",
-          "local": "Cagliari",
-          "visitante": "Milan",
-          "goles_local": null,
-          "goles_visitante": null
-        }
-      ]
-    }
-  ],
   "2026-12-01": [
     {
       "etiqueta": "Copa del Rey",
@@ -215,6 +121,288 @@
           "jornada": "Regular Season - 13",
           "local": "Coventry",
           "visitante": "Ipswich",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    }
+  ],
+  "2026-12-02": [
+    {
+      "etiqueta": "Tercera Federación · Grupo 12",
+      "competicion": "Tercera Federación",
+      "grupo": "espana",
+      "prioridad": 2,
+      "partidos": [
+        {
+          "id": 1616155,
+          "fecha": "2026-12-02T19:15:00+01:00",
+          "estadio": null,
+          "jornada": "Group 12 - 10",
+          "local": "Tenerife C",
+          "visitante": "Los Llanos",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "Tercera Federación · Grupo 15",
+      "competicion": "Tercera Federación",
+      "grupo": "espana",
+      "prioridad": 2,
+      "partidos": [
+        {
+          "id": 1617110,
+          "fecha": "2026-12-02T20:15:00+01:00",
+          "estadio": null,
+          "jornada": "Group 15 - 14",
+          "local": "Valle Egüés",
+          "visitante": "Beti Kozkor",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "Copa del Rey",
+      "competicion": "Copa del Rey",
+      "grupo": "espana",
+      "prioridad": 3,
+      "partidos": [
+        {
+          "id": 1651665,
+          "fecha": "2026-12-02T18:30:00+01:00",
+          "estadio": "Estadio Municipal Alfonso Murube",
+          "jornada": "Round of 64",
+          "local": "AD Ceuta FC",
+          "visitante": "Cádiz",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1651674,
+          "fecha": "2026-12-02T19:00:00+01:00",
+          "estadio": null,
+          "jornada": "Round of 64",
+          "local": "Portugalete",
+          "visitante": "Deportivo de La Coruña",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1651679,
+          "fecha": "2026-12-02T19:00:00+01:00",
+          "estadio": null,
+          "jornada": "Round of 64",
+          "local": "Sant Andreu",
+          "visitante": "Eibar",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1651657,
+          "fecha": "2026-12-02T20:00:00+01:00",
+          "estadio": null,
+          "jornada": "Round of 64",
+          "local": "Almería",
+          "visitante": "Granada CF",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1651666,
+          "fecha": "2026-12-02T20:00:00+01:00",
+          "estadio": null,
+          "jornada": "Round of 64",
+          "local": "Cultural Leonesa",
+          "visitante": "Castellón",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1651667,
+          "fecha": "2026-12-02T20:00:00+01:00",
+          "estadio": "Estadio Nuevo Pepico Amat",
+          "jornada": "Round of 64",
+          "local": "Eldense",
+          "visitante": "Tenerife",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1651671,
+          "fecha": "2026-12-02T20:00:00+01:00",
+          "estadio": "Estadio Municipal de Anduva",
+          "jornada": "Round of 64",
+          "local": "Mirandés",
+          "visitante": "Leganés",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1651678,
+          "fecha": "2026-12-02T20:00:00+01:00",
+          "estadio": "Estadi de la Nova Creu Alta",
+          "jornada": "Round of 64",
+          "local": "Sabadell",
+          "visitante": "Sporting de Gijón",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1651682,
+          "fecha": "2026-12-02T20:00:00+01:00",
+          "estadio": "Estadio Ruta de la Plata",
+          "jornada": "Round of 64",
+          "local": "Zamora",
+          "visitante": "Valladolid",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1651660,
+          "fecha": "2026-12-02T21:00:00+01:00",
+          "estadio": null,
+          "jornada": "Round of 64",
+          "local": "Arosa",
+          "visitante": "Celta de Vigo",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1651675,
+          "fecha": "2026-12-02T21:00:00+01:00",
+          "estadio": "Estadio Cerro del Espino",
+          "jornada": "Round of 64",
+          "local": "Rayo Majadahonda",
+          "visitante": "Mallorca",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1651680,
+          "fecha": "2026-12-02T21:00:00+01:00",
+          "estadio": "Estadio Las Llanas",
+          "jornada": "Round of 64",
+          "local": "Sestao River",
+          "visitante": "Villarreal",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "LaLiga EA Sports",
+      "competicion": "LaLiga EA Sports",
+      "grupo": "espana",
+      "prioridad": 3,
+      "partidos": [
+        {
+          "id": 1570561,
+          "fecha": "2026-12-02T19:00:00+01:00",
+          "estadio": "Anoeta",
+          "jornada": "Regular Season - 23",
+          "local": "Real Sociedad",
+          "visitante": "Real Madrid",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1570555,
+          "fecha": "2026-12-02T21:30:00+01:00",
+          "estadio": "Camp Nou",
+          "jornada": "Regular Season - 23",
+          "local": "Barcelona",
+          "visitante": "Atlético de Madrid",
+          "goles_local": null,
+          "goles_visitante": null
+        }
+      ]
+    },
+    {
+      "etiqueta": "Premier League",
+      "competicion": "Premier League",
+      "grupo": "internacional",
+      "prioridad": 3,
+      "partidos": [
+        {
+          "id": 1557490,
+          "fecha": "2026-12-02T20:30:00+01:00",
+          "estadio": "Stamford Bridge",
+          "jornada": "Regular Season - 13",
+          "local": "Chelsea",
+          "visitante": "Crystal Palace",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1557492,
+          "fecha": "2026-12-02T20:30:00+01:00",
+          "estadio": "MKM Stadium",
+          "jornada": "Regular Season - 13",
+          "local": "Hull City",
+          "visitante": "Nottingham Forest",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1557493,
+          "fecha": "2026-12-02T20:30:00+01:00",
+          "estadio": "Anfield",
+          "jornada": "Regular Season - 13",
+          "local": "Liverpool",
+          "visitante": "Sunderland",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1557494,
+          "fecha": "2026-12-02T20:30:00+01:00",
+          "estadio": "Etihad Stadium",
+          "jornada": "Regular Season - 13",
+          "local": "Manchester City",
+          "visitante": "Leeds",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1557487,
+          "fecha": "2026-12-02T21:15:00+01:00",
+          "estadio": "Villa Park",
+          "jornada": "Regular Season - 13",
+          "local": "Aston Villa",
+          "visitante": "Everton",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1557488,
+          "fecha": "2026-12-02T21:15:00+01:00",
+          "estadio": "Vitality Stadium",
+          "jornada": "Regular Season - 13",
+          "local": "Bournemouth",
+          "visitante": "Brighton",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1557489,
+          "fecha": "2026-12-02T21:15:00+01:00",
+          "estadio": "Gtech Community Stadium",
+          "jornada": "Regular Season - 13",
+          "local": "Brentford",
+          "visitante": "Arsenal",
+          "goles_local": null,
+          "goles_visitante": null
+        },
+        {
+          "id": 1557495,
+          "fecha": "2026-12-02T21:15:00+01:00",
+          "estadio": "St James' Park",
+          "jornada": "Regular Season - 13",
+          "local": "Newcastle",
+          "visitante": "Manchester United",
           "goles_local": null,
           "goles_visitante": null
         }

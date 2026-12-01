@@ -201,6 +201,18 @@
       "rojas": 0
     },
     {
+      "equipo": "Casa Pia",
+      "escudo": "https://media.api-sports.io/football/teams/4716.png",
+      "amarillas": 25,
+      "rojas": 3
+    },
+    {
+      "equipo": "Famalicao",
+      "escudo": "https://media.api-sports.io/football/teams/242.png",
+      "amarillas": 26,
+      "rojas": 2
+    },
+    {
       "equipo": "Estrela",
       "escudo": "https://media.api-sports.io/football/teams/15130.png",
       "amarillas": 28,
@@ -219,21 +231,9 @@
       "rojas": 2
     },
     {
-      "equipo": "Famalicao",
-      "escudo": "https://media.api-sports.io/football/teams/242.png",
-      "amarillas": 24,
-      "rojas": 2
-    },
-    {
       "equipo": "Maritimo",
       "escudo": "https://media.api-sports.io/football/teams/214.png",
       "amarillas": 24,
-      "rojas": 2
-    },
-    {
-      "equipo": "Casa Pia",
-      "escudo": "https://media.api-sports.io/football/teams/4716.png",
-      "amarillas": 23,
       "rojas": 2
     },
     {
@@ -241,6 +241,12 @@
       "escudo": "https://media.api-sports.io/football/teams/230.png",
       "amarillas": 23,
       "rojas": 2
+    },
+    {
+      "equipo": "SC Braga",
+      "escudo": "https://media.api-sports.io/football/teams/217.png",
+      "amarillas": 26,
+      "rojas": 1
     },
     {
       "equipo": "Moreirense",
@@ -259,12 +265,6 @@
       "escudo": "https://media.api-sports.io/football/teams/225.png",
       "amarillas": 23,
       "rojas": 1
-    },
-    {
-      "equipo": "SC Braga",
-      "escudo": "https://media.api-sports.io/football/teams/217.png",
-      "amarillas": 25,
-      "rojas": 0
     },
     {
       "equipo": "Oporto",

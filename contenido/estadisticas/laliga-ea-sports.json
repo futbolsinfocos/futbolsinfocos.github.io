@@ -72,7 +72,7 @@
       "escudo": "https://media.api-sports.io/football/teams/540.png",
       "goles": 7,
       "penaltis": 0,
-      "pj": 13
+      "pj": 14
     },
     {
       "jugador": "Álex Baena",
@@ -167,7 +167,7 @@
     {
       "equipo": "Getafe",
       "escudo": "https://media.api-sports.io/football/teams/546.png",
-      "amarillas": 43,
+      "amarillas": 46,
       "rojas": 6
     },
     {
@@ -177,16 +177,16 @@
       "rojas": 4
     },
     {
+      "equipo": "Espanyol",
+      "escudo": "https://media.api-sports.io/football/teams/540.png",
+      "amarillas": 41,
+      "rojas": 1
+    },
+    {
       "equipo": "Valencia",
       "escudo": "https://media.api-sports.io/football/teams/532.png",
       "amarillas": 37,
       "rojas": 2
-    },
-    {
-      "equipo": "Espanyol",
-      "escudo": "https://media.api-sports.io/football/teams/540.png",
-      "amarillas": 39,
-      "rojas": 1
     },
     {
       "equipo": "Osasuna",
