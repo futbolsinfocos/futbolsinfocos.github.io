@@ -225,16 +225,16 @@
       "rojas": 2
     },
     {
+      "equipo": "Celta de Vigo B",
+      "escudo": "https://media.api-sports.io/football/teams/9571.png",
+      "amarillas": 46,
+      "rojas": 2
+    },
+    {
       "equipo": "Girona",
       "escudo": "https://media.api-sports.io/football/teams/547.png",
       "amarillas": 42,
       "rojas": 3
-    },
-    {
-      "equipo": "Celta de Vigo B",
-      "escudo": "https://media.api-sports.io/football/teams/9571.png",
-      "amarillas": 44,
-      "rojas": 2
     },
     {
       "equipo": "Mallorca",

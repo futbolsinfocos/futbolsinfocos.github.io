@@ -27,6 +27,14 @@
       "pj": 12
     },
     {
+      "jugador": "N. Krstović",
+      "equipo": "Atalanta",
+      "escudo": "https://media.api-sports.io/football/teams/499.png",
+      "goles": 8,
+      "penaltis": 0,
+      "pj": 13
+    },
+    {
       "jugador": "A. Raimondo",
       "equipo": "Frosinone",
       "escudo": "https://media.api-sports.io/football/teams/512.png",
@@ -35,20 +43,20 @@
       "pj": 10
     },
     {
-      "jugador": "N. Krstović",
-      "equipo": "Atalanta",
-      "escudo": "https://media.api-sports.io/football/teams/499.png",
-      "goles": 7,
-      "penaltis": 0,
-      "pj": 12
-    },
-    {
       "jugador": "T. Douvikas",
       "equipo": "Como",
       "escudo": "https://media.api-sports.io/football/teams/895.png",
       "goles": 7,
       "penaltis": 0,
       "pj": 13
+    },
+    {
+      "jugador": "A. Rabiot",
+      "equipo": "Milan",
+      "escudo": "https://media.api-sports.io/football/teams/489.png",
+      "goles": 6,
+      "penaltis": 0,
+      "pj": 11
     },
     {
       "jugador": "T. Noslin",
@@ -79,14 +87,6 @@
       "equipo": "Milan",
       "escudo": "https://media.api-sports.io/football/teams/489.png",
       "goles": 6,
-      "penaltis": 0,
-      "pj": 9
-    },
-    {
-      "jugador": "A. Rabiot",
-      "equipo": "Milan",
-      "escudo": "https://media.api-sports.io/football/teams/489.png",
-      "goles": 5,
       "penaltis": 0,
       "pj": 10
     },
@@ -120,7 +120,7 @@
       "escudo": "https://media.api-sports.io/football/teams/489.png",
       "goles": 5,
       "penaltis": 0,
-      "pj": 9
+      "pj": 10
     },
     {
       "jugador": "Lautaro Martínez",
@@ -160,10 +160,16 @@
       "escudo": "https://media.api-sports.io/football/teams/490.png",
       "goles": 5,
       "penaltis": 1,
-      "pj": 12
+      "pj": 13
     }
   ],
   "tarjetas": [
+    {
+      "equipo": "Lecce",
+      "escudo": "https://media.api-sports.io/football/teams/867.png",
+      "amarillas": 27,
+      "rojas": 1
+    },
     {
       "equipo": "Monza",
       "escudo": "https://media.api-sports.io/football/teams/1579.png",
@@ -183,28 +189,22 @@
       "rojas": 0
     },
     {
+      "equipo": "Cagliari",
+      "escudo": "https://media.api-sports.io/football/teams/490.png",
+      "amarillas": 21,
+      "rojas": 2
+    },
+    {
       "equipo": "Fiorentina",
       "escudo": "https://media.api-sports.io/football/teams/502.png",
       "amarillas": 27,
       "rojas": 0
     },
     {
-      "equipo": "Lecce",
-      "escudo": "https://media.api-sports.io/football/teams/867.png",
-      "amarillas": 24,
-      "rojas": 1
-    },
-    {
       "equipo": "Venezia",
       "escudo": "https://media.api-sports.io/football/teams/517.png",
       "amarillas": 26,
       "rojas": 0
-    },
-    {
-      "equipo": "Cagliari",
-      "escudo": "https://media.api-sports.io/football/teams/490.png",
-      "amarillas": 19,
-      "rojas": 2
     },
     {
       "equipo": "Frosinone",
