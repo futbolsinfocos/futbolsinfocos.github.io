@@ -1,5 +1,6 @@
-# Se lanza al aprobar (Merge) una edición o al publicar en modo automático:
-# 1) construye y despliega la web en GitHub Pages  2) publica en Instagram lo pendiente.
+# Se lanza al aprobar (Merge) un cambio y cada mañana a las 7:00 (para que salgan los análisis programados):
+# construye y despliega la web en GitHub Pages.
+# Instagram ya NO se publica solo: únicamente si se lanza a mano marcando "instagram".
 name: Publicar
 
 on:
@@ -13,11 +14,15 @@ on:
         type: boolean
         default: false
       solo_web:
-        description: "Solo actualizar la web, sin publicar en Instagram"
+        description: "(Antiguo, ya no hace falta) Solo actualizar la web"
+        type: boolean
+        default: true
+      instagram:
+        description: "Publicar también en Instagram los posts pendientes"
         type: boolean
         default: false
   schedule:
-    - cron: "0 11,17 * * *"   # reintenta posts pendientes (reparte los del fin de semana)
+    - cron: "0 6 * * *"   # 7:00 en invierno / 8:00 en verano (hora de Madrid): saca los análisis del día
 
 permissions:
   contents: write
@@ -56,7 +61,7 @@ jobs:
 
   instagram:
     needs: desplegar
-    if: ${{ !inputs.solo_web }}
+    if: ${{ github.event_name == 'workflow_dispatch' && (inputs.instagram || inputs.prueba_make) }}
     runs-on: ubuntu-latest
     steps:
       # Siempre la última versión de main: así ve las marcas de "ya publicado" de ejecuciones anteriores

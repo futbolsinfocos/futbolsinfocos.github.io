@@ -262,6 +262,35 @@ footer .bajo{border-top:1px solid #2a2a2a;text-align:center;padding:14px 16px;fo
 @media(max-width:900px){.cols,.pp .cols{grid-template-columns:minmax(0,1fr)}.cols>*{min-width:0}.cols>aside .ad.alto{display:none}.grid,.notis,.regs{grid-template-columns:1fr 1fr}
  .hero{grid-template-columns:1fr!important}.hero .foto{display:none}footer .in{grid-template-columns:1fr 1fr}
  .pp aside{order:-1}}
+/* Sección Datos: análisis con gráficos */
+.tag.datos{background:#111;color:#FFD400}
+.grafico{background:#fff;border:1px solid #e5e2da;border-radius:10px;padding:18px 18px 12px;margin:22px 0}
+.grafico h4{font-family:Oswald,sans-serif;text-transform:uppercase;margin:0 0 4px;font-size:18px;letter-spacing:.3px}
+.grafico p.sub{margin:0 0 14px;color:#666;font:14px Inter,sans-serif}
+.fila-g{display:flex;align-items:center;gap:12px;margin:10px 0}
+.fila-g .cat{width:120px;font:600 14px Inter,sans-serif;flex:none}.fila-g .cat small{display:block;color:#888;font-weight:400;font-size:12px}
+.barra-g{flex:1;display:flex;height:34px;border-radius:6px;overflow:hidden;font:700 13px Inter,sans-serif}
+.barra-g span{display:flex;align-items:center;justify-content:center}
+.barra-g .l{background:#FFD400;color:#111}.barra-g .e{background:#cfcac0;color:#111}.barra-g .v{background:#111;color:#fff}
+.leyenda-g{display:flex;gap:16px;font:13px Inter,sans-serif;color:#555;margin-top:10px;flex-wrap:wrap}
+.leyenda-g i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.cifras{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0}
+.cifra{background:#111;color:#fff;border-radius:10px;padding:14px;text-align:center}
+.cifra b{display:block;font:700 30px Oswald,sans-serif;color:#FFD400}.cifra span{font:13px Inter,sans-serif;color:#ddd}
+table.dt{width:100%;border-collapse:collapse;font:14px Inter,sans-serif}
+table.dt th{text-align:left;font:600 12px Inter,sans-serif;text-transform:uppercase;color:#777;border-bottom:2px solid #111;padding:6px 4px}
+table.dt th:not(:first-child),table.dt td.n{text-align:right}
+table.dt td{padding:8px 4px;border-bottom:1px solid #eee}table.dt td small{display:block;color:#888;font-size:12px}
+.metodo{background:#faf8f2;border-left:4px solid #FFD400;padding:12px 16px;font:14px Inter,sans-serif;color:#444;margin:22px 0}
+.debate{background:#111;color:#fff;border-radius:10px;padding:20px;margin:26px 0;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.debate div{flex:1;min-width:220px}.debate h4{margin:0 0 4px;font:700 20px Oswald,sans-serif;color:#FFD400;text-transform:uppercase}
+.debate p{margin:0;font:14px Inter,sans-serif;color:#ddd}
+.debate a{background:#FFD400;color:#111;font:700 14px Inter,sans-serif;padding:12px 18px;border-radius:6px;text-decoration:none}
+.franja-datos{background:#111;border-radius:10px;padding:18px 20px;margin:22px 0;color:#fff}
+.franja-datos h2{margin:0 0 8px;font:700 20px Oswald,sans-serif;color:#FFD400;text-transform:uppercase}
+.franja-datos a{display:block;color:#fff;text-decoration:none;padding:10px 0;border-top:1px solid #333}
+.franja-datos a strong{display:block;font:600 19px/1.25 "Source Serif 4",serif}.franja-datos a small{color:#aaa;font:13px Inter,sans-serif}
+@media(max-width:640px){.cifra b{font-size:24px}.fila-g .cat{width:92px}.barra-g{font-size:11px}}
 @media(max-width:640px){.grid,.notis,.regs,.mini,.liga{grid-template-columns:1fr}header .hoy{display:none}
  .hero h2{font-size:27px}.hero .t{padding:18px}article,.pp,.legal{padding:20px 18px}article>p,article .cuerpo p,.pp .texto p{font-size:18px}
  table.clas .sm{display:none}.est-liga{grid-template-columns:1fr}
@@ -271,7 +300,7 @@ footer .bajo{border-top:1px solid #2a2a2a;text-align:center;padding:14px 16px;fo
 
 NAV = [("index.html", "Portada"), ("ligas/primera-federacion.html", "1ª Federación"),
        ("ligas/segunda-federacion.html", "2ª Federación"), ("ligas/tercera-federacion.html", "3ª Federación"),
-       ("regionales.html", "Regionales"), ("partidos.html", "Partidos"), ("resultados.html", "Resultados"),
+       ("datos.html", "Datos"), ("regionales.html", "Regionales"), ("partidos.html", "Partidos"), ("resultados.html", "Resultados"),
        ("mas-futbol.html", "Más fútbol"), ("ligas.html", "Ligas")]
 
 
@@ -317,6 +346,8 @@ def _pagina(cfg: dict, titulo: str, cuerpo: str, prof: str = "", descripcion: st
     usuario, url_ig = _instagram(cfg)
     nav = "".join(f'<a href="{prof}{h}"{" class=on" if h == activa else ""}>{t}</a>' for h, t in NAV)
     ig = f'<a class="ig" href="{url_ig}" rel="noopener">Instagram @{_e(usuario)}</a>' if usuario else ""
+    if m.get("telegram"):
+        ig += f'<a class="ig" href="{_e(m["telegram"])}" rel="noopener">Telegram</a>'
     corr = (cfg.get("regionales") or {}).get("formulario_url")
     if lateral is not None:
         cuerpo = f'<div class="cols"><div>{cuerpo}</div><aside>{lateral}</aside></div>'
@@ -481,6 +512,8 @@ def _orden(a: dict) -> tuple:
 
 
 def _etiqueta(a: dict) -> str:
+    if a.get("tipo") == "datos":
+        return "Datos · " + a.get("etiqueta", "RFEF")
     if a.get("tipo") == "noticia":
         return f'{a["categoria"]} · {a["etiqueta"]}'
     return ("Previa · " if a.get("tipo") == "previa" else "") + a["etiqueta"]
@@ -496,6 +529,8 @@ def _img(a: dict, prof: str) -> str:
 
 
 def _url(a: dict, prof: str) -> str:
+    if a.get("tipo") == "datos":
+        return f'{prof}datos/{a["slug"]}.html'
     if a.get("tipo") == "noticia":
         return f'{prof}noticias/{a["slug"]}.html'
     return f'{prof}articulos/{a["slug"]}.html'
@@ -1140,6 +1175,67 @@ def _relacionados(a: dict, arts: list[dict], prof: str) -> str:
             + "".join(_tarjeta(x, prof, f'<span class="tag">{_e(_etiqueta(x))}</span>') for x in otros) + "</div>")
 
 
+# ── Sección Datos ─────────────────────────────────────────────────────────────
+# Análisis semanales con gráficos. Cada uno es contenido/datos/<slug>.json con: slug, fecha (día en que
+# sale), etiqueta, titular, entradilla, cuerpo_html e imagen (opcional). Se pueden dejar programados: un
+# análisis con fecha futura no aparece hasta ese día (Publicar reconstruye la web cada mañana).
+# SF_VER_PROGRAMADOS=1 enseña también los futuros (para revisarlos antes).
+DATOS: list[dict] = []
+
+
+def _hoy_madrid() -> str:
+    return datetime.now(timezone(timedelta(hours=1))).date().isoformat()
+
+
+def cargar_datos() -> list[dict]:
+    import os
+    carpeta = CONTENIDO / "datos"
+    if not carpeta.exists():
+        return []
+    todos = [json.loads(f.read_text()) for f in carpeta.glob("*.json")]
+    for d in todos:
+        d["tipo"] = "datos"
+    if os.environ.get("SF_VER_PROGRAMADOS") != "1":
+        todos = [d for d in todos if d["fecha"] <= _hoy_madrid()]
+    return sorted(todos, key=lambda d: d["fecha"], reverse=True)
+
+
+def _debate(cfg: dict) -> str:
+    tg = cfg["medio"].get("telegram")
+    if not tg:
+        return ""
+    return ('<div class="debate"><div><h4>¿Y tu equipo?</h4><p>Debátelo con otros aficionados del fútbol modesto '
+            f'y propón el próximo análisis.</p></div><a href="{_e(tg)}" rel="noopener">Únete al grupo de Telegram</a></div>')
+
+
+def _franja_datos(prof: str = "") -> str:
+    if not DATOS:
+        return ""
+    enlaces = "".join(f'<a href="{_url(d, prof)}"><strong>{_e(d["titular"])}</strong><small>{fecha_larga(d["fecha"])}</small></a>'
+                      for d in DATOS[:3])
+    return f'<section class="franja-datos"><h2>📊 Sin Focos Datos</h2>{enlaces}</section>'
+
+
+def _pagina_datos_indice(cfg: dict) -> str:
+    if not DATOS:
+        return ('<h1 class="sec tit">Datos</h1><div class="vacio">Muy pronto: análisis con datos del fútbol modesto '
+                'cada semana.</div>' + _debate(cfg))
+    tarjetas = "".join(_tarjeta(d, "", f'<span class="tag datos">{_e(_etiqueta(d))}</span>') for d in DATOS)
+    return ('<h1 class="sec tit">Datos</h1><p class="entradilla">Análisis con números del fútbol que no sale en la tele. '
+            'Uno nuevo cada semana.</p>' + _debate(cfg) + f'<section class="grid">{tarjetas}</section>')
+
+
+def _pagina_dato(cfg: dict, d: dict) -> str:
+    prof = "../"
+    return (f'<div class="migas"><a href="{prof}index.html">Portada</a> › <a href="{prof}datos.html">Datos</a></div>'
+            f'<article><span class="tag datos">📊 {_e(_etiqueta(d))}</span><h1 class="tit">{_e(d["titular"])}</h1>'
+            f'<p class="entradilla">{_e(d["entradilla"])}</p>'
+            f'<div class="firma-art">Por <b>{_e(cfg["medio"]["nombre"])} Datos</b> · {fecha_larga(d["fecha"])}</div>'
+            + d["cuerpo_html"] + _debate(cfg) + _anuncio(cfg, "final_articulo", "txt")
+            + '<a class="volver" href="../datos.html">← Más análisis</a></article>')
+
+
+
 def construir(cfg: dict) -> Path:
     PUBLI.clear()
     PUBLI.update(cfg.get("publicidad") or {})
@@ -1156,6 +1252,8 @@ def construir(cfg: dict) -> Path:
     agenda = cargar_agenda()
     NOTICIAS.clear()
     NOTICIAS.extend(cargar_noticias())
+    DATOS.clear()
+    DATOS.extend(cargar_datos())
     PREVIAS.clear()
     PREVIAS.update(_mapa_previas(arts))
     _recoger_escudos(arts, agenda)
@@ -1184,7 +1282,7 @@ def construir(cfg: dict) -> Path:
     noticias_rfef = [n for n in NOTICIAS if n.get("competicion") in PRINCIPAL]
     noticias_mas = [n for n in NOTICIAS if n.get("competicion") not in PRINCIPAL]
 
-    extra = _regionales_portada(regs, rc) + _bloque_noticias(noticias_rfef[:6])
+    extra = _franja_datos() + _regionales_portada(regs, rc) + _bloque_noticias(noticias_rfef[:6])
     extra += (_agenda_portada(agenda) + SCRIPT_DIAS) if agenda else ""
     cronicas = [a for a in principal if a.get("tipo") != "previa"]
     previas = [a for a in principal if a.get("tipo") == "previa"]
@@ -1279,9 +1377,20 @@ def construir(cfg: dict) -> Path:
                     ticker=_ticker(arts, "../"), activa=_nav_de(n.get("competicion")),
                     lateral=_lateral(cfg, [x for x in NOTICIAS if x["slug"] != n["slug"]], "../", "Más noticias")))
 
+    (SALIDA / "datos").mkdir()
+    (SALIDA / "datos.html").write_text(_pagina(
+        cfg, f"Datos · {nombre}", _pagina_datos_indice(cfg), activa="datos.html",
+        descripcion="Análisis con datos del fútbol de Primera, Segunda y Tercera Federación", ticker=_ticker(arts, "")))
+    for d in DATOS:
+        (SALIDA / "datos" / f'{d["slug"]}.html').write_text(
+            _pagina(cfg, f'{d["titular"]} · {nombre}', _pagina_dato(cfg, d), "../", d["entradilla"],
+                    ticker=_ticker(arts, "../"), activa="datos.html",
+                    lateral=_lateral(cfg, [x for x in DATOS if x["slug"] != d["slug"]] or cronicas, "../",
+                                     "Más análisis" if len(DATOS) > 1 else "Lo último de la RFEF")))
+
     _historias(cfg)
     _paginas_legales(cfg)
-    _rss(cfg, sorted(arts[:40] + NOTICIAS[:20], key=lambda a: a["fecha"], reverse=True))
+    _rss(cfg, sorted(arts[:40] + NOTICIAS[:20] + DATOS[:10], key=lambda a: a["fecha"], reverse=True))
     (SALIDA / ".nojekyll").write_text("")
     return SALIDA
 
